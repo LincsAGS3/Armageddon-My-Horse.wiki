@@ -9,7 +9,7 @@ Stories marked "**" are second sprint suggestions
 
 *As a wheelchair user, I want to be able to use my wheelchair to play the game
 
-#=>Controls
+=>Controls
 
 ==>Gameplay Controls
 

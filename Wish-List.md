@@ -14,36 +14,36 @@ Stories marked "**" are second sprint suggestions
 ===>kinect implementation  
 ===>keyboard for testing
 
-==>Menu Controls
-===>kinect implementation
-===>keyboard for testing
+==>Menu Controls  
+===>kinect implementation  
+===>keyboard for testing  
 
 *As someone who regularly plays games I want easily navigable menus because it reduces immersion and frustrates the player
 
-=>menu screen
-==>menu screen buttons
-==>main menu
-==>options menu
-==>high score
+=>menu screen  
+==>menu screen buttons  
+==>main menu  
+==>options menu  
+==>high score  
 
 *As a gamer I want the enemies to be consistent in their behaviour so that I can predict their movements and plan my next actions.
 
-=>enemy
-==>enemy AI
-===>movement
-====>alert radius
+=>enemy  
+==>enemy AI  
+===>movement  
+====>alert radius  
 
-===>ranged
-====>attack
+===>ranged  
+====>attack  
 
-===>melee
-====>attack
+===>melee  
+====>attack  
 
-===>Cavalry
-====>attack
+===>Cavalry  
+====>attack  
 
-===>Bosses
-====>attack
+===>Bosses  
+====>attack  
 
 *As John Smith I want to be able to easily control the game using my wheelchair so that I am able to use Kinect without the need to use my lower body.
 

@@ -9,13 +9,13 @@ Stories marked "**" are second sprint suggestions
 
 *As a wheelchair user, I want to be able to use my wheelchair to play the game
 
-1. Controls
+#=>Controls
 
-1.1 Gameplay Controls
+==>Gameplay Controls
 
-1.1.1 kinect implementation
+===>kinect implementation
 
-1.1.2 keyboard for testing
+===>keyboard for testing
 
 ==>Menu Controls
 ===>kinect implementation

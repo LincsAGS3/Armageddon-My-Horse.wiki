@@ -6,7 +6,7 @@ Story = As a (role), I want (something), so that (benefit)
 
 JS
 
-1: The game is intended for use with a wheelchair therefore need Kinect controls because of this
+1: As a wheelchair user, I want to be able to use my wheelchair to play the game
 
 2: As a the user of a motorised wheelchair I want sensitivity options for the controls because I have difficulty turning my wheelchair
 
@@ -14,13 +14,13 @@ JS
 
 4: As a parent of a child who plays games I want to be able to turn blood effects off because they dislike gore and get light headed at the sight of blood
 
-5: As a gamer who likes visual aesthetics  I want a consistent art style because this will keep me immersed in the game
+5: As a gamer who likes visual aesthetics I want a consistent art style because this will keep me immersed in the game
 
 6: As a gamer who wears glasses I want an easy to read interface because I have poor eyesight
 
 7: As a gamer who has below average eyesight I want easily distinguishable allies and enemies to be able to tell them apart
 
-8: As someone who is interested history I want architecturally accurate castles, moats and other buildings, (so that it looks "right")
+8: As someone who is interested in history I want architecturally accurate castles, moats and other buildings, (so that it looks "right")
 
 9: As a someone who wears a hearing aid I want lots of audio settings because I have poor hearing
 
@@ -28,7 +28,7 @@ JS
 
 AB
 
-As a medieval enthusiast I want the weapons to have realistic characteristics so that I will be able to engage better.
+As a medieval enthusiast I want the weapons to have realistic characteristics so that I will be able to engage in the game better.
 
 As a player I want the controls to be precise so that I don't lose or take damage because the game didn't respond as expected.
 
@@ -42,15 +42,13 @@ As mythology fan I want the forts to be themed on the horsemen that own them so 
 
 As a gamer I want the map to have lots of room to manoeuvre so that I don't crash into walls all of the time.
 
-As a gamer I want the enemies to be consistent in their behavior so that I can predict their movements and plan my next actions.
+As a gamer I want the enemies to be consistent in their behaviour so that I can predict their movements and plan my next actions.
 
 As a gamer I want each horseman to be a unique challenge so that I don't bored with the game.
 
 As a player I want to have my character progress through game play so that the game can escalate as i get towards the end.
 
 TF
-
-Stories – Using consumer personas
 
 As John Smith I want to be able to easily control the game using my wheelchair so that I am able to use Kinect without the need to use my lower body.
 

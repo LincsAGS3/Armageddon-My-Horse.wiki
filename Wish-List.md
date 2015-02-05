@@ -8,15 +8,18 @@ Stories marked "*" are first sprint suggestions
 Stories marked "**" are second sprint suggestions
 
 *As a wheelchair user, I want to be able to use my wheelchair to play the game
+
 =>Controls
 ==>Gameplay Controls
 ===>kinect implementation
 ===>keyboard for testing
+
 ==>Menu Controls
 ===>kinect implementation
 ===>keyboard for testing
 
 *As someone who regularly plays games I want easily navigable menus because it reduces immersion and frustrates the player
+
 =>menu screen
 ==>menu screen buttons
 ==>main menu
@@ -24,16 +27,21 @@ Stories marked "**" are second sprint suggestions
 ==>high score
 
 *As a gamer I want the enemies to be consistent in their behaviour so that I can predict their movements and plan my next actions.
+
 =>enemy
 ==>enemy AI
 ===>movement
 ====>alert radius
+
 ===>ranged
 ====>attack
+
 ===>melee
 ====>attack
+
 ===>Cavalry
 ====>attack
+
 ===>Bosses
 ====>attack
 

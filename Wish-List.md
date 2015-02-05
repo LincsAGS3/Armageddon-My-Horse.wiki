@@ -12,7 +12,9 @@ Stories marked "**" are second sprint suggestions
 1. Controls
 
 1.1 Gameplay Controls
+
 1.1.1 kinect implementation
+
 1.1.2 keyboard for testing
 
 ==>Menu Controls

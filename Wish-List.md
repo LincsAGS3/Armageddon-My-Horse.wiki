@@ -4,6 +4,101 @@ Any member of the team can add new stories to this page.
 
 Story = As a (role), I want (something), so that (benefit)
 
+JS
+
+1: The game is intended for use with a wheelchair therefore need Kinect controls because of this
+
+2: As a the user of a motorised wheelchair I want sensitivity options for the controls because I have difficulty turning my wheelchair
+
+3: As someone who regularly plays games I want easily navigable menus because it reduces immersion and frustrates the player
+
+4: As a parent of a child who plays games I want to be able to turn blood effects off because they dislike gore and get light headed at the sight of blood
+
+5: As a gamer who likes visual aesthetics  I want a consistent art style because this will keep me immersed in the game
+
+6: As a gamer who wears glasses I want an easy to read interface because I have poor eyesight
+
+7: As a gamer who has below average eyesight I want easily distinguishable allies and enemies to be able to tell them apart
+
+8: As someone who is interested history I want architecturally accurate castles, moats and other buildings, (so that it looks "right")
+
+9: As a someone who wears a hearing aid I want lots of audio settings because I have poor hearing
+
+10: As a gamer who enjoys music I want an enjoyable soundtrack to accompany the game that will keep me immersed
+
+AB
+
+As a medieval enthusiast I want the weapons to have realistic characteristics so that I will be able to engage better.
+
+As a player I want the controls to be precise so that I don't lose or take damage because the game didn't respond as expected.
+
+As a player I want the animations to look consistent and suitable so that I won't be taken out of the game by poor or bizarre animations.
+
+As a gamer I want to be see how much damage I do and how much health enemies have so that my progress is clear.
+
+As an electric wheel chair user I don't want the game to be any harder than it would be with a regular chair so that I can compare my skill with others.
+
+As mythology fan I want the forts to be themed on the horsemen that own them so that it is clear what horseman I'm fighting.
+
+As a gamer I want the map to have lots of room to manoeuvre so that I don't crash into walls all of the time.
+
+As a gamer I want the enemies to be consistent in their behavior so that I can predict their movements and plan my next actions.
+
+As a gamer I want each horseman to be a unique challenge so that I don't bored with the game.
+
+As a player I want to have my character progress through game play so that the game can escalate as i get towards the end.
+
+TF
+
+Stories – Using consumer personas
+
+As John Smith I want to be able to easily control the game using my wheelchair so that I am able to use Kinect without the need to use my lower body.
+
+As Jane Doe I want to be able to turn gore effects off so that my child is not exposed to effects which could be traumatic.
+
+As Ben Williams I want the option to be able to choose between different font styles so that I am able to pick one that is easily readable due to being dyslexic.
+
+As Lucy River I want the ability to pause and/or save the game at any point so that I will be able to return to where I finished off at a later time.
+
+As Roger Brown I want to be able to change the screen resolution so that I will be able to see the game clearly due to having poor eyesight.
+
+As Sarah Lyons I want to be able to open the high scores screen while in game so that I will able to see how well my current score is compared to previous scores.
+
+As Brad Philips I want to have the ability to turn all audio off so that I will be able to play the game without waking up my child.
+
+As Caitlyn Jones I want to be able to restart the game while in game so that if I feel my current play through is not going well I am easily able to start from the beginning.
+
+As Aidan Richardson I want the sound effects to be realistic so that I will be more immersed in the game experience.
+
+As Laura Webster I want the game to optimised to run smoothly so that it does not feel laggy which will allow me to enjoy the gaming experience.
+
+WC
+
+As Adrian Wilkinson, I want challenge so that I can have fun.
+
+As Sarah Lucas, I want difficulty options so that I can start off easily as I have difficulty turning the wheelchair quickly.
+
+As Edwin Roy, I want tonnes of enemies to slice through so that I can enjoy the carnage.
+
+As Edwin Roy, I want nice graphics and pretty particle effects so that I can enjoy looking at them.
+
+As Adrian Wilkinson, I want hard bosses to overcome so that I can relish the victory.
+
+As Adrian Wilkinson, I want leader-boards so that I can aim for high scores.
+
+As Edwin Roy, I want a variety of enemies so that I can try to discover all of them.
+
+As Sarah Lucas, I want intuitive controls so that I can play easily.
+
+As Adrian Wilkinson, I want multi-player co-op so that I can enjoy the game together with my boyfriend when I have free time.
+
+As Sarah Lucas, I want the game to be clear so that I can easily tell what’s going on as I’m not used to chaotic games.
+
+As Adrian Wilkinson, I want good audio. In particular I want a good BGM to enjoy whilst playing, and good sound effects to supply satisfying feedback to me as I act within the game.
+
+As Adrian Wilkinson, I want the game to be playable with a controller/keyboard and mouse because I don’t use a wheelchair.
+
+
 Estimated Time = [1|2|4|8]hrs
 Acceptance Criteria 1 = How do we know the story is done?
 Acceptance Criteria 2 = ...

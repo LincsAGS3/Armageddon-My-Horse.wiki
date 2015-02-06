@@ -13,7 +13,7 @@ TestMe - The story has been completed and needs approval* from the group
 
 -As a wheelchair user, I want to be able to use my wheelchair to play the game  
 -As Sarah Lucas, I want intuitive controls so that I can play easily.  
--As someone who regularly plays games I want easily navigable menus because it reduces immersion and frustrates the player  
+-As someone who regularly plays games I want easily navigable menus because otherwise it would reduce immersion and frustrate the player  
 -As a gamer I want the enemies to be consistent in their behaviour so that I can predict their movements and plan my next actions.  
 -As Edwin Roy, I want a variety of enemies so that I can try to discover all of them.  
 -As Lucy River I want the ability to pause and/or save the game at any point so that I will be able to return to where I finished off at a later time.  
@@ -39,16 +39,16 @@ TestMe - The story has been completed and needs approval* from the group
 |ToDo|lance|2hr|the lance hitting an enemy damages the enemy|
 |ToDo|power ups|2hr|the player gains the powers of the bosses it has defeated|
 ||Map|||  
-|ToDo|forts|2hr|forts are placed in the map and have an entrance/exit and walls|
-|ToDo|obstacles|1hr|obstacles are placed throughout the map (trees, rocks) and handle collisions|
-|ToDo|water/game boundry|2hr|map has a boundry that handle edges of the playable area with appropriate collisions|
+|Will|forts|2hr|forts are placed in the map and have an entrance/exit and walls|
+|Will|obstacles|1hr|obstacles are placed throughout the map (trees, rocks) and handle collisions|
+|Will|water/game boundry|2hr|map has a boundry that handle edges of the playable area with appropriate collisions|
 ||menu screen|||
 |Tom|main menu|1hr|screen has been created, menu buttons are selectable and provide expected results of selection, for example: selecting the option - options will lead to the options and settings menu|
 |Tom|options menu|2hr|screen has the options available to select and alter, as mentioned in the design document|
-|ToDo|Pause menu|1hr|Pause menu displayed when the game is in the pause state, with main menu and continue buttons|
+|Will|Pause menu|1hr|Pause menu displayed when the game is in the pause state, with main menu and continue buttons|
 ||high score|||
 |Tom|reading the score|1hr|code reads the score from a file and displays the score on the screen|
-|ToDo|showing current score|1hr|highlights current score outputs to the screen, if not in the top 10 it is shown at the bottom of the list|
+|Will|showing current score|1hr|highlights current score outputs to the screen, if not in the top 10 it is shown at the bottom of the list|
 ||name|||
 |Tom|name /input|2hr|3 initials are selectable for the player|
 |Tom|saving/ sorting|2hr|3 initials and the score are stored to the file|
@@ -74,5 +74,5 @@ TestMe - The story has been completed and needs approval* from the group
 ||pausing|||
 ||Game States|||
 |Adam|Pause state|2hr|game pauses when pause option selected|
-|ToDo|end game|1hr|game has an end state, either when the player dies, or when the player is successful and completes the game|
+|Will|end game|1hr|game has an end state, either when the player dies, or when the player is successful and completes the game|
 |ToDo|in game|1hr|gameplay continues as expected, with everything moving relative to delta-time|

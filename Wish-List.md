@@ -5,7 +5,8 @@ Any member of the team can add new stories to this page.
 Story = As a (role), I want (something), so that (benefit)
 
 Stories marked with a single asterisk are first sprint suggestions  
-Stories marked with a double asterisk are second sprint suggestions
+Stories marked with a double asterisk are second sprint suggestions  
+Stories unmarked are third sprint, or unnecessary...
 
 *As a wheelchair user, I want to be able to use my wheelchair to play the game
 

@@ -8,7 +8,8 @@ Stories marked with a single asterisk are first sprint suggestions
 Stories marked with a double asterisk are second sprint suggestions  
 Stories unmarked are third sprint, or unnecessary...
 
-*As a wheelchair user, I want to be able to use my wheelchair to play the game
+*As a wheelchair user, I want to be able to use my wheelchair to play the game  
+*As Sarah Lucas, I want intuitive controls so that I can play easily.
 
 =>Controls  
 ==>Gameplay Controls  
@@ -27,10 +28,10 @@ Stories unmarked are third sprint, or unnecessary...
 ==>options menu  
 ==>high score  
 
-*As a gamer I want the enemies to be consistent in their behaviour so that I can predict their movements and plan my next actions.
-
+*As a gamer I want the enemies to be consistent in their behaviour so that I can predict their movements and plan my next actions.  
+*As Edwin Roy, I want a variety of enemies so that I can try to discover all of them.
 =>enemy  
-==>enemy AI  
+==>Infantry AI  
 ===>movement  
 ====>alert radius  
 
@@ -40,19 +41,20 @@ Stories unmarked are third sprint, or unnecessary...
 ===>melee  
 ====>attack  
 
-===>Cavalry  
+==>Cavalry AI  
+===>movement  
+
+===>Generic  
 ====>attack  
 
 ===>Bosses  
 ====>attack  
 
-*As John Smith I want to be able to easily control the game using my wheelchair so that I am able to use Kinect without the need to use my lower body.
 
 *As Lucy River I want the ability to pause and/or save the game at any point so that I will be able to return to where I finished off at a later time.
-
-*As Edwin Roy, I want a variety of enemies so that I can try to discover all of them.
-
-*As Sarah Lucas, I want intuitive controls so that I can play easily.
+=>pausing  
+==>Game States  
+==>Pause menu  
 
 **As a gamer who likes visual aesthetics I want a consistent art style because this will keep me immersed in the game
 

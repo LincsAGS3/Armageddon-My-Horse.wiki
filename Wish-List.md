@@ -20,7 +20,7 @@ Stories unmarked are third sprint, or unnecessary...
 ===>kinect implementation  
 ===>keyboard for testing  
 
-*As someone who regularly plays games I want easily navigable menus because it reduces immersion and frustrates the player
+*As someone who regularly plays games I want easily navigable menus because otherwise it would reduce immersion and frustrate the player
 
 =>menu screen  
 ==>menu screen buttons  

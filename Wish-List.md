@@ -125,20 +125,22 @@ As Adrian Wilkinson, I want multi-player co-op so that I can enjoy the game toge
 
 As Adrian Wilkinson, I want good audio. In particular I want a good BGM to enjoy whilst playing, and good sound effects to supply satisfying feedback to me as I act within the game.
 
-......................................................
-Basic Leader boards			
-End game screen		Defeat condition	Victory condition
-Main Menu Animations			
-Options Menu Animations			
-Pause menu Animations			
-Main Menu Art			
-Options Menu Art			
-Pause Menu Art			
-
-......................................................
-
 Estimated Time = [1|2|4|8]hrs
 Acceptance Criteria 1 = How do we know the story is done?
 Acceptance Criteria 2 = ...
 etc...
 Status = Pending
+
+ADDED 
+
+|Status|Things to do:|time | acceptance criteria |
+|------|-------------|------|---------------------|
+|PENDING|Basic Leader boards|?hr|??|
+|PENDING|End game screen|?hr|Defeat condition  Victory condition|
+|PENDING|Main Menu Animations|?hr|??|
+|PENDING|Options Menu Animations|?hr|??|
+|PENDING|Pause menu Animations|?hr|??|
+|PENDING|Main Menu Art|?hr|??|
+|PENDING|Options Menu Art|?hr|??|
+|PENDING|Pause Menu Art|?hr|??|
+|PENDING||?hr|??|   

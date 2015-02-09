@@ -22,7 +22,7 @@ TestMe - The story has been completed and needs approval* from the group
 
 |Status|Things to do:|time | acceptance criteria |
 |------|-------------|------|---------------------|
-|Adam|create unity project|1hr|project uploaded to github|
+|Completed|create unity project|1hr|project uploaded to github|
 ||Kinect in unity ||| 			
 |ToDo|add Kinect SDK to project solution|1hr|added KinectWheels to the project|
 |ToDo|Kinect in menu|2hr|menu controllable with kinect|

@@ -125,6 +125,8 @@ As Adrian Wilkinson, I want multi-player co-op so that I can enjoy the game toge
 
 As Adrian Wilkinson, I want good audio. In particular I want a good BGM to enjoy whilst playing, and good sound effects to supply satisfying feedback to me as I act within the game.
 
+As a gamer, I want an end game state so that I know when I've won or lost.
+
 Estimated Time = [1|2|4|8]hrs
 Acceptance Criteria 1 = How do we know the story is done?
 Acceptance Criteria 2 = ...

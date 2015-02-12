@@ -125,8 +125,6 @@ As Adrian Wilkinson, I want multi-player co-op so that I can enjoy the game toge
 
 As Adrian Wilkinson, I want good audio. In particular I want a good BGM to enjoy whilst playing, and good sound effects to supply satisfying feedback to me as I act within the game.
 
-As a gamer, I want an end game state so that I know when I've won or lost.
-
 Estimated Time = [1|2|4|8]hrs
 Acceptance Criteria 1 = How do we know the story is done?
 Acceptance Criteria 2 = ...
@@ -146,3 +144,21 @@ ADDED
 |PENDING|Options Menu Art|?hr|??|
 |PENDING|Pause Menu Art|?hr|??|
 |PENDING||?hr|??|   
+
+Ready Stories: 
+As Sarah Lucas, I want an end game state so that I know when I've won or lost. 1h
+As Sarah Lucas, I want KinectWheels to be added to the project so that wheelchair support can be added to the game. 1h
+As Sarah Lucas I want the menu to be controllable with KinectWheels so that I can navigate it. 2h
+As Sarah Lucas I want the game to be playable with KinectWheels so that I can play it. 2h
+As Adrian Wilkinson I want the game to be playable with a keyboard since I don't use a wheelchair. 1h
+As Sarah Lucas I want the player speed to be controllable so that I can slow down when in pain from over-exertion. 1h
+As Adrian Wilkinson I want the avatar to be turnable left and right so that I can actually control it. 1h
+As Adrian Wilkinson I want the avatar to be able to collide with obstacles to add extra challenge to the game. 2h
+As Adrian Wilkinson I want the avatar to take damage when colliding with enemy attacks so that the game has some level of challenge. 1h
+As Adrian Wilkinson I want enemies to be damaged upon colliding with the avatar's sword so that the game is fair. 2h
+As Adrian Wilkinson I want enemies to be damaged upon colliding with the avatar's lance so that the game is fair. 2h
+As Edwin Roy I want the player to gain the power of the bosses he defeats so that I can enjoy getting stronger. 2h
+As Edwin Roy I want the map layout to be interesting so that I can enjoy exploring it. 2h
+As Adrian Wilkinson I want obstacles scattered about the map so that I can enjoy avoiding them. 1h
+As Edwin Roy I want the map to have boundaries so that I don't wander off into nothingness. 2h
+As Sarah Lucas I want a main menu so that I can navigate the game. 1h

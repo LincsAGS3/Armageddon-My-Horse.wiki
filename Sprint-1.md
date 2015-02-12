@@ -29,11 +29,11 @@ TestMe - The story has been completed and needs approval* from the group
 |ToDo|Kinect in game-play|2hr|game-play controllable with kinect|
 ||player|||				
 ||movement|||			
-|James|Keyboard control (testing)|1hr|Arrows keys can be used to control the players avatar without the need of Kinect Wheels
-|James|speed|1hr|player speed is controllable, player can speed up, player can slow down|
-|James|turning|1hr|player avatar can be turned, player avatar can turn right, player avatar can turn left|
-|James|Collisions|2hr|The players avatar can collides with scenery such as rocks, trees, buildings, When the players avatar collides their speed decreases, When the players avatar collides they turn left or right|
-|James|defence|1hr|The players avatar can collide with enemy weapon or attack, Player loses health points|
+|Completed|Keyboard control (testing)|1hr|Arrows keys can be used to control the players avatar without the need of Kinect Wheels
+|Completed|speed|1hr|player speed is controllable, player can speed up, player can slow down|
+|Completed|turning|1hr|player avatar can be turned, player avatar can turn right, player avatar can turn left|
+|Completed|Collisions|2hr|The players avatar can collides with scenery such as rocks, trees, buildings, When the players avatar collides their speed decreases, When the players avatar collides they turn left or right|
+|Completed|defence|1hr|The players avatar can collide with enemy weapon or attack, Player loses health points|
 ||Attack|||
 |ToDo|sword|2hr|player swings sword, on its lefthand side, damages the enemies, Causes damages the enemies if the sword collides with an enemy hit box|  
 |ToDo|lance|2hr|the player lance collides with the with an enemy hit box and damages the enemy|
@@ -54,8 +54,8 @@ TestMe - The story has been completed and needs approval* from the group
 |Tom|saving/ sorting leader board data to file|2hr|Completion Time data sorted with the lowest time first, Enemies Killed data sorted with the highest number first, Least Damage taken data sorted with the lowest number first, The score is saved to the text file, The 3 initials are saved to the text file|
 ||enemy|||
 ||Infantry AI|||
-|Adam|movement|4hr|Group point is defined, Enemies randomly patrol around the group point|
-|Adam|alert radius|1hr|enemy checks the player range, Enemy is alerted to the player if within alert radius|
+|Completed|movement|4hr|Group point is defined, Enemies randomly patrol around the group point|
+|Completed|alert radius|1hr|enemy checks the player range, Enemy is alerted to the player if within alert radius|
 ||ranged|||
 |ToDo|attack|1hr|fires arrow towards the player when in range|
 ||melee|||
@@ -73,6 +73,6 @@ TestMe - The story has been completed and needs approval* from the group
 |ToDo|Conquest attack|2hr|randomly changes to use one of the three cavalry attacks, without using the same attack twice in a row, also shooting a crossbow from its left hand every 5 seconds, dealing 5 points of damage, travels in a straight line at 20m/s|
 ||pausing|||
 ||Game States|||
-|Adam|Pause state|2hr|game pauses when pause option selected, pause state is defined, everything stops updating|
+|Completed|Pause state|2hr|game pauses when pause option selected, pause state is defined, everything stops updating|
 |Will|end game|1hr|End game state is defined, when the player dies the defeat screen is displayed, when the player is successful and completes the game the victory screen is displayed|
 |ToDo|in game|1hr|gameplay continues as expected, with everything moving relative to delta-time|

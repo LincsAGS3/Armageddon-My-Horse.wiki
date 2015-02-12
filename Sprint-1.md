@@ -43,15 +43,15 @@ TestMe - The story has been completed and needs approval* from the group
 |Will|obstacles|1hr|obstacles are placed throughout the map (trees, rocks) and handle collisions, Tree placeholder obstacles are created, Rock placeholder obstacles are created|
 |Will|water/game boundary|2hr|map has a boundary that handle edges of the playable area with appropriate collisions, Water has a boundary which stops the players avatar from entering the water|
 ||menu screen|||
-|Tom|Basic main menu|1hr|Basic menu system created, with the buttons "Quit", "Play", "Options" and "Leader boards" ; Menu buttons are selectable using keyboard input, Buttons provide expected results of selection, for example: selecting the option - options will lead to the options and settings menu|
-|Tom|Basic options menu|2hr|Basic options menu created with the four options "Aspect Ratio", "Resolution", "Full Screen", "Blood"|
+|Completed|Basic main menu|1hr|Basic menu system created, with the buttons "Quit", "Play", "Options" and "Leader boards" ; Menu buttons are selectable using keyboard input, Buttons provide expected results of selection, for example: selecting the option - options will lead to the options and settings menu|
+|Completed|Basic options menu|2hr|Basic options menu created with the four options "Aspect Ratio", "Resolution", "Full Screen", "Blood"|
 |Will|Basic Pause menu|1hr|Pause menu displayed when the game is in the pause state, with main menu and continue buttons|
 ||Leader Board menu|||
-|Tom|Load Leader board data|1hr|Script created to read csv file in, containing the leader board data, Data is separated into three data groups for each leader board type|
+|Completed|Load Leader board data|1hr|Script created to read csv file in, containing the leader board data, Data is separated into three data groups for each leader board type|
 |Will|showing current score|1hr|Checks if the players position is within the top 10, if the players position is within the top 10 they score is saved to the CSV file using the file saving script, If the play is not within the top 10, there score is added to the bottom of the list and highlighted with a downwards arrow where there number would be, if the players score is within the top 10 there score is highlighted on the leader board |
 ||name|||
-|Tom|name /input|2hr|Initials are changeable by using the left and right arrow keys, 3 initials are selectable for the player, Continue button adds the three initials to a string|
-|Tom|saving/ sorting leader board data to file|2hr|Completion Time data sorted with the lowest time first, Enemies Killed data sorted with the highest number first, Least Damage taken data sorted with the lowest number first, The score is saved to the text file, The 3 initials are saved to the text file|
+|Completed|name /input|2hr|Initials are changeable by using the left and right arrow keys, 3 initials are selectable for the player, Continue button adds the three initials to a string|
+|Completed|saving/ sorting leader board data to file|2hr|Completion Time data sorted with the lowest time first, Enemies Killed data sorted with the highest number first, Least Damage taken data sorted with the lowest number first, The score is saved to the text file, The 3 initials are saved to the text file|
 ||enemy|||
 ||Infantry AI|||
 |Completed|movement|4hr|Group point is defined, Enemies randomly patrol around the group point|

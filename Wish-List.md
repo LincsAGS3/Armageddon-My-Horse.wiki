@@ -114,14 +114,13 @@ As Sarah Lyons I want to be able to open the high scores screen while in game so
 
 As Brad Philips I want to have the ability to turn all audio off so that I will be able to play the game without waking up my child.
 
-As Aidan Richardson I want the sound effects to be realistic so that I will be more immersed in the game experience.
+
 
 As Laura Webster I want the game to optimised to run smoothly so that it does not feel laggy which will allow me to enjoy the gaming experience.
+
 As Adrian Wilkinson, I want challenge so that I can have fun.
 
 As Edwin Roy, I want nice graphics and pretty particle effects so that I can enjoy looking at them.
-
-As Adrian Wilkinson, I want multi-player co-op so that I can enjoy the game together with my boyfriend when I have free time.
 
 As Adrian Wilkinson, I want good audio. In particular I want a good BGM to enjoy whilst playing, and good sound effects to supply satisfying feedback to me as I act within the game.
 
@@ -147,34 +146,96 @@ ADDED
 
 Ready Stories: 
 
-As Sarah Lucas, I want an end game state so that I know when I've won or lost. 1h
+As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost. 1h
 
-As Sarah Lucas, I want KinectWheels to be added to the project so that wheelchair support can be added to the game. 1h
+As Sarah Lucas, I want to control my avatar using my wheelchair so that my wheelchair can be used as a controller in the game. 1h
 
-As Sarah Lucas I want the menu to be controllable with KinectWheels so that I can navigate it. 2h
+As Sarah Lucas I want the menu to be controllable with my wheelchair so that I can navigate it. 2h
 
-As Sarah Lucas I want the game to be playable with KinectWheels so that I can play it. 2h
+As Sarah Lucas i want to be able to input my initials using my wheelchair so that my name is displayed on the leader board.
 
 As Adrian Wilkinson I want the game to be playable with a keyboard since I don't use a wheelchair. 1h
 
-As Sarah Lucas I want the player speed to be controllable so that I can slow down when in pain from over-exertion. 1h
+As Sarah Lucas I want to be able to pause the game so that I can rest when in pain from over-exertion. 1h
 
-As Adrian Wilkinson I want the avatar to be turnable left and right so that I can actually control it. 1h
+As Sarah Lucas i want to be able to lower the difficulty so that i don't over exert myself.
 
-As Adrian Wilkinson I want the avatar to be able to collide with obstacles to add extra challenge to the game. 2h
+As Adrian Wilkinson I want the avatar to react realistically with obstacles so that the game is more immersive. 
+
+As Adrian Wilkinson I want to be able to increase the difficulty so that i can provide myself with a harder challenge.
 
 As Adrian Wilkinson I want the avatar to take damage when colliding with enemy attacks so that the game has some level of challenge. 1h
 
-As Adrian Wilkinson I want enemies to be damaged upon colliding with the avatar's sword so that the game is fair. 2h
+As Adrian Wilkinson I want ground enemies to be damaged upon colliding with the avatar's sword so that they can be killed. 2h
 
-As Adrian Wilkinson I want enemies to be damaged upon colliding with the avatar's lance so that the game is fair. 2h
+As Adrian Wilkinson I want cavalry enemies to be damaged upon colliding with the avatar's lance so that the cavalry can be killed. 2h
 
-As Edwin Roy I want the player to gain the power of the bosses he defeats so that I can enjoy getting stronger. 2h
+As Edwin Roy I want the player to gain the power of the bosses he has defeated so that I can enjoy getting stronger. 2h
 
 As Edwin Roy I want the map layout to be interesting so that I can enjoy exploring it. 2h
 
-As Adrian Wilkinson I want obstacles scattered about the map so that I can enjoy avoiding them. 1h
+As Adrian Wilkinson I want obstacles scattered about the map to give the game some variety. 1h
 
-As Edwin Roy I want the map to have boundaries so that I don't wander off into nothingness. 2h
+As Edwin Roy I want the map to have clear boundaries so that the map is not infinite. 2h
 
 As Sarah Lucas I want a main menu so that I can navigate the game. 1h
+
+As Edwin Roy i want to be able to change the resolution of the game as i own multiple displays.
+
+As Edwin Roy i want to be able to play the game in windowed mode so i can easily switch to social media sites while playing.
+
+As Edwin Roy i want to be able to change the aspect ratio so that i can use my square monitor.
+
+As Sarah Lucas i want the forts to have two sets of opposing doors so that i can more easily access the forts.
+
+As Edwin Roy i want there to be several groups of enemies around the fort so that i have something to fight.
+
+As Edwin Roy i want the fort doors to open once killing more than half the enemies surrounding the fort so that i get rewarded for doing well at the game.
+
+As Adrian Wilkinson  i want the enemies to re-spawn periodically so that the game is not too easy.
+
+As Adrian Wilkinson, I want multi-player co-op so that I can enjoy the game together with my boyfriend when I have free time.
+
+As Sarah Luaus i want the enemies to be grouped together so that the enemies are organized.
+
+As Edwin Roy i want there to be a boss in each fort so that there is clear progression.
+
+As Adrian Wilkinson I want there to be several cavalry enemies around the forts so that there is a variety of enemies.
+
+As Sarah Luaus i want the roof of the forts to disappear so that i can see what i am doing.
+
+As Edwin Roy i want the bosses to explode when i defeat them so that i have a sense of accomplishment.
+
+As Edwin Roy I want the sound effects to be realistic so that I will be more immersed in the game experience.
+
+As Adrian Wilkinson i want it to be clear that i have progressed in the game when i kill a boss so that i can see that i am progressing in the game.
+*NOTE* Drawbridge candles/torches
+
+As Adrian Wilkinson i want the it a greater challenge to gain access to fight the final boss so that it feels like more of a triumph.
+
+As Adrian Wilkinson I want to have to earn the right to fight the final boss so that i cannot skip parts of the game.
+
+As Edwin Roy I want a cut scene to tell me when i can fight the final boss so that i do not waste my health fighting enemies that are not needed to kill.
+
+As Sarah Lucas I want it to be clear which menu which menu I am on so that so I can quickly navigate through the menus
+
+As Sarah Lucas I want my current selection to be highlighted so that i can tell what I'm selecting
+
+As Sarah Lucas I want to be able to easily change the options in the game so that i can customize the game to my situation
+
+As a Edwin Roy i want it to be clear how the wheelchair controls work so that i know how to control the menus
+
+As Adrian Wilkinson i want there to be multiple leader boards so that i can track different aspects of the game
+
+As Sarah Lucas I want the buttons on the menus to have animations when i change them so that I can see what my inputs do to the game
+
+As Adrian Wilkinson I want the text in the game to be clear and easy to read so that i don't need to squint.
+
+As Sarah Lucas I want the menu backgrounds to be consistent so that the art style is concise.
+
+As Sarah Lucas I want to be able to turn gore effects off so that I can play without having to see so much violence 
+
+As Edwin Roy i want the optimal button pre-selection so i can get in to the game quickly.
+
+As Sarah Lucas 
+

@@ -1,15 +1,15 @@
-Any member of the team can add new stories to this page.
+Any member of the team can add new stories to this page.  
 
-Put all new User Stories here first and format as below.
+Put all new User Stories here first and format as below.  
 
-Story = As a (role), I want (something), so that (benefit)
-Estimated Time = [1|2|4|8]hrs
-Acceptance Criteria 1 = How do we know the story is done?
-Acceptance Criteria 2 = ...
-etc...
-Status = Pending
+Story = As a (role), I want (something), so that (benefit)  
+Estimated Time = [1|2|4|8]hrs  
+Acceptance Criteria 1 = How do we know the story is done?  
+Acceptance Criteria 2 = ...  
+etc...  
+Status = Pending  
 
-### EPICS
+### EPICS  
 
 **As a gamer who likes visual aesthetics I want a consistent art style because this will keep me immersed in the game
 

@@ -81,6 +81,9 @@ As Adrian Wilkinson, I want multi-player co-op so that I can enjoy the game toge
 
 As Edwin Roy i want there to be a boss in each fort so that there is clear progression.
 
+
+As Edwin Roy I want the sound effects to be realistic so that I will be more immersed in the game experience.
+
 ### Ready Stories:  
 
 **As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  
@@ -273,137 +276,117 @@ Acceptance Criteria 5 : boss stops attacking when not mounted
 Acceptance Criteria 6 : Death placed in the right fort  
 Status = Pending  
 
+**As Sarah Luaus i want the cavalry to have varied behavior so that they are interesting to fight against**
+Estimated Time = 8Hrs  
+Acceptance Criteria 1 : Cavalry chooses between three behaviors  
+Acceptance Criteria 2 : Behavior 1, moves to intercept player as much as possible  
+Acceptance Criteria 3 : Behavior 2, remain behind the player, following them directly  
+Acceptance Criteria 4 : Behavior 3. circle around the player and attack ever 10-15 seconds  
+Status = Pending  
+
 **As Adrian Wilkinson I want there to be several cavalry enemies around the forts so that there is a variety of enemies.**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : enemies are initially present around the fort  
+Acceptance Criteria 2 : if there are less than 8 then spawn 1 cavalry when the infantry spawn
+Acceptance Criteria 3 : Cavalry has one of the 3 behaviors
 Status = Pending  
 
 **As Sarah Luaus i want the roof of the forts to disappear so that i can see what i am doing.**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : Roof fades away when the fort is entered by the player  
+Acceptance Criteria 2 : Doors close behind the player  
+Acceptance Criteria 3 : boss spawns at the opposite door  
+Acceptance Criteria 4 : Enemies stop spawning.
 Status = Pending  
 
 **As Edwin Roy i want the bosses to explode when i defeat them so that i have a sense of accomplishment.**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
-Status = Pending  
-
-**As Edwin Roy I want the sound effects to be realistic so that I will be more immersed in the game experience.**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+Estimated Time = 4 Hrs  
+Acceptance Criteria 1 : Flash of light fills the screen  
+Acceptance Criteria 2 : Fort doors open  
+Acceptance Criteria 3 : Fort gets destroyed  
+Acceptance Criteria 4 : boss has explosion effect including blood
 Status = Pending  
 
 **As Adrian Wilkinson i want it to be clear that i have progressed in the game when i kill a boss so that i can see that i am progressing in the game.**  
 *NOTE* Drawbridge candles/torches  
-Estimated Time = Hrs  
+Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : When death is defeated the right torch is extinguished  
 Acceptance Criteria 2 : when famine is defeated the left torch is extinguished  
 Status = Pending  
 
-**As Adrian Wilkinson i want the it a greater challenge to gain access to fight the final boss so that it feels like more of a triumph.**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+**As Adrian Wilkinson i want it to be a greater challenge to gain access to fight the final boss so that it feels like more of a triumph.**  
+Estimated Time = 4 Hrs  
+Acceptance Criteria 1 : 16 group points   
+Acceptance Criteria 2 : Other bosses must be defeated  
+Acceptance Criteria 3 : enemies spawn on group points
+Acceptance Criteria 4 : 50% of enemies killed to summon boss 
 Status = Pending  
 
 **As Adrian Wilkinson I want to have to earn the right to fight the final boss so that i cannot skip parts of the game.**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : Both bosses need to be killed 
+Acceptance Criteria 2 : Both torches unlit then the gate opens
 Status = Pending  
 
 **As Edwin Roy I want a cut scene to tell me when i can fight the final boss so that i do not waste my health fighting enemies that are not needed to kill.**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
-Status = Pending  
-
-**As Adrian Wilkinson I want to be able to fight horses with a lance so that the enemies have greater variety.**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
-Status = Pending  
-
-**As Sarah Lucas I want it to be clear which menu which menu I am on so that so I can quickly navigate through the menus**   
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
-Status = Pending  
-
-**As Sarah Lucas I want my current selection to be highlighted so that i can tell what I'm selecting**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
-Status = Pending  
-
-**As Sarah Lucas I want to be able to easily change the options in the game so that i can customize the game to my situation**   
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+Estimated Time = 4 Hrs  
+Acceptance Criteria 1 : Enemies pause  
+Acceptance Criteria 2 : Camera pans to drawbridge  
+Acceptance Criteria 3 : Draw bridge lowers
+Acceptance Criteria 4 : Boss and 3 cavalry emerge  
+Acceptance Criteria 5 : Draw bridge rises when last cavalry crosses
+Acceptance Criteria 6 : Camera pans back   
 Status = Pending  
 
 **As a Edwin Roy i want it to be clear how the wheelchair controls work so that i know how to control the menus**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : Images showing wheel chair controls  
+Acceptance Criteria 2 : Images show up on the main menu
+Acceptance Criteria 3 : Images disappear when player changes selection
 Status = Pending  
 
 **As Adrian Wilkinson i want there to be multiple leader boards so that i can track different aspects of the game**   
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Switching between leader boards created  
+Acceptance Criteria 2 : Completion time leader board created  
+Acceptance Criteria 3 : enemies killed leader board created  
+Acceptance Criteria 4 : Least damage taken leader board created  
 Status = Pending  
 
 **As Sarah Lucas I want the buttons on the menus to have animations when i change them so that I can see what my inputs do to the game**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Currently selected button grows in size  
+Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over   
+Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the center  
 Status = Pending  
 
 **As Adrian Wilkinson I want the text in the game to be clear and easy to read so that i don't need to squint**     
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Menu text is all the same size  
+Acceptance Criteria 2 : Menu text is all the same font type  
+Acceptance Criteria 3 : In game text is all the same size 
+Acceptance Criteria 4 : In game text is all the same font type  
 Status = Pending  
 
 **As Sarah Lucas I want the menu backgrounds to be consistent so that the art style is concise.**  
-Estimated Time = Hrs  
-Acceptance Criteria 1 :  
-Acceptance Criteria 2 :  
-Acceptance Criteria 3 :  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Menu background images created  
+Acceptance Criteria 2 : Menu background images added  
+Acceptance Criteria 3 : All menu backgrounds are similar  
 Status = Pending  
 
 **As Sarah Lucas I want to be able to turn gore effects off so that I can play without having to see so much violence**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Gore effects option added to options menu  
 Acceptance Criteria 2 : player can select from three gore options, Red blood, Green blood, Off  
-Acceptance Criteria 3 : Gore changes in game based upon selection  
+Acceptance Criteria 3 : Gore changes in game based upon selection   
 Status = Pending  
 
 **As Edwin Roy i want the optimal button pre-selection so i can get in to the game quickly.**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Play button is preselected in the main menu  
-Acceptance Criteria 2 :   
-Acceptance Criteria 3 :  
+Acceptance Criteria 2 : Options menu default is the first in the list  
+Acceptance Criteria 3 : Leader boards default selection is the completion time leader board  
 Status = Pending  
 
 **As Sarah Lucas the leader boards to be animated so that the game is fun to interact with.**  
@@ -417,3 +400,5 @@ Acceptance Criteria 1 : Main menu button bar selection loops round
 Acceptance Criteria 2 : Options menu options selection loop round  
 Acceptance Criteria 3 : Leader boards selection loop round  
 Status = Pending  
+
+### Total Time Remaining : 95 hours

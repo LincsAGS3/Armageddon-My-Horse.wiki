@@ -70,8 +70,8 @@ Status = James
 **As a Edwin Roy i want it to be clear how the wheelchair controls work so that i know how to control the menus**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Images showing wheel chair controls  
-Acceptance Criteria 2 : Images show up on the main menu
-Acceptance Criteria 3 : Images disappear when player changes selection
+Acceptance Criteria 2 : Images show up on the main menu  
+Acceptance Criteria 3 : Images disappear when player changes selection  
 Status = Thomas  
 
 **As Adrian Wilkinson i want there to be multiple leader boards so that i can track different aspects of the game**   
@@ -88,14 +88,14 @@ Acceptance Criteria 1 : Basic victory screen
 Acceptance Criteria 2 : Basic defeat screen  
 Acceptance Criteria 3 : Contains button to exit the end game state  
 Acceptance Criteria 4 : If the player was defeated, they are returned to the menu  
-Acceptance Criteria 5 : If the player was victorious they are sent to the 3 initials menu
+Acceptance Criteria 5 : If the player was victorious they are sent to the 3 initials menu  
 Status = Thomas  
 
 **As Sarah Lucas I want the buttons on the Main menu to have animations when i change them so that I can see what my inputs do to the game**  
 Estimated Time = 1Hrs  
 Acceptance Criteria 1 : Currently selected button grows in size  
 Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over   
-Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the center  
+Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the center    
 Status = Thomas  
 
 ### Sprint 1 tasks not currently assigned  
@@ -105,15 +105,15 @@ Estimated Time = 2 Hrs
 Acceptance Criteria 1 : Leader board accessed from main menu can be fully controlled with the wheelchair  
 Acceptance Criteria 2 : Leader board accessed from end of game can be fully controlled with the wheelchair  
 Acceptance Criteria 3 : Moving left in the wheelchair changes the selection on the leader board to the left  
-Acceptance Criteria 4 : Moving right in the wheelchair changes the selection on the leader board to the right 
+Acceptance Criteria 4 : Moving right in the wheelchair changes the selection on the leader board to the right  
 Status = ToDo 
 
 **As Sarah Lucas i want there to be a difficulty menu so that i can change the games difficulty.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Difficulty setting button  
 Acceptance Criteria 2 : Three settings available Easy, Medium, Hard  
-Acceptance Criteria 3 : selections defaults to medium  
-Status = ToDo
+Acceptance Criteria 3 : selections defaults to medium   
+Status = ToDo  
 
 **As Sarah Lucas i want to be able to change the difficulty so that i don't over exert myself.**  
 Estimated Time = 2 Hrs  
@@ -121,7 +121,7 @@ Acceptance Criteria 1 : Energy health changes based on setting
 Acceptance Criteria 2 : Energy speed changes based on setting  
 Acceptance Criteria 3 : Energy attack damage changed based on setting  
 Acceptance Criteria 4 : Archers accuracy changes based on setting  
-Status = ToDo 
+Status = ToDo  
 
 **As Adrian Wilkinson I want cavalry enemies to be damaged upon colliding with the avatar's lance so that the cavalry can be killed.**  
 Estimated Time = 2Hrs  
@@ -192,8 +192,8 @@ Status = ToDo
 **As Adrian Wilkinson I want there to be several cavalry enemies around the forts so that there is a variety of enemies.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : enemies are initially present around the fort  
-Acceptance Criteria 2 : if there are less than 8 then spawn 1 cavalry when the infantry spawn
-Acceptance Criteria 3 : Cavalry has one of the 3 behaviors
+Acceptance Criteria 2 : if there are less than 8 then spawn 1 cavalry when the infantry spawn  
+Acceptance Criteria 3 : Cavalry has one of the 3 behaviors  
 Status = ToDo  
 
 **As Sarah Luaus i want the roof of the forts to disappear so that i can see what i am doing.**  
@@ -201,7 +201,7 @@ Estimated Time = 2 Hrs
 Acceptance Criteria 1 : Roof fades away when the fort is entered by the player  
 Acceptance Criteria 2 : Doors close behind the player  
 Acceptance Criteria 3 : boss spawns at the opposite door  
-Acceptance Criteria 4 : Enemies stop spawning.
+Acceptance Criteria 4 : Enemies stop spawning.  
 Status = ToDo  
 
 **As Edwin Roy i want the bosses to explode when i defeat them so that i have a sense of accomplishment.**  
@@ -209,7 +209,7 @@ Estimated Time = 4 Hrs
 Acceptance Criteria 1 : Flash of light fills the screen  
 Acceptance Criteria 2 : Fort doors open  
 Acceptance Criteria 3 : Fort gets destroyed  
-Acceptance Criteria 4 : boss has explosion effect including blood
+Acceptance Criteria 4 : boss has explosion effect including blood  
 Status = ToDo  
 
 **As Adrian Wilkinson i want it to be clear that i have progressed in the game when i kill a boss so that i can see that i am progressing in the game.**  
@@ -223,31 +223,31 @@ Status = ToDo
 Estimated Time = 4 Hrs  
 Acceptance Criteria 1 : 16 group points   
 Acceptance Criteria 2 : Other bosses must be defeated  
-Acceptance Criteria 3 : enemies spawn on group points
-Acceptance Criteria 4 : 50% of enemies killed to summon boss 
+Acceptance Criteria 3 : enemies spawn on group points  
+Acceptance Criteria 4 : 50% of enemies killed to summon boss   
 Status = ToDo    
 
 **As Adrian Wilkinson I want to have to earn the right to fight the final boss so that i cannot skip parts of the game.**  
 Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : Both bosses need to be killed 
-Acceptance Criteria 2 : Both torches unlit then the gate opens
-Status = ToDo   
+Acceptance Criteria 1 : Both bosses need to be killed  
+Acceptance Criteria 2 : Both torches unlit then the gate opens  
+Status = ToDo    
 
 **As Edwin Roy I want a cut scene to tell me when i can fight the final boss so that i do not waste my health fighting enemies that are not needed to kill.**  
 Estimated Time = 4 Hrs  
 Acceptance Criteria 1 : Enemies pause  
 Acceptance Criteria 2 : Camera pans to drawbridge  
-Acceptance Criteria 3 : Draw bridge lowers
+Acceptance Criteria 3 : Draw bridge lowers  
 Acceptance Criteria 4 : Boss and 3 cavalry emerge  
-Acceptance Criteria 5 : Draw bridge rises when last cavalry crosses
+Acceptance Criteria 5 : Draw bridge rises when last cavalry crosses  
 Acceptance Criteria 6 : Camera pans back   
 Status = ToDo  
 
 **As Adrian Wilkinson I want the text in the game to be clear and easy to read so that i don't need to squint**     
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Menu text is all the same size  
-Acceptance Criteria 2 : Menu text is all the same font type  
-Acceptance Criteria 3 : In game text is all the same size 
+Acceptance Criteria 2 : Menu text is all the same font type   
+Acceptance Criteria 3 : In game text is all the same size  
 Acceptance Criteria 4 : In game text is all the same font type  
 Status = ToDo    
   
@@ -261,14 +261,14 @@ Status = ToDo
 **As Sarah Lucas the leader boards to be animated so that the game is fun to interact with.**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Sliding animation plays when the player changes selected leader board  
-Status = ToDo 
+Status = ToDo  
 
 **As Sarah Lucas I want the menu backgrounds to be consistent so that the art style is concise.**  
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Menu background images created  
 Acceptance Criteria 2 : Menu background images added  
 Acceptance Criteria 3 : All menu backgrounds are similar  
-Acceptance Criteria 4 : Menu image size is 1920 x 1080p
+Acceptance Criteria 4 : Menu image size is 1920 x 1080p  
 Status = ToDo    
 
 **As Adrian Wilkinson I want the menu button styles to be consistent so that the art style is concise.**  
@@ -277,10 +277,10 @@ Acceptance Criteria 1 : Menu button images created
 Acceptance Criteria 2 : Menu button images added  
 Acceptance Criteria 3 : All menu button are similar  
 Acceptance Criteria 4 : Buttons are rectangular with non-rounded corners  
-Acceptance Criteria 5 : Button size is 150x50 
+Acceptance Criteria 5 : Button size is 150x50  
 Acceptance Criteria 6 : Button contains only light to dark grey color  
 Acceptance Criteria 7 : Button image has some slight crack looking affects  
-Status = ToDo
+Status = ToDo  
 
 **As Adrian Wilkinson I want the Leader board background to look like a old tablet so that my score looks like it written on stone.**  
 Estimated Time = 2Hrs  

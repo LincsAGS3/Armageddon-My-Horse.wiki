@@ -9,16 +9,37 @@ ToDo - The story is as yet unassigned
 TestMe - The story has been completed and needs approval* from the group
 *Work that have been approved should have its story moved to the Completed page.
 
+In Progress  
 
+**As Adrian Wilkinson I want ground enemies to be damaged upon colliding with the avatar's sword so that they can be killed.**  
+Estimated Time = 2 Hrs
+Acceptance Criteria 1 : Player swings sword  
+Acceptance Criteria 2 : Player sword reverses direction at apex of swing distance  
+Acceptance Criteria 3 : Player sword has hit box  
+Acceptance Criteria 4 : Ground enemies take damage when colliding with sword hit box  
+Status = Adam
 
+**As Sarah Lucas i want the forts to have two sets of opposing doors so that i can more easily access the forts.**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : The forts created have two doors  
+Acceptance Criteria 2 : The fort doors are directly opposite each other  
+Acceptance Criteria 3 : The fort doors are clearly visible  
+Acceptance Criteria 4 : players avatar can go though the fort door easily  
+Status = Adam 
 
+**Ad Edwin Roy i want the enemies to find the best path to me so that when i engage with them they do not run in a random direction**
+Estimated Time = 4 Hrs  
+Acceptance Criteria 1 : Enemies look up the best path to the player  
+Acceptance Criteria 2 : All Paths are pre-calucated outside of the game  
+Status = Adam
 
-ToDO
+ToDo
 
 **As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Victory Screen  
 Acceptance Criteria 2 : Defeat Screen  
+Acceptance Criteria 3 : Contains button to exit the end game state
 Status = ToDo 
 
 **As Sarah Lucas, I want to control my avatar using my wheelchair so that my wheelchair can be used as a controller in the game.**  
@@ -41,10 +62,6 @@ Acceptance Criteria 1 : Change change the users initials by moving left and righ
 Acceptance Criteria 2 : Can click the continue button by moving forwards with the wheelchair  
 Status = ToDo 
 
-
-
-
-
 **As Sarah Lucas i want there to be a difficulty menu so that i can change the games difficulty.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Difficulty setting button  
@@ -59,16 +76,8 @@ Acceptance Criteria 2 : Energy speed changes based on setting
 Acceptance Criteria 3 : Energy attack damage changed based on setting  
 Acceptance Criteria 4 : Archers accuracy changes based on setting  
 Status = ToDo 
-  
 
 
-**As Adrian Wilkinson I want ground enemies to be damaged upon colliding with the avatar's sword so that they can be killed.**  
-Estimated Time = 2 Hrs
-Acceptance Criteria 1 : Player swings sword  
-Acceptance Criteria 2 : Player sword reverses direction at apex of swing distance  
-Acceptance Criteria 3 : Player sword has hit box  
-Acceptance Criteria 4 : Ground enemies take damage when colliding with sword hit box  
-Status = ToDo 
 
 **As Adrian Wilkinson I want cavalry enemies to be damaged upon colliding with the avatar's lance so that the cavalry can be killed.**  
 Estimated Time = 2Hrs  
@@ -95,24 +104,6 @@ Acceptance Criteria 1 : Dense forest to represent the edge of the map
 Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map
 Status = Pending  --- could be done
 
-
-**As Sarah Lucas i want the forts to have two sets of opposing doors so that i can more easily access the forts.**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : The forts created have two doors  
-Acceptance Criteria 2 : The fort doors are directly opposite each other  
-Acceptance Criteria 3 : The fort doors are clearly visible  
-Acceptance Criteria 4 : players avatar can go though the fort door easily  
-Status = ToDo
-
-
-
-
-
-
-**Ad Edwin Roy i want the enemies to find the best path to me so that when i engage with them they do not run in a random direction**
-Acceptance Criteria 1 : Enemies look up the best path to the player  
-Acceptance Criteria 2 : All Paths are pre-calucated outside of the game  
-Status = ToDo 
 
 **As Edwin Roy i want the fort doors to open once killing more than half the enemies surrounding the fort so that i get rewarded for doing well at the game.**  
 Estimated Time = 2 Hrs  

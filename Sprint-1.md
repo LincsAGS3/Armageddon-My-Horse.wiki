@@ -9,53 +9,6 @@ ToDo - The story is as yet unassigned
 TestMe - The story has been completed and needs approval* from the group
 *Work that have been approved should have its story moved to the Completed page.
 
-Thomas
-**As Adrian Wilkinson I want the menus to be controllable with my keyboard since I don't use a wheelchair.**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : Main Menu controllable with keyboard  
-Acceptance Criteria 2 : Options controllable with keyboard  
-Acceptance Criteria 3 : Leader board controllable with keyboard  
-Acceptance Criteria 4 : 3 Initials input controllable with keyboard  
-Status = Complete - Thomas
-
-**As Sarah Lucas I want a main menu so that I can navigate the game.**  
-Estimated Time = 1Hrs  
-Acceptance Criteria 1 : Main Menu created  
-Acceptance Criteria 2 : Contains the following buttons "Quit", "Play", "Options", "Leaderboards"  
-Acceptance Criteria 3 : Contains a title saying the games name  
-Status = Complete - Thomas
-
-**As Edwin Roy i want to be able to change the resolution of the game as i own multiple displays.**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : A range of different Resolutions added as a option to the options menu  
-Acceptance Criteria 2 : The games resolution changes based upon the users selection  
-Status = Complete - Thomas
-
-**As Edwin Roy i want to be able to play the game in windowed mode so i can easily switch to social media sites while playing.**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Full screen option added to options menu  
-Acceptance Criteria 2 : toggle full screen implemented  
-Status = Complete - Thomas 
-
-**As Edwin Roy i want to be able to change the aspect ratio so that i can use my square monitor.**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : A range of different aspect ratios added as a option to the options menu  
-Acceptance Criteria 2 : Aspect ratio changing implemented based upon the users selection  
-Status = Complete - Thomas  
-
-**As Edwin Roy i want the optimal button pre-selection so i can get in to the game quickly.**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Play button is preselected in the main menu  
-Acceptance Criteria 2 : Options menu default is the first in the list  
-Acceptance Criteria 3 : Leader boards default selection is the completion time leader board  
-Status = Complete - Thomas  
-
-**As Edwin Roy I want the menus to loop so that i can more easily navigate the menu.**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Main menu button bar selection loops round   
-Acceptance Criteria 2 : Options menu options selection loop round  
-Acceptance Criteria 3 : Leader boards selection loop round  
-Status = Complete - Thomas  
 
 
 

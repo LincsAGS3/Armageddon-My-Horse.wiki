@@ -47,7 +47,7 @@ Acceptance Criteria 1 : Enemies check players distance from them
 Status = Complete - Adam   
 
 **As Adrian Wilkinson I want the menus to be controllable with my keyboard since I don't use a wheelchair.**  
-Estimated Time = 2 Hrs  
+Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Main Menu controllable with keyboard  
 Acceptance Criteria 2 : Options controllable with keyboard  
 Acceptance Criteria 3 : Leader board controllable with keyboard  
@@ -83,13 +83,18 @@ Status = Complete - Thomas
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Play button is preselected in the main menu  
 Acceptance Criteria 2 : Options menu default is the first in the list  
-Acceptance Criteria 3 : Leader boards default selection is the completion time leader board  
 Status = Complete - Thomas    
 
-**As Edwin Roy I want the menus to loop so that i can more easily navigate the menu.**  
+**As Edwin Roy I want the menus to loop so that I can more easily navigate the menu.**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Main menu button bar selection loops round   
 Acceptance Criteria 2 : Options menu options selection loop round  
-Acceptance Criteria 3 : Leader boards selection loop round  
 Status = Complete - Thomas  
 
+**As Adrian Wilkinson I want to be able to save my score so that I can see how well I did the next time I play**
+Estimated Time = 1 Hrs  
+Acceptance Criteria 1 : Completion Time data sorted with the lowest time first
+Acceptance Criteria 2 : Enemies Killed data sorted with the highest number first
+Acceptance Criteria 3 : Least Damage taken data sorted with the lowest number first
+Acceptance Criteria 4 : The score is saved to the text file
+Status = Complete - Thomas  

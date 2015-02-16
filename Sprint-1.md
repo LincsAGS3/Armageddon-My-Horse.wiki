@@ -1,4 +1,4 @@
-User Stories for the first sprint go below (copied from the Wish List).
+### User Stories for the first sprint go below (copied from the Wish List).
 
 Only the Scrum Master should edit this page.
 
@@ -9,7 +9,7 @@ ToDo - The story is as yet unassigned
 TestMe - The story has been completed and needs approval* from the group
 *Work that have been approved should have its story moved to the Completed page.
 
-In Progress  
+### Week 2 tasks in Progress  
 
 **As Adrian Wilkinson I want ground enemies to be damaged upon colliding with the avatar's sword so that they can be killed.**  
 Estimated Time = 2 Hrs
@@ -27,39 +27,61 @@ Acceptance Criteria 3 : The fort doors are clearly visible
 Acceptance Criteria 4 : players avatar can go though the fort door easily  
 Status = Adam 
 
-**Ad Edwin Roy i want the enemies to find the best path to me so that when i engage with them they do not run in a random direction**
+**Ad Edwin Roy i want the enemies to find the best path to me so that when i engage with them they do not run in a random direction**  
 Estimated Time = 4 Hrs  
 Acceptance Criteria 1 : Enemies look up the best path to the player  
 Acceptance Criteria 2 : All Paths are pre-calucated outside of the game  
 Status = Adam
 
-ToDo
-
-**As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  
+**As Edwin i want to be able to use Kinect with my wheelchair so that i can control the game**  
 Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Victory Screen  
-Acceptance Criteria 2 : Defeat Screen  
-Acceptance Criteria 3 : Contains button to exit the end game state
-Status = ToDo 
+Acceptance Criteria 1 : Kinect SDK added to project  
+Acceptance Criteria 2 : Kinect wheels SDK added to the project  
+Acceptance Criteria 3 : Working within the project  
+Status = James  
 
 **As Sarah Lucas, I want to control my avatar using my wheelchair so that my wheelchair can be used as a controller in the game.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Turning the wheelchair turns the player  
 Acceptance Criteria 2 : Moving forwards and backwards controls the speed  
-Status = ToDo
+Status = James
 
-**As Sarah Lucas I want the menu to be controllable with my wheelchair so that I can navigate it.**  
-Estimated Time = 2 Hrs  
+**As Sarah Lucas I  want to be able to control the main menu with my wheelchair so that i can navigate it**
+Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Main Menu can be fully controlled with the wheelchair  
-Acceptance Criteria 2 : Options menu can be  fully controlled with the wheelchair   
-Acceptance Criteria 3 : Leader board accessed from main menu can be  fully controlled with the wheelchair  
-Acceptance Criteria 4 : Leader board accessed from end of game can be  fully  controlled with the wheelchair  
-Status = ToDo 
+Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the main menu to the left  
+Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the main menu to the right  
+Status = James  
 
 **As Sarah Lucas i want to be able to input my initials using my wheelchair so that my name is displayed on the leader board.**   
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Change change the users initials by moving left and right with the wheelchair  
 Acceptance Criteria 2 : Can click the continue button by moving forwards with the wheelchair  
+Status = James
+
+**As Sarah Lucas i want the options menu to be controllable with my wheelchair so that i am able to change the in game options**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : Options Menu can be fully controlled with the wheelchair   
+Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the options menu to the left   
+Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the options menu to the right  
+Acceptance Criteria 4 : Moving forwards accesses the sub menu so that the options can be changed  
+Status = James  
+
+### Sprint 1 tasks not currently assigned  
+
+**As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  
+Estimated Time = 1 Hrs  
+Acceptance Criteria 1 : Victory Screen  
+Acceptance Criteria 2 : Defeat Screen  
+Acceptance Criteria 3 : Contains button to exit the end game state  
+Status = ToDo  
+
+**As Sarah Lucas I want the Leader boards to be controllable with my wheelchair so that I can navigate it.**  
+Estimated Time = 2 Hrs    
+Acceptance Criteria 1 : Leader board accessed from main menu can be fully controlled with the wheelchair  
+Acceptance Criteria 2 : Leader board accessed from end of game can be fully controlled with the wheelchair  
+Acceptance Criteria 3 : Moving left in the wheelchair changes the selection on the leader board to the left  
+Acceptance Criteria 4 : Moving right in the wheelchair changes the selection on the leader board to the right 
 Status = ToDo 
 
 **As Sarah Lucas i want there to be a difficulty menu so that i can change the games difficulty.**  
@@ -77,8 +99,6 @@ Acceptance Criteria 3 : Energy attack damage changed based on setting
 Acceptance Criteria 4 : Archers accuracy changes based on setting  
 Status = ToDo 
 
-
-
 **As Adrian Wilkinson I want cavalry enemies to be damaged upon colliding with the avatar's lance so that the cavalry can be killed.**  
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Players lance always faces forwards  
@@ -92,18 +112,17 @@ Acceptance Criteria 1 : Player gains death power from killing death
 Acceptance Criteria 2 : Player gains famines power from killing famine  
 Status = ToDo  
 
-**As Adrian Wilkinson I want obstacles scattered about the map to give the game some variety.**  
-Estimated Time =  1Hrs
-Acceptance Criteria 1 : Rock/Boulders placed around the map 
-Acceptance Criteria 2 : Trees placed around the edge of the map with some dotted around  
-Status = Pending  --- could be done
+**As Adrian Wilkinson I want obstacles scattered about the map to give the game some variety.**    
+Estimated Time =  1Hrs  
+Acceptance Criteria 1 : Rock/Boulders placed around the map   
+Acceptance Criteria 2 : Trees placed around the edge of the map with some dotted around   
+Status = Pending  --- could be done  
 
 **As Edwin Roy I want the map to have clear boundaries so that the map is not infinite.**  
 Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Dense forest to represent the edge of the map
-Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map
-Status = Pending  --- could be done
-
+Acceptance Criteria 1 : Dense forest to represent the edge of the map  
+Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map  
+Status = Pending  --- could be done  
 
 **As Edwin Roy i want the fort doors to open once killing more than half the enemies surrounding the fort so that i get rewarded for doing well at the game.**  
 Estimated Time = 2 Hrs  
@@ -113,9 +132,9 @@ Status = ToDo
 
 **As Adrian Wilkinson i want the enemies to re-spawn periodically so that the game is not too easy.**  
 Estimated Time = 1Hrs  
-Acceptance Criteria 1 : 16 Infantry start spawn every 10 seconds
-Acceptance Criteria 2 : Infantry spawn one at a time over 10 seconds
-Status = ToDo 
+Acceptance Criteria 1 : 16 Infantry start spawn every 10 seconds  
+Acceptance Criteria 2 : Infantry spawn one at a time over 10 seconds  
+Status = ToDo  
 
 **As Edwin Roy i want Famine to be placed in the left fort so that know exactly who will be fighting when i enter the left fort**  
 Estimated Time = 4Hrs  
@@ -138,7 +157,7 @@ Acceptance Criteria 5 : boss stops attacking when not mounted
 Acceptance Criteria 6 : Death placed in the right fort  
 Status = ToDo  
 
-**As Sarah Luaus i want the cavalry to have varied behavior so that they are interesting to fight against**
+**As Sarah Luaus i want the cavalry to have varied behavior so that they are interesting to fight against**  
 Estimated Time = 8Hrs  
 Acceptance Criteria 1 : Cavalry chooses between three behaviors  
 Acceptance Criteria 2 : Behavior 1, moves to intercept player as much as possible  

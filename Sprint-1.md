@@ -46,7 +46,7 @@ Acceptance Criteria 1 : Turning the wheelchair turns the player
 Acceptance Criteria 2 : Moving forwards and backwards controls the speed  
 Status = James
 
-**As Sarah Lucas I  want to be able to control the main menu with my wheelchair so that i can navigate it**
+**As Sarah Lucas I  want to be able to control the main menu with my wheelchair so that i can navigate it**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Main Menu can be fully controlled with the wheelchair  
 Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the main menu to the left  
@@ -80,8 +80,10 @@ Acceptance Criteria 1 : Leader board Menu screen created
 Acceptance Criteria 2 : Completion time leader board can be displayed  
 Acceptance Criteria 3 : enemies killed leader board can be displayed  
 Acceptance Criteria 4 : Least damage taken leader board can be displayed  
-Acceptance Criteria 5 : Pressing the arrow keys changes the leader board selection    
-Acceptance Criteria 6 : contains button to the main menu  
+Acceptance Criteria 5 : Pressing the arrow keys changes the leader board selection  
+Acceptance Criteria 6 : Leader board display are looped, can continue turning ether left or right continuously     
+Acceptance Criteria 7 : contains button to the main menu  
+Acceptance Criteria 8 : Leader boards default selection is the completion time leader board  
 Status = Thomas 
 
 **As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  
@@ -95,9 +97,9 @@ Status = Thomas
 
 **As Sarah Lucas I want the buttons on the Main menu to have animations when i change them so that I can see what my inputs do to the game**  
 Estimated Time = 1Hrs  
-Acceptance Criteria 1 : Currently selected button grows in size  
+Acceptance Criteria 1 : Currently selected button grows in size slightly   
 Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over   
-Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the center    
+Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the centre    
 Status = Thomas  
 
 ### Sprint 1 tasks not currently assigned  

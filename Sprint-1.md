@@ -76,12 +76,12 @@ Status = Thomas
 
 **As Adrian Wilkinson i want there to be multiple leader boards so that i can track different aspects of the game**   
 Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Leader board Menu screen created
-Acceptance Criteria 2 : Completion time leader board can be displayed
-Acceptance Criteria 3 : enemies killed leader board can be displayed
-Acceptance Criteria 4 : Least damage taken leader board can be displayed
-Acceptance Criteria 5 : Pressing the arrow keys changes the leader board selection  
-Acceptance Criteria 6 : contains button to the main menu
+Acceptance Criteria 1 : Leader board Menu screen created  
+Acceptance Criteria 2 : Completion time leader board can be displayed  
+Acceptance Criteria 3 : enemies killed leader board can be displayed  
+Acceptance Criteria 4 : Least damage taken leader board can be displayed  
+Acceptance Criteria 5 : Pressing the arrow keys changes the leader board selection    
+Acceptance Criteria 6 : contains button to the main menu  
 Status = Thomas 
 
 **As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  

@@ -67,14 +67,38 @@ Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on 
 Acceptance Criteria 4 : Moving forwards accesses the sub menu so that the options can be changed  
 Status = James  
 
-### Sprint 1 tasks not currently assigned  
+**As a Edwin Roy i want it to be clear how the wheelchair controls work so that i know how to control the menus**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : Images showing wheel chair controls  
+Acceptance Criteria 2 : Images show up on the main menu
+Acceptance Criteria 3 : Images disappear when player changes selection
+Status = Thomas  
+
+**As Adrian Wilkinson i want there to be multiple leader boards so that i can track different aspects of the game**   
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Switching between leader boards created  
+Acceptance Criteria 2 : Completion time leader board created  
+Acceptance Criteria 3 : enemies killed leader board created  
+Acceptance Criteria 4 : Least damage taken leader board created  
+Status = Thomas 
 
 **As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  
 Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Victory Screen  
-Acceptance Criteria 2 : Defeat Screen  
+Acceptance Criteria 1 : Basic victory screen  
+Acceptance Criteria 2 : Basic defeat screen  
 Acceptance Criteria 3 : Contains button to exit the end game state  
-Status = ToDo  
+Acceptance Criteria 4 : If the player was defeated, they are returned to the menu  
+Acceptance Criteria 5 : If the player was victorious they are sent to the 3 initials menu
+Status = Thomas  
+
+**As Sarah Lucas I want the buttons on the Main menu to have animations when i change them so that I can see what my inputs do to the game**  
+Estimated Time = 1Hrs  
+Acceptance Criteria 1 : Currently selected button grows in size  
+Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over   
+Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the center  
+Status = Thomas  
+
+### Sprint 1 tasks not currently assigned  
 
 **As Sarah Lucas I want the Leader boards to be controllable with my wheelchair so that I can navigate it.**  
 Estimated Time = 2 Hrs    
@@ -219,28 +243,6 @@ Acceptance Criteria 5 : Draw bridge rises when last cavalry crosses
 Acceptance Criteria 6 : Camera pans back   
 Status = ToDo  
 
-**As a Edwin Roy i want it to be clear how the wheelchair controls work so that i know how to control the menus**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : Images showing wheel chair controls  
-Acceptance Criteria 2 : Images show up on the main menu
-Acceptance Criteria 3 : Images disappear when player changes selection
-Status = ToDo    
-
-**As Adrian Wilkinson i want there to be multiple leader boards so that i can track different aspects of the game**   
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Switching between leader boards created  
-Acceptance Criteria 2 : Completion time leader board created  
-Acceptance Criteria 3 : enemies killed leader board created  
-Acceptance Criteria 4 : Least damage taken leader board created  
-Status = ToDo   
-
-**As Sarah Lucas I want the buttons on the menus to have animations when i change them so that I can see what my inputs do to the game**  
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Currently selected button grows in size  
-Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over   
-Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the center  
-Status = ToDo    
-
 **As Adrian Wilkinson I want the text in the game to be clear and easy to read so that i don't need to squint**     
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Menu text is all the same size  
@@ -248,14 +250,7 @@ Acceptance Criteria 2 : Menu text is all the same font type
 Acceptance Criteria 3 : In game text is all the same size 
 Acceptance Criteria 4 : In game text is all the same font type  
 Status = ToDo    
-
-**As Sarah Lucas I want the menu backgrounds to be consistent so that the art style is concise.**  
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Menu background images created  
-Acceptance Criteria 2 : Menu background images added  
-Acceptance Criteria 3 : All menu backgrounds are similar  
-Status = ToDo    
-
+  
 **As Sarah Lucas I want to be able to turn gore effects off so that I can play without having to see so much violence**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Gore effects option added to options menu  
@@ -268,7 +263,35 @@ Estimated Time = 1 Hrs
 Acceptance Criteria 1 : Sliding animation plays when the player changes selected leader board  
 Status = ToDo 
 
-### Total Time Remaining : 95 hours
+**As Sarah Lucas I want the menu backgrounds to be consistent so that the art style is concise.**  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Menu background images created  
+Acceptance Criteria 2 : Menu background images added  
+Acceptance Criteria 3 : All menu backgrounds are similar  
+Acceptance Criteria 4 : Menu image size is 1920 x 1080p
+Status = ToDo    
+
+**As Adrian Wilkinson I want the menu button styles to be consistent so that the art style is concise.**  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Menu button images created  
+Acceptance Criteria 2 : Menu button images added  
+Acceptance Criteria 3 : All menu button are similar  
+Acceptance Criteria 4 : Buttons are rectangular with non-rounded corners  
+Acceptance Criteria 5 : Button size is 150x50 
+Acceptance Criteria 6 : Button contains only light to dark grey color  
+Acceptance Criteria 7 : Button image has some slight crack looking affects  
+Status = ToDo
+
+**As Adrian Wilkinson I want the Leader board background to look like a old tablet so that my score looks like it written on stone.**  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Leader board background images created  
+Acceptance Criteria 2 : Leader board background images added  
+Acceptance Criteria 3 : Rectangular shape with rounded edges  
+Acceptance Criteria 4 : Contains only light to dark grey color  
+Acceptance Criteria 5 : image has some slight crack looking affects  
+Status = ToDo   
+
+### Total Time Remaining : 61 hours
 
 ##User stories  
 

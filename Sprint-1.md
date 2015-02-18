@@ -12,7 +12,7 @@ TestMe - The story has been completed and needs approval* from the group
 ### Week 2 tasks in Progress  
 
 **As Adrian Wilkinson I want ground enemies to be damaged upon colliding with the avatar's sword so that they can be killed.**  
-Estimated Time = 2 Hrs
+Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Player swings sword  
 Acceptance Criteria 2 : Player sword reverses direction at apex of swing distance  
 Acceptance Criteria 3 : Player sword has hit box  

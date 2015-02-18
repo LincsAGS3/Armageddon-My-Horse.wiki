@@ -95,7 +95,7 @@ Acceptance Criteria 4 : If the player was defeated, they are returned to the men
 Acceptance Criteria 5 : If the player was victorious they are sent to the 3 initials menu  
 Status = Thomas  
 
-**As Sarah Lucas I want the buttons on the Main menu to have animations when i change them so that I can see what my inputs do to the game**  
+**As Sarah Lucas I want the buttons on the Main menu to have animations when i change them so that I can see what my inputs do to the game**    
 Estimated Time = 1Hrs  
 Acceptance Criteria 1 : Currently selected button grows in size slightly   
 Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over   
@@ -108,8 +108,9 @@ Acceptance Criteria 1 : Menu background images created
 Acceptance Criteria 2 : Menu background images added  
 Acceptance Criteria 3 : All menu backgrounds are similar  
 Acceptance Criteria 4 : Menu image size is 1920 x 1080p  
-Status = Will    
-**NOTE - Check 4.2.1 to 4.2.4 of the design document for examples** 
+**NOTE - Check 4.2.1 to 4.2.4 of the design document for examples**    
+Status = Will  
+ 
 
 **As Adrian Wilkinson I want the menu button styles to be consistent so that the art style is concise.**  
 Estimated Time = 2Hrs  
@@ -120,8 +121,8 @@ Acceptance Criteria 4 : Buttons are rectangular with non-rounded corners
 Acceptance Criteria 5 : Button size is 150x50  
 Acceptance Criteria 6 : Button contains only light to dark grey color  
 Acceptance Criteria 7 : Button image has some slight crack looking affects  
+**NOTE - Check 4.2.1 of the design document for example**   
 Status = Will  
-**NOTE - Check 4.2.1 of the design document for example** 
 
 **As Adrian Wilkinson I want the Leader board background to look like a old tablet so that my score looks like it written on stone.**  
 Estimated Time = 2Hrs  
@@ -130,8 +131,8 @@ Acceptance Criteria 2 : Leader board background images added
 Acceptance Criteria 3 : Rectangular shape with rounded edges  
 Acceptance Criteria 4 : Contains only light to dark grey color  
 Acceptance Criteria 5 : image has some slight crack looking affects  
+**NOTE - Check 4.2.4 of the design document for example**  
 Status = Will 
-**NOTE - Check 4.2.4 of the design document for example** 
 
 **As Sarah Lucas I want the options screen arrows to have the same look at the buttons so that the art style is consistent**  
 Estimated Time = 1Hrs  
@@ -140,9 +141,9 @@ Acceptance Criteria 2 : Right arrow icon created
 Acceptance Criteria 3 : Rectangular shape with a tapered triangular arrow  
 Acceptance Criteria 4 : Contains only light to dark grey color  
 Acceptance Criteria 5 : image has some slight crack looking affects  
-Acceptance Criteria 6 : icon size is 50x50 
-Status = Will 
+Acceptance Criteria 6 : icon size is 50x50  
 **NOTE - Check 4.2.2 of the design document for example**  
+Status = Will  
 
 **As Sarah Lucas I want the selection icon to change on the options menu so that I can easily tell which option I am changing**  
 Estimated Time = 1Hrs  
@@ -153,9 +154,9 @@ Acceptance Criteria 4 : Diamond icon size is 15x15
 Acceptance Criteria 5 : Rectangular box icon size is 300x60  
 Acceptance Criteria 6 : both icons contains only light grey colors  
 Acceptance Criteria 7 : image has some slight crack looking affects  
-Status = Will 
 **NOTE - Check 4.2.2 of the design document for example**  
-
+Status = Will  
+  
 ### Sprint 1 tasks not currently assigned  
 
 **As Sarah Lucas I want the Leader boards to be controllable with my wheelchair so that I can navigate it.**  
@@ -198,13 +199,13 @@ Status = ToDo
 Estimated Time =  1Hrs  
 Acceptance Criteria 1 : Rock/Boulders placed around the map   
 Acceptance Criteria 2 : Trees placed around the edge of the map with some dotted around   
-Status = Pending  --- could be done  
+Status = Will - TestMe   
 
 **As Edwin Roy I want the map to have clear boundaries so that the map is not infinite.**  
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Dense forest to represent the edge of the map  
 Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map  
-Status = Pending  --- could be done  
+Status = Will - TestMe  
 
 **As Edwin Roy i want the fort doors to open once killing more than half the enemies surrounding the fort so that i get rewarded for doing well at the game.**  
 Estimated Time = 2 Hrs  
@@ -332,4 +333,3 @@ Status = ToDo
 -As a gamer I want the enemies to be consistent in their behaviour so that I can predict their movements and plan my next actions.  
 -As Edwin Roy, I want a variety of enemies so that I can try to discover all of them.  
 -As Lucy River I want the ability to pause and/or save the game at any point so that I will be able to return to where I finished off at a later time.  
-

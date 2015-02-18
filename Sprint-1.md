@@ -195,18 +195,6 @@ Acceptance Criteria 1 : Player gains death power from killing death
 Acceptance Criteria 2 : Player gains famines power from killing famine  
 Status = ToDo  
 
-**As Adrian Wilkinson I want obstacles scattered about the map to give the game some variety.**    
-Estimated Time =  1Hrs  
-Acceptance Criteria 1 : Rock/Boulders placed around the map   
-Acceptance Criteria 2 : Trees placed around the edge of the map with some dotted around   
-Status = Will - TestMe   
-
-**As Edwin Roy I want the map to have clear boundaries so that the map is not infinite.**  
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Dense forest to represent the edge of the map  
-Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map  
-Status = Will - TestMe  
-
 **As Edwin Roy i want the fort doors to open once killing more than half the enemies surrounding the fort so that i get rewarded for doing well at the game.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 :  Open fort door when 64 of the local Enemies are killed  

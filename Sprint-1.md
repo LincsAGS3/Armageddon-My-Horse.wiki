@@ -74,7 +74,7 @@ Acceptance Criteria 2 : Image is displayed on the main menu
 Acceptance Criteria 3 : Images size is 1200x400  
 Acceptance Criteria 4 : Images background is transparent   
 Acceptance Criteria 5 : Image disappears when player changes selection  
-Status = Thomas  
+Status = Thomas -- TestMe
 
 **As Adrian Wilkinson I want there to be multiple leader boards so that I can track different aspects of the game**   
 Estimated Time = 2Hrs  
@@ -96,7 +96,7 @@ Acceptance Criteria 3 : Both screens on main game scene
 Acceptance Criteria 4 : Contains button to exit the end game state  
 Acceptance Criteria 5 : If the player was defeated, they are returned to the menu  
 Acceptance Criteria 6 : If the player was victorious they are sent to the 3 initials menu  
-Status = Thomas  
+Status = Thomas -- TestMe
 
 **As Sarah Lucas I want the buttons on the Main menu to have animations when I change them so that I can see what my inputs do to the game**    
 Estimated Time = 2Hrs  

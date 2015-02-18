@@ -69,12 +69,14 @@ Status = James
 
 **As a Edwin Roy i want it to be clear how the wheelchair controls work so that i know how to control the menus**  
 Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : Images showing wheel chair controls  
-Acceptance Criteria 2 : Images show up on the main menu  
-Acceptance Criteria 3 : Images disappear when player changes selection  
+Acceptance Criteria 1 : Image showing wheel chair controls  
+Acceptance Criteria 2 : Image shows up on the main menu  
+Acceptance Criteria 3 : Images size is 500x150  
+Acceptance Criteria 4 : Images background is transparent   
+Acceptance Criteria 5 : Image disappear when player changes selection  
 Status = Thomas  
 
-**As Adrian Wilkinson i want there to be multiple leader boards so that i can track different aspects of the game**   
+**As Adrian Wilkinson I want there to be multiple leader boards so that i can track different aspects of the game**   
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Leader board Menu screen created  
 Acceptance Criteria 2 : Completion time leader board can be displayed  
@@ -84,21 +86,22 @@ Acceptance Criteria 5 : Pressing the arrow keys changes the leader board selecti
 Acceptance Criteria 6 : Leader board display are looped, can continue turning ether left or right continuously     
 Acceptance Criteria 7 : contains button to the main menu  
 Acceptance Criteria 8 : Leader boards default selection is the completion time leader board  
-Status = Thomas 
+Status = Thomas -- TestMe
 
 **As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  
 Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Basic victory screen  
-Acceptance Criteria 2 : Basic defeat screen  
-Acceptance Criteria 3 : Contains button to exit the end game state  
-Acceptance Criteria 4 : If the player was defeated, they are returned to the menu  
-Acceptance Criteria 5 : If the player was victorious they are sent to the 3 initials menu  
+Acceptance Criteria 1 : Basic victory screen canvas  
+Acceptance Criteria 2 : Basic defeat screen canvas  
+Acceptance Criteria 3 : Both screens on main game scene  
+Acceptance Criteria 4 : Contains button to exit the end game state  
+Acceptance Criteria 5 : If the player was defeated, they are returned to the menu  
+Acceptance Criteria 6 : If the player was victorious they are sent to the 3 initials menu  
 Status = Thomas  
 
-**As Sarah Lucas I want the buttons on the Main menu to have animations when i change them so that I can see what my inputs do to the game**    
+**As Sarah Lucas I want the buttons on the Main menu to have animations when I change them so that I can see what my inputs do to the game**    
 Estimated Time = 1Hrs  
 Acceptance Criteria 1 : Currently selected button grows in size slightly   
-Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over   
+Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over time    
 Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the centre    
 Status = Thomas  
 

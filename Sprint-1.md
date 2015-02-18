@@ -68,8 +68,8 @@ Acceptance Criteria 4 : Moving forwards accesses the sub menu so that the option
 Status = James  
 
 **As a Edwin Roy I want it to be clear how the wheelchair controls work so that I know how to control the menus**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : create Image showing wheel chair controls  
+Estimated Time = 1 Hrs  
+Acceptance Criteria 1 : create basic image showing wheel chair controls  
 Acceptance Criteria 2 : Image is displayed on the main menu  
 Acceptance Criteria 3 : Images size is 1200x400  
 Acceptance Criteria 4 : Images background is transparent   
@@ -99,7 +99,7 @@ Acceptance Criteria 6 : If the player was victorious they are sent to the 3 init
 Status = Thomas  
 
 **As Sarah Lucas I want the buttons on the Main menu to have animations when I change them so that I can see what my inputs do to the game**    
-Estimated Time = 1Hrs  
+Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Currently selected button grows in size slightly   
 Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over time    
 Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the centre    

@@ -67,16 +67,16 @@ Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on 
 Acceptance Criteria 4 : Moving forwards accesses the sub menu so that the options can be changed  
 Status = James  
 
-**As a Edwin Roy i want it to be clear how the wheelchair controls work so that i know how to control the menus**  
+**As a Edwin Roy I want it to be clear how the wheelchair controls work so that I know how to control the menus**  
 Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : Image showing wheel chair controls  
-Acceptance Criteria 2 : Image shows up on the main menu  
-Acceptance Criteria 3 : Images size is 500x150  
+Acceptance Criteria 1 : create Image showing wheel chair controls  
+Acceptance Criteria 2 : Image is displayed on the main menu  
+Acceptance Criteria 3 : Images size is 1200x400  
 Acceptance Criteria 4 : Images background is transparent   
-Acceptance Criteria 5 : Image disappear when player changes selection  
+Acceptance Criteria 5 : Image disappears when player changes selection  
 Status = Thomas  
 
-**As Adrian Wilkinson I want there to be multiple leader boards so that i can track different aspects of the game**   
+**As Adrian Wilkinson I want there to be multiple leader boards so that I can track different aspects of the game**   
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Leader board Menu screen created  
 Acceptance Criteria 2 : Completion time leader board can be displayed  

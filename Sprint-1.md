@@ -112,7 +112,6 @@ Acceptance Criteria 5 : Menu image background colour is black
 Acceptance Criteria 5 : Menu image is animated with white/grey smoke that fades in and out    
 **NOTE - Check 4.2.1 to 4.2.4 of the design document for examples**    
 Status = Will  
- 
 
 **As Adrian Wilkinson I want the menu button styles to be consistent so that the art style is concise.**  
 Estimated Time = 2Hrs  
@@ -133,7 +132,7 @@ Acceptance Criteria 2 : Leader board background images added
 Acceptance Criteria 3 : Rectangular shape with rounded edges  
 Acceptance Criteria 4 : Contains only light to dark grey color  
 Acceptance Criteria 5 : image has some slight crack looking affects  
-Acceptance Criteria 5 : image size is 250x300    
+Acceptance Criteria 6 : image size is 250x300    
 **NOTE - Check 4.2.4 of the design document for example**  
 Status = Will 
 

@@ -91,10 +91,22 @@ Acceptance Criteria 1 : Main menu button bar selection loops round
 Acceptance Criteria 2 : Options menu options selection loop round  
 Status = Complete - Thomas  
 
-**As Adrian Wilkinson I want to be able to save my score so that I can see how well I did the next time I play**
+**As Adrian Wilkinson I want to be able to save my score so that I can see how well I did the next time I play**  
 Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Completion Time data sorted with the lowest time first
-Acceptance Criteria 2 : Enemies Killed data sorted with the highest number first
-Acceptance Criteria 3 : Least Damage taken data sorted with the lowest number first
-Acceptance Criteria 4 : The score is saved to the text file
+Acceptance Criteria 1 : Completion Time data sorted with the lowest time first  
+Acceptance Criteria 2 : Enemies Killed data sorted with the highest number first  
+Acceptance Criteria 3 : Least Damage taken data sorted with the lowest number first  
+Acceptance Criteria 4 : The score is saved to the text file  
 Status = Complete - Thomas  
+
+**As Adrian Wilkinson I want obstacles scattered about the map to give the game some variety.**    
+Estimated Time =  1Hrs  
+Acceptance Criteria 1 : Rock/Boulders placed around the map   
+Acceptance Criteria 2 : Trees placed around the edge of the map with some dotted around   
+Status = Will    
+
+**As Edwin Roy I want the map to have clear boundaries so that the map is not infinite.**  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Dense forest to represent the edge of the map  
+Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map  
+Status = Will   

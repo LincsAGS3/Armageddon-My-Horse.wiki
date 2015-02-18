@@ -108,6 +108,8 @@ Acceptance Criteria 1 : Menu background images created
 Acceptance Criteria 2 : Menu background images added  
 Acceptance Criteria 3 : All menu backgrounds are similar  
 Acceptance Criteria 4 : Menu image size is 1920 x 1080p  
+Acceptance Criteria 5 : Menu image background colour is black     
+Acceptance Criteria 5 : Menu image is animated with white/grey smoke that fades in and out    
 **NOTE - Check 4.2.1 to 4.2.4 of the design document for examples**    
 Status = Will  
  
@@ -131,6 +133,7 @@ Acceptance Criteria 2 : Leader board background images added
 Acceptance Criteria 3 : Rectangular shape with rounded edges  
 Acceptance Criteria 4 : Contains only light to dark grey color  
 Acceptance Criteria 5 : image has some slight crack looking affects  
+Acceptance Criteria 5 : image size is 250x300    
 **NOTE - Check 4.2.4 of the design document for example**  
 Status = Will 
 

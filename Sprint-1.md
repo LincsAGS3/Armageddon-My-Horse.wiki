@@ -122,7 +122,7 @@ Acceptance Criteria 1 : Menu button images created
 Acceptance Criteria 2 : Menu button images added  
 Acceptance Criteria 3 : All menu button are similar  
 Acceptance Criteria 4 : Buttons are rectangular with non-rounded corners  
-Acceptance Criteria 5 : Button size is 150x50  
+Acceptance Criteria 5 : Button size is 300x100    
 Acceptance Criteria 6 : Button contains only light to dark grey color  
 Acceptance Criteria 7 : Button image has some slight crack looking affects  
 **NOTE - Check 4.2.1 of the design document for example**   
@@ -135,7 +135,7 @@ Acceptance Criteria 2 : Leader board background images added
 Acceptance Criteria 3 : Rectangular shape with rounded edges  
 Acceptance Criteria 4 : Contains only light to dark grey color  
 Acceptance Criteria 5 : image has some slight crack looking affects  
-Acceptance Criteria 6 : image size is 250x300    
+Acceptance Criteria 6 : image size is 500x750    
 **NOTE - Check 4.2.4 of the design document for example**  
 Status = Will 
 
@@ -146,7 +146,7 @@ Acceptance Criteria 2 : Right arrow icon created
 Acceptance Criteria 3 : Rectangular shape with a tapered triangular arrow  
 Acceptance Criteria 4 : Contains only light to dark grey color  
 Acceptance Criteria 5 : image has some slight crack looking affects  
-Acceptance Criteria 6 : icon size is 50x50  
+Acceptance Criteria 6 : icon size is 100x100  
 **NOTE - Check 4.2.2 of the design document for example**  
 Status = Will  
 
@@ -155,8 +155,8 @@ Estimated Time = 1Hrs
 Acceptance Criteria 1 : Two icons created  
 Acceptance Criteria 2 : Diamond basic selection icon created  
 Acceptance Criteria 3 : Rectangular box icon created   
-Acceptance Criteria 4 : Diamond icon size is 15x15  
-Acceptance Criteria 5 : Rectangular box icon size is 300x60  
+Acceptance Criteria 4 : Diamond icon size is 25x25  
+Acceptance Criteria 5 : Rectangular box icon size is 650x60  
 Acceptance Criteria 6 : both icons contains only light grey colors  
 Acceptance Criteria 7 : image has some slight crack looking affects  
 **NOTE - Check 4.2.2 of the design document for example**  

@@ -46,44 +46,6 @@ Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on 
 Acceptance Criteria 4 : Moving forwards accesses the sub menu so that the options can be changed  
 Status = James  
 
-**As a Edwin Roy I want it to be clear how the wheelchair controls work so that I know how to control the menus**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : create basic image showing wheel chair controls  
-Acceptance Criteria 2 : Image is displayed on the main menu  
-Acceptance Criteria 3 : Images size is 1200x400  
-Acceptance Criteria 4 : Images background is transparent   
-Acceptance Criteria 5 : Image disappears when player changes selection  
-Status = Thomas -- TestMe  
-
-**As Adrian Wilkinson I want there to be multiple leader boards so that I can track different aspects of the game**   
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Leader board Menu screen created  
-Acceptance Criteria 2 : Completion time leader board can be displayed  
-Acceptance Criteria 3 : enemies killed leader board can be displayed  
-Acceptance Criteria 4 : Least damage taken leader board can be displayed  
-Acceptance Criteria 5 : Pressing the arrow keys changes the leader board selection  
-Acceptance Criteria 6 : Leader board display are looped, can continue turning ether left or right continuously     
-Acceptance Criteria 7 : contains button to the main menu  
-Acceptance Criteria 8 : Leader boards default selection is the completion time leader board  
-Status = Thomas -- TestMe  
-
-**As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Basic victory screen canvas  
-Acceptance Criteria 2 : Basic defeat screen canvas  
-Acceptance Criteria 3 : Both screens on main game scene  
-Acceptance Criteria 4 : Contains button to exit the end game state  
-Acceptance Criteria 5 : If the player was defeated, they are returned to the menu  
-Acceptance Criteria 6 : If the player was victorious they are sent to the 3 initials menu  
-Status = Thomas -- TestMe  
-
-**As Sarah Lucas I want the buttons on the Main menu to have animations when I change them so that I can see what my inputs do to the game**    
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Currently selected button grows in size slightly   
-Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over time    
-Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the centre    
-Status = Thomas  -- TestMe   
-
 **As Sarah Lucas I want the menu backgrounds to be consistent so that the art style is concise.**  
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Menu background images created  

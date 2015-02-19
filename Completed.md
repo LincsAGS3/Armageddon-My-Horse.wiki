@@ -15,7 +15,7 @@ Status = Completed - James
 
 **As Adrian Wilkinson I want my avatar to be controllable with a keyboard since I don't use a wheelchair.**  
 Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : Player can move left and right withe the keyboard  
+Acceptance Criteria 1 : Player can move left and right with the keyboard  
 Acceptance Criteria 2 : Player can speed up and slow down with the keyboard  
 Status = Complete - James   
 
@@ -41,7 +41,7 @@ Acceptance Criteria 3 : Collision processing must stop
 Acceptance Criteria 4 : AI must stop  
 Status = Complete - Adam  
 
-**As Edwin Roy i want the enemies to only respond to me when i am close to them so that i do not get overwhelmed**  
+**As Edwin Roy I want the enemies to only respond to me when I am close to them so that I do not get overwhelmed**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Enemies check players distance from them  
 Status = Complete - Adam   
@@ -61,25 +61,25 @@ Acceptance Criteria 2 : Contains the following buttons "Quit", "Play", "Options"
 Acceptance Criteria 3 : Contains a title saying the games name  
 Status = Complete - Thomas  
 
-**As Edwin Roy i want to be able to change the resolution of the game as i own multiple displays.**  
+**As Edwin Roy I want to be able to change the resolution of the game as I own multiple displays.**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : A range of different Resolutions added as a option to the options menu  
 Acceptance Criteria 2 : The games resolution changes based upon the users selection  
 Status = Complete - Thomas  
 
-**As Edwin Roy i want to be able to play the game in windowed mode so i can easily switch to social media sites while playing.**  
+**As Edwin Roy I want to be able to play the game in windowed mode so I can easily switch to social media sites while playing.**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Full screen option added to options menu  
 Acceptance Criteria 2 : toggle full screen implemented  
 Status = Complete - Thomas   
 
-**As Edwin Roy i want to be able to change the aspect ratio so that i can use my square monitor.**  
+**As Edwin Roy I want to be able to change the aspect ratio so that I can use my square monitor.**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : A range of different aspect ratios added as a option to the options menu  
 Acceptance Criteria 2 : Aspect ratio changing implemented based upon the users selection  
 Status = Complete - Thomas    
 
-**As Edwin Roy i want the optimal button pre-selection so i can get in to the game quickly.**  
+**As Edwin Roy I want the optimal button pre-selection so I can get in to the game quickly.**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Play button is preselected in the main menu  
 Acceptance Criteria 2 : Options menu default is the first in the list  

@@ -11,27 +11,6 @@ TestMe - The story has been completed and needs approval* from the group
 
 ### Week 2 tasks in Progress  
 
-**As Adrian Wilkinson I want ground enemies to be damaged upon colliding with the avatar's sword so that they can be killed.**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : Player swings sword  
-Acceptance Criteria 2 : Player sword reverses direction at apex of swing distance  
-Acceptance Criteria 3 : Player sword has hit box  
-Acceptance Criteria 4 : Ground enemies take damage when colliding with sword hit box  
-Status = Adam  -- TestMe
-
-**As Sarah Lucas I want the forts to have two sets of opposing doors so that I can more easily access the forts.**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : The forts created have two doors  
-Acceptance Criteria 2 : The fort doors are directly opposite each other  
-Acceptance Criteria 3 : The fort doors are clearly visible  
-Acceptance Criteria 4 : players avatar can go though the fort door easily  
-Status = Adam  -- TestMe 
-
-**Ad Edwin Roy I want the enemies to find the best path to me so that when I engage with them they do not run in a random direction**  
-Estimated Time = 4 Hrs  
-Acceptance Criteria 1 : Enemies look up the best path to the player  
-Acceptance Criteria 2 : All Paths are pre-calucated outside of the game  
-Status = Adam  -- TestMe
 
 **As Edwin I want to be able to use Kinect with my wheelchair so that I can control the game**  
 Estimated Time = 1 Hrs  

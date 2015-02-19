@@ -110,3 +110,65 @@ Estimated Time = 2Hrs
 Acceptance Criteria 1 : Dense forest to represent the edge of the map  
 Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map  
 Status = Will   
+
+### Sprint 1 - Week 2  
+
+**As Adrian Wilkinson I want ground enemies to be damaged upon colliding with the avatar's sword so that they can be killed.**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : Player swings sword  
+Acceptance Criteria 2 : Player sword reverses direction at apex of swing distance  
+Acceptance Criteria 3 : Player sword has hit box  
+Acceptance Criteria 4 : Ground enemies take damage when colliding with sword hit box  
+Status = Complete - Adam  
+
+**As Sarah Lucas I want the forts to have two sets of opposing doors so that I can more easily access the forts.**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : The forts created have two doors  
+Acceptance Criteria 2 : The fort doors are directly opposite each other  
+Acceptance Criteria 3 : The fort doors are clearly visible  
+Acceptance Criteria 4 : players avatar can go though the fort door easily  
+Status = Complete - Adam  
+
+**Ad Edwin Roy I want the enemies to find the best path to me so that when I engage with them they do not run in a random direction**  
+Estimated Time = 4 Hrs  
+Acceptance Criteria 1 : Enemies look up the best path to the player  
+Acceptance Criteria 2 : All Paths are pre-calucated outside of the game  
+Status = Complete - Adam  
+
+**As a Edwin Roy I want it to be clear how the wheelchair controls work so that I know how to control the menus**  
+Estimated Time = 1 Hrs  
+Acceptance Criteria 1 : create basic image showing wheel chair controls  
+Acceptance Criteria 2 : Image is displayed on the main menu  
+Acceptance Criteria 3 : Images size is 1200x400  
+Acceptance Criteria 4 : Images background is transparent   
+Acceptance Criteria 5 : Image disappears when player changes selection  
+Status = Complete - Thomas  
+
+**As Adrian Wilkinson I want there to be multiple leader boards so that I can track different aspects of the game**   
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Leader board Menu screen created  
+Acceptance Criteria 2 : Completion time leader board can be displayed  
+Acceptance Criteria 3 : enemies killed leader board can be displayed  
+Acceptance Criteria 4 : Least damage taken leader board can be displayed  
+Acceptance Criteria 5 : Pressing the arrow keys changes the leader board selection  
+Acceptance Criteria 6 : Leader board display are looped, can continue turning ether left or right continuously     
+Acceptance Criteria 7 : contains button to the main menu  
+Acceptance Criteria 8 : Leader boards default selection is the completion time leader board  
+Status = Complete - Thomas  
+
+**As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  
+Estimated Time = 1 Hrs  
+Acceptance Criteria 1 : Basic victory screen canvas  
+Acceptance Criteria 2 : Basic defeat screen canvas  
+Acceptance Criteria 3 : Both screens on main game scene  
+Acceptance Criteria 4 : Contains button to exit the end game state  
+Acceptance Criteria 5 : If the player was defeated, they are returned to the menu  
+Acceptance Criteria 6 : If the player was victorious they are sent to the 3 initials menu  
+Status = Complete - Thomas 
+
+**As Sarah Lucas I want the buttons on the Main menu to have animations when I change them so that I can see what my inputs do to the game**    
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Currently selected button grows in size slightly   
+Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over time    
+Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the centre    
+Status = Complete - Thomas  

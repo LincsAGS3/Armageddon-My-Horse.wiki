@@ -17,28 +17,28 @@ Acceptance Criteria 1 : Player swings sword
 Acceptance Criteria 2 : Player sword reverses direction at apex of swing distance  
 Acceptance Criteria 3 : Player sword has hit box  
 Acceptance Criteria 4 : Ground enemies take damage when colliding with sword hit box  
-Status = Adam
+Status = Adam  -- TestMe
 
-**As Sarah Lucas i want the forts to have two sets of opposing doors so that i can more easily access the forts.**  
+**As Sarah Lucas I want the forts to have two sets of opposing doors so that I can more easily access the forts.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : The forts created have two doors  
 Acceptance Criteria 2 : The fort doors are directly opposite each other  
 Acceptance Criteria 3 : The fort doors are clearly visible  
 Acceptance Criteria 4 : players avatar can go though the fort door easily  
-Status = Adam 
+Status = Adam  -- TestMe 
 
-**Ad Edwin Roy i want the enemies to find the best path to me so that when i engage with them they do not run in a random direction**  
+**Ad Edwin Roy I want the enemies to find the best path to me so that when I engage with them they do not run in a random direction**  
 Estimated Time = 4 Hrs  
 Acceptance Criteria 1 : Enemies look up the best path to the player  
 Acceptance Criteria 2 : All Paths are pre-calucated outside of the game  
-Status = Adam
+Status = Adam  -- TestMe
 
-**As Edwin i want to be able to use Kinect with my wheelchair so that i can control the game**  
+**As Edwin I want to be able to use Kinect with my wheelchair so that I can control the game**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Kinect SDK added to project  
 Acceptance Criteria 2 : Kinect wheels SDK added to the project  
 Acceptance Criteria 3 : Working within the project  
-Status = James  
+Status = James -- TestMe   
 
 **As Sarah Lucas, I want to control my avatar using my wheelchair so that my wheelchair can be used as a controller in the game.**  
 Estimated Time = 2 Hrs  
@@ -46,20 +46,20 @@ Acceptance Criteria 1 : Turning the wheelchair turns the player
 Acceptance Criteria 2 : Moving forwards and backwards controls the speed  
 Status = James
 
-**As Sarah Lucas I  want to be able to control the main menu with my wheelchair so that i can navigate it**  
+**As Sarah Lucas I  want to be able to control the main menu with my wheelchair so that I can navigate it**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Main Menu can be fully controlled with the wheelchair  
 Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the main menu to the left  
 Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the main menu to the right  
 Status = James  
 
-**As Sarah Lucas i want to be able to input my initials using my wheelchair so that my name is displayed on the leader board.**   
+**As Sarah Lucas I want to be able to input my initials using my wheelchair so that my name is displayed on the leader board.**   
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Change change the users initials by moving left and right with the wheelchair  
 Acceptance Criteria 2 : Can click the continue button by moving forwards with the wheelchair  
-Status = James
+Status = James  
 
-**As Sarah Lucas i want the options menu to be controllable with my wheelchair so that i am able to change the in game options**  
+**As Sarah Lucas I want the options menu to be controllable with my wheelchair so that I am able to change the in game options**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Options Menu can be fully controlled with the wheelchair   
 Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the options menu to the left   
@@ -74,7 +74,7 @@ Acceptance Criteria 2 : Image is displayed on the main menu
 Acceptance Criteria 3 : Images size is 1200x400  
 Acceptance Criteria 4 : Images background is transparent   
 Acceptance Criteria 5 : Image disappears when player changes selection  
-Status = Thomas -- TestMe
+Status = Thomas -- TestMe  
 
 **As Adrian Wilkinson I want there to be multiple leader boards so that I can track different aspects of the game**   
 Estimated Time = 2Hrs  
@@ -86,7 +86,7 @@ Acceptance Criteria 5 : Pressing the arrow keys changes the leader board selecti
 Acceptance Criteria 6 : Leader board display are looped, can continue turning ether left or right continuously     
 Acceptance Criteria 7 : contains button to the main menu  
 Acceptance Criteria 8 : Leader boards default selection is the completion time leader board  
-Status = Thomas -- TestMe
+Status = Thomas -- TestMe  
 
 **As Sarah Lucas, I want a clear end to the game so that I know when I've won or lost.**  
 Estimated Time = 1 Hrs  
@@ -96,14 +96,14 @@ Acceptance Criteria 3 : Both screens on main game scene
 Acceptance Criteria 4 : Contains button to exit the end game state  
 Acceptance Criteria 5 : If the player was defeated, they are returned to the menu  
 Acceptance Criteria 6 : If the player was victorious they are sent to the 3 initials menu  
-Status = Thomas -- TestMe
+Status = Thomas -- TestMe  
 
 **As Sarah Lucas I want the buttons on the Main menu to have animations when I change them so that I can see what my inputs do to the game**    
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Currently selected button grows in size slightly   
 Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over time    
 Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the centre    
-Status = Thomas  
+Status = Thomas  -- TestMe   
 
 **As Sarah Lucas I want the menu backgrounds to be consistent so that the art style is concise.**  
 Estimated Time = 2Hrs  
@@ -114,7 +114,7 @@ Acceptance Criteria 4 : Menu image size is 1920 x 1080p
 Acceptance Criteria 5 : Menu image background colour is black     
 Acceptance Criteria 5 : Menu image is animated with white/grey smoke that fades in and out    
 **NOTE - Check 4.2.1 to 4.2.4 of the design document for examples**    
-Status = Will  
+Status = Will -- TestMe   
 
 **As Adrian Wilkinson I want the menu button styles to be consistent so that the art style is concise.**  
 Estimated Time = 2Hrs  
@@ -126,7 +126,7 @@ Acceptance Criteria 5 : Button size is 300x100
 Acceptance Criteria 6 : Button contains only light to dark grey color  
 Acceptance Criteria 7 : Button image has some slight crack looking affects  
 **NOTE - Check 4.2.1 of the design document for example**   
-Status = Will  
+Status = Will  -- TestMe   
 
 **As Adrian Wilkinson I want the Leader board background to look like a old tablet so that my score looks like it written on stone.**  
 Estimated Time = 2Hrs  

@@ -4,7 +4,7 @@ User Stories from any sprint go below once approved by the group
 
 Only the Scrum Master should edit this page.
 
-### Sprint 1 - Week 1
+## Sprint 1 - Week 1
 
 **As Adrian Wilkinson I want the avatar to react realistically with obstacles so that the game is more   immersive.**  
 Estimated Time = 2 Hrs   
@@ -111,7 +111,7 @@ Acceptance Criteria 1 : Dense forest to represent the edge of the map
 Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map  
 Status = Will   
 
-### Sprint 1 - Week 2  
+## Sprint 1 - Week 2  
 
 **As Adrian Wilkinson I want ground enemies to be damaged upon colliding with the avatar's sword so that they can be killed.**  
 Estimated Time = 2 Hrs  

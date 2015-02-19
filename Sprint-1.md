@@ -113,14 +113,14 @@ Acceptance Criteria 3 : Moving left in the wheelchair changes the selection on t
 Acceptance Criteria 4 : Moving right in the wheelchair changes the selection on the leader board to the right  
 Status = ToDo 
 
-**As Sarah Lucas i want there to be a difficulty menu so that i can change the games difficulty.**  
+**As Sarah Lucas I want there to be a difficulty menu so that I can change the games difficulty.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Difficulty setting button  
 Acceptance Criteria 2 : Three settings available Easy, Medium, Hard  
 Acceptance Criteria 3 : selections defaults to medium   
 Status = ToDo  
 
-**As Sarah Lucas i want to be able to change the difficulty so that i don't over exert myself.**  
+**As Sarah Lucas I want to be able to change the difficulty so that I don't over exert myself.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Energy health changes based on setting  
 Acceptance Criteria 2 : Energy speed changes based on setting  
@@ -141,7 +141,7 @@ Acceptance Criteria 1 : Player gains death power from killing death
 Acceptance Criteria 2 : Player gains famines power from killing famine  
 Status = ToDo  
 
-**As Edwin Roy i want the fort doors to open once killing more than half the enemies surrounding the fort so that i get rewarded for doing well at the game.**  
+**As Edwin Roy I want the fort doors to open once killing more than half the enemies surrounding the fort so that i get rewarded for doing well at the game.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 :  Open fort door when 64 of the local Enemies are killed  
 Acceptance Criteria 2 :  Player can access the fort  
@@ -257,7 +257,7 @@ Acceptance Criteria 1 : Sliding animation plays when the player changes selected
 Status = ToDo  
 
 
-### Total Time Remaining : 61 hours
+### Total Time Remaining : 52 hours
 
 ##User stories  
 

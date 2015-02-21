@@ -113,20 +113,7 @@ Acceptance Criteria 3 : Moving left in the wheelchair changes the selection on t
 Acceptance Criteria 4 : Moving right in the wheelchair changes the selection on the leader board to the right  
 Status = ToDo 
 
-**As Sarah Lucas I want there to be a difficulty menu so that I can change the games difficulty.**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : Difficulty setting button  
-Acceptance Criteria 2 : Three settings available Easy, Medium, Hard  
-Acceptance Criteria 3 : selections defaults to medium   
-Status = ToDo  
 
-**As Sarah Lucas I want to be able to change the difficulty so that I don't over exert myself.**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : Energy health changes based on setting  
-Acceptance Criteria 2 : Energy speed changes based on setting  
-Acceptance Criteria 3 : Energy attack damage changed based on setting  
-Acceptance Criteria 4 : Archers accuracy changes based on setting  
-Status = ToDo  
 
 **As Adrian Wilkinson I want cavalry enemies to be damaged upon colliding with the avatar's lance so that the cavalry can be killed.**  
 Estimated Time = 2Hrs  
@@ -197,14 +184,6 @@ Acceptance Criteria 3 : boss spawns at the opposite door
 Acceptance Criteria 4 : Enemies stop spawning.  
 Status = ToDo  
 
-**As Edwin Roy i want the bosses to explode when i defeat them so that i have a sense of accomplishment.**  
-Estimated Time = 4 Hrs  
-Acceptance Criteria 1 : Flash of light fills the screen  
-Acceptance Criteria 2 : Fort doors open  
-Acceptance Criteria 3 : Fort gets destroyed  
-Acceptance Criteria 4 : boss has explosion effect including blood  
-Status = ToDo  
-
 **As Adrian Wilkinson i want it to be clear that i have progressed in the game when i kill a boss so that i can see that i am progressing in the game.**  
 *NOTE* Drawbridge candles/torches  
 Estimated Time = 1 Hrs  
@@ -226,36 +205,12 @@ Acceptance Criteria 1 : Both bosses need to be killed
 Acceptance Criteria 2 : Both torches unlit then the gate opens  
 Status = ToDo    
 
-**As Edwin Roy I want a cut scene to tell me when i can fight the final boss so that i do not waste my health fighting enemies that are not needed to kill.**  
-Estimated Time = 4 Hrs  
-Acceptance Criteria 1 : Enemies pause  
-Acceptance Criteria 2 : Camera pans to drawbridge  
-Acceptance Criteria 3 : Draw bridge lowers  
-Acceptance Criteria 4 : Boss and 3 cavalry emerge  
-Acceptance Criteria 5 : Draw bridge rises when last cavalry crosses  
-Acceptance Criteria 6 : Camera pans back   
-Status = ToDo  
 
-**As Adrian Wilkinson I want the text in the game to be clear and easy to read so that i don't need to squint**     
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Menu text is all the same size  
-Acceptance Criteria 2 : Menu text is all the same font type   
-Acceptance Criteria 3 : In game text is all the same size  
-Acceptance Criteria 4 : In game text is all the same font type  
-Status = ToDo    
-  
-**As Sarah Lucas I want to be able to turn gore effects off so that I can play without having to see so much violence**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Gore effects option added to options menu  
-Acceptance Criteria 2 : player can select from three gore options, Red blood, Green blood, Off  
-Acceptance Criteria 3 : Gore changes in game based upon selection   
-Status = ToDo    
 
 **As Sarah Lucas the leader boards to be animated so that the game is fun to interact with.**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Sliding animation plays when the player changes selected leader board  
 Status = ToDo  
-
 
 ### Total Time Remaining : 52 hours
 

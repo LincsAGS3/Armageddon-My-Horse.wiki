@@ -1,14 +1,23 @@
 Welcome to the Armageddon-My-Wheelchair wiki!
 
-Blog links -
+## Blog links
 
-http://jshapcott.blogspot.co.uk/  
-http://www.adambowes-portfolio.com/advanced-game-studies/  
-https://fis12266105.wordpress.com/  
-https://cot12356026.wordpress.com/
+* http://jshapcott.blogspot.co.uk/  
+* http://www.adambowes-portfolio.com/advanced-game-studies/  
+* https://fis12266105.wordpress.com/  
+* https://cot12356026.wordpress.com/
 
-Example Blog
+### Example Blog
 https://brionystudent.wordpress.com/
 
-AGS Github
+## AGS Github
 https://github.com/DrRowland/AGS2015
+
+## Definition_of_Done  
+* The new artifacts* are "Ready to Ship" (with regards to the goal of the current sprint)  
+* All acceptance criteria are passed (the work done is appropriate)  
+* All regression tests are passed (nothing has been broken)  
+* The new artifacts have been committed to the repositiory  
+* New regression tests have been included for the new artifacts and these have been added to the list  
+
+(*artifacts in this sense are the result of work, e.g. code or art assets)  

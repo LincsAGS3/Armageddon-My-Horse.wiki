@@ -111,6 +111,8 @@ Acceptance Criteria 1 : Dense forest to represent the edge of the map
 Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map  
 Status = Will   
 
+**25 Hours**  
+
 ## Sprint 1 - Week 2  
 
 **As Adrian Wilkinson I want ground enemies to be damaged upon colliding with the avatar's sword so that they can be killed.**  
@@ -172,3 +174,12 @@ Acceptance Criteria 1 : Currently selected button grows in size slightly
 Acceptance Criteria 2 : When changing selection the previously selected buttons gets smaller over time    
 Acceptance Criteria 3 : buttons move left and right, currently selected button is allays in the centre    
 Status = Complete - Thomas  
+
+**As Edwin I want to be able to use Kinect with my wheelchair so that I can control the game**  
+Estimated Time = 1 Hrs  
+Acceptance Criteria 1 : Kinect SDK added to project  
+Acceptance Criteria 2 : Kinect wheels SDK added to the project  
+Acceptance Criteria 3 : Working within the project  
+Status = Complete - James  
+
+**15 Hours**

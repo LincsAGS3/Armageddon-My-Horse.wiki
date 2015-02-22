@@ -102,6 +102,16 @@ Acceptance Criteria 6 : both icons contains only light grey colors
 Acceptance Criteria 7 : image has some slight crack looking affects  
 **NOTE - Check 4.2.2 of the design document for example**  
 Status = Will  
+
+### Week 3 tasks in Progress  
+
+**As Sarah Luaus i want the cavalry to have varied behavior so that they are interesting to fight against**  
+Estimated Time = 8Hrs  
+Acceptance Criteria 1 : Cavalry chooses between three behaviors  
+Acceptance Criteria 2 : Behavior 1, moves to intercept player as much as possible  
+Acceptance Criteria 3 : Behavior 2, remain behind the player, following them directly  
+Acceptance Criteria 4 : Behavior 3. circle around the player and attack ever 10-15 seconds  
+Status = Adam  
   
 ### Sprint 1 tasks not currently assigned  
 
@@ -112,8 +122,6 @@ Acceptance Criteria 2 : Leader board accessed from end of game can be fully cont
 Acceptance Criteria 3 : Moving left in the wheelchair changes the selection on the leader board to the left  
 Acceptance Criteria 4 : Moving right in the wheelchair changes the selection on the leader board to the right  
 Status = ToDo 
-
-
 
 **As Adrian Wilkinson I want cavalry enemies to be damaged upon colliding with the avatar's lance so that the cavalry can be killed.**  
 Estimated Time = 2Hrs  
@@ -161,13 +169,7 @@ Acceptance Criteria 5 : boss stops attacking when not mounted
 Acceptance Criteria 6 : Death placed in the right fort  
 Status = ToDo  
 
-**As Sarah Luaus i want the cavalry to have varied behavior so that they are interesting to fight against**  
-Estimated Time = 8Hrs  
-Acceptance Criteria 1 : Cavalry chooses between three behaviors  
-Acceptance Criteria 2 : Behavior 1, moves to intercept player as much as possible  
-Acceptance Criteria 3 : Behavior 2, remain behind the player, following them directly  
-Acceptance Criteria 4 : Behavior 3. circle around the player and attack ever 10-15 seconds  
-Status = ToDo  
+
 
 **As Adrian Wilkinson I want there to be several cavalry enemies around the forts so that there is a variety of enemies.**  
 Estimated Time = 2 Hrs  

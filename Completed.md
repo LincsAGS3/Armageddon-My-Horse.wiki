@@ -111,7 +111,7 @@ Acceptance Criteria 1 : Dense forest to represent the edge of the map
 Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map  
 Status = Will   
 
-**25 Hours**  
+**25 / 30 Hours**  
 
 ## Sprint 1 - Week 2  
 
@@ -182,4 +182,4 @@ Acceptance Criteria 2 : Kinect wheels SDK added to the project
 Acceptance Criteria 3 : Working within the project  
 Status = Complete - James  
 
-**15 Hours**
+**15 / 30 Hours**

@@ -9,15 +9,7 @@ ToDo - The story is as yet unassigned
 TestMe - The story has been completed and needs approval* from the group
 *Work that have been approved should have its story moved to the Completed page.
 
-### Week 2 tasks in Progress  
-
-
-**As Edwin I want to be able to use Kinect with my wheelchair so that I can control the game**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Kinect SDK added to project  
-Acceptance Criteria 2 : Kinect wheels SDK added to the project  
-Acceptance Criteria 3 : Working within the project  
-Status = James -- TestMe   
+### Week 2 tasks in Progress   
 
 **As Sarah Lucas, I want to control my avatar using my wheelchair so that my wheelchair can be used as a controller in the game.**  
 Estimated Time = 2 Hrs  

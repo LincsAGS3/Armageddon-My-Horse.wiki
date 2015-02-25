@@ -17,6 +17,8 @@ Acceptance Criteria 1 : Turning the wheelchair turns the player
 Acceptance Criteria 2 : Moving forwards and backwards controls the speed  
 Status = James
 
+***
+
 **As Sarah Lucas I  want to be able to control the main menu with my wheelchair so that I can navigate it**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Main Menu can be fully controlled with the wheelchair  
@@ -24,11 +26,15 @@ Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on t
 Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the main menu to the right  
 Status = James  
 
+***
+
 **As Sarah Lucas I want to be able to input my initials using my wheelchair so that my name is displayed on the leader board.**   
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Change change the users initials by moving left and right with the wheelchair  
 Acceptance Criteria 2 : Can click the continue button by moving forwards with the wheelchair  
 Status = James  
+
+***
 
 **As Sarah Lucas I want the options menu to be controllable with my wheelchair so that I am able to change the in game options**  
 Estimated Time = 2 Hrs  
@@ -37,6 +43,8 @@ Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on t
 Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the options menu to the right  
 Acceptance Criteria 4 : Moving forwards accesses the sub menu so that the options can be changed  
 Status = James  
+
+***
 
 **As Sarah Lucas I want the menu backgrounds to be consistent so that the art style is concise.**  
 Estimated Time = 2Hrs  
@@ -48,6 +56,8 @@ Acceptance Criteria 5 : Menu image background colour is black
 Acceptance Criteria 5 : Menu image is animated with white/grey smoke that fades in and out    
 **NOTE - Check 4.2.1 to 4.2.4 of the design document for examples**    
 Status = Will -- TestMe   
+
+***
 
 **As Adrian Wilkinson I want the menu button styles to be consistent so that the art style is concise.**  
 Estimated Time = 2Hrs  
@@ -61,6 +71,8 @@ Acceptance Criteria 7 : Button image has some slight crack looking affects
 **NOTE - Check 4.2.1 of the design document for example**   
 Status = Will  -- TestMe   
 
+***
+
 **As Adrian Wilkinson I want the Leader board background to look like a old tablet so that my score looks like it written on stone.**  
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Leader board background images created  
@@ -72,6 +84,8 @@ Acceptance Criteria 6 : image size is 500x750
 **NOTE - Check 4.2.4 of the design document for example**  
 Status = Will 
 
+***
+
 **As Sarah Lucas I want the options screen arrows to have the same look at the buttons so that the art style is consistent**  
 Estimated Time = 1Hrs  
 Acceptance Criteria 1 : Left Arrow icon created  
@@ -82,6 +96,8 @@ Acceptance Criteria 5 : image has some slight crack looking affects
 Acceptance Criteria 6 : icon size is 100x100  
 **NOTE - Check 4.2.2 of the design document for example**  
 Status = Will  
+
+***
 
 **As Sarah Lucas I want the selection icon to change on the options menu so that I can easily tell which option I am changing**  
 Estimated Time = 1Hrs  
@@ -95,6 +111,8 @@ Acceptance Criteria 7 : image has some slight crack looking affects
 **NOTE - Check 4.2.2 of the design document for example**  
 Status = Will  
 
+***
+
 ### Week 3 tasks in Progress  
 
 **As Sarah Luaus i want the cavalry to have varied behavior so that they are interesting to fight against**  
@@ -103,7 +121,9 @@ Acceptance Criteria 1 : Cavalry chooses between three behaviors
 Acceptance Criteria 2 : Behavior 1, moves to intercept player as much as possible  
 Acceptance Criteria 3 : Behavior 2, remain behind the player, following them directly  
 Acceptance Criteria 4 : Behavior 3. circle around the player and attack ever 10-15 seconds  
-Status = Adam  
+Status = Adam 
+
+*** 
   
 ### Sprint 1 tasks not currently assigned  
 
@@ -115,6 +135,8 @@ Acceptance Criteria 3 : Moving left in the wheelchair changes the selection on t
 Acceptance Criteria 4 : Moving right in the wheelchair changes the selection on the leader board to the right  
 Status = ToDo 
 
+***
+
 **As Adrian Wilkinson I want cavalry enemies to be damaged upon colliding with the avatar's lance so that the cavalry can be killed.**  
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Players lance always faces forwards  
@@ -122,11 +144,15 @@ Acceptance Criteria 2 : Players lance has hit box
 Acceptance Criteria 3 : Cavalry take damage when colliding with lance hit box  
 Status = ToDo
 
+***
+
 **As Edwin Roy I want the player to gain the power of the bosses he has defeated so that I can enjoy getting stronger.**  
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Player gains death power from killing death  
 Acceptance Criteria 2 : Player gains famines power from killing famine  
 Status = ToDo  
+
+***
 
 **As Edwin Roy I want the fort doors to open once killing more than half the enemies surrounding the fort so that i get rewarded for doing well at the game.**  
 Estimated Time = 2 Hrs  
@@ -134,11 +160,15 @@ Acceptance Criteria 1 :  Open fort door when 64 of the local Enemies are killed
 Acceptance Criteria 2 :  Player can access the fort  
 Status = ToDo 
 
+***
+
 **As Adrian Wilkinson i want the enemies to re-spawn periodically so that the game is not too easy.**  
 Estimated Time = 1Hrs  
 Acceptance Criteria 1 : 16 Infantry start spawn every 10 seconds  
 Acceptance Criteria 2 : Infantry spawn one at a time over 10 seconds  
 Status = ToDo  
+
+***
 
 **As Edwin Roy i want Famine to be placed in the left fort so that know exactly who will be fighting when i enter the left fort**  
 Estimated Time = 4Hrs  
@@ -151,6 +181,8 @@ Acceptance Criteria 6 : boss stops attacking when not mounted
 Acceptance Criteria 7 : Famine placed in the left fort  
 Status = ToDo  
 
+***
+
 **As Edwin Roy i want Death to be placed in the left fort so that know exactly who will be fighting when i enter the left fort**  
 Estimated Time = 4Hrs  
 Acceptance Criteria 1 : Deaths unique left hand weapon created  
@@ -161,7 +193,7 @@ Acceptance Criteria 5 : boss stops attacking when not mounted
 Acceptance Criteria 6 : Death placed in the right fort  
 Status = ToDo  
 
-
+***
 
 **As Adrian Wilkinson I want there to be several cavalry enemies around the forts so that there is a variety of enemies.**  
 Estimated Time = 2 Hrs  
@@ -169,6 +201,8 @@ Acceptance Criteria 1 : enemies are initially present around the fort
 Acceptance Criteria 2 : if there are less than 8 then spawn 1 cavalry when the infantry spawn  
 Acceptance Criteria 3 : Cavalry has one of the 3 behaviors  
 Status = ToDo  
+
+***
 
 **As Sarah Luaus i want the roof of the forts to disappear so that i can see what i am doing.**  
 Estimated Time = 2 Hrs  
@@ -178,12 +212,16 @@ Acceptance Criteria 3 : boss spawns at the opposite door
 Acceptance Criteria 4 : Enemies stop spawning.  
 Status = ToDo  
 
+***
+
 **As Adrian Wilkinson i want it to be clear that i have progressed in the game when i kill a boss so that i can see that i am progressing in the game.**  
 *NOTE* Drawbridge candles/torches  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : When death is defeated the right torch is extinguished  
 Acceptance Criteria 2 : when famine is defeated the left torch is extinguished  
 Status = ToDo   
+
+***
 
 **As Adrian Wilkinson i want it to be a greater challenge to gain access to fight the final boss so that it feels like more of a triumph.**  
 Estimated Time = 4 Hrs  
@@ -193,13 +231,15 @@ Acceptance Criteria 3 : enemies spawn on group points
 Acceptance Criteria 4 : 50% of enemies killed to summon boss   
 Status = ToDo    
 
+***
+
 **As Adrian Wilkinson I want to have to earn the right to fight the final boss so that i cannot skip parts of the game.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Both bosses need to be killed  
 Acceptance Criteria 2 : Both torches unlit then the gate opens  
 Status = ToDo    
 
-
+***
 
 **As Sarah Lucas the leader boards to be animated so that the game is fun to interact with.**  
 Estimated Time = 1 Hrs  

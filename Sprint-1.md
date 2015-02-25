@@ -16,12 +16,12 @@ Status should show either:
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Turning the wheelchair turns the player  
 Acceptance Criteria 2 : Moving forwards and backwards controls the speed  
-Status = James
-
+Status = James -- TestME  
+  
 ***
 
 **As Sarah Lucas I  want to be able to control the main menu with my wheelchair so that I can navigate it**  
-Estimated Time = 1 Hrs  
+Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Main Menu can be fully controlled with the wheelchair  
 Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the main menu to the left  
 Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the main menu to the right  
@@ -122,10 +122,25 @@ Acceptance Criteria 1 : Cavalry chooses between three behaviors
 Acceptance Criteria 2 : Behavior 1, moves to intercept player as much as possible  
 Acceptance Criteria 3 : Behavior 2, remain behind the player, following them directly  
 Acceptance Criteria 4 : Behavior 3. circle around the player and attack ever 10-15 seconds  
-Status = Adam 
+Status = Adam -- TestMe   
 
 *** 
-  
+
+**As Edwin Roy I want the map to be to scale so that bla bla**
+Estimated Time = 6 Hrs     
+Acceptance Criteria 1 : Create placeholder sprites for,   
+Acceptance Criteria 2 : Create prefabs using the sprites created.    
+Acceptance Criteria 3 : Basic square map created, that is 250x250 unity units  
+Acceptance Criteria 4 : Fort placeholder has a radius of 15 unity units ( 30 units in total )  
+Status = Thomas  
+
+-Basic square map created
+-Two Circular fort placeholders created with two doors
+-One square castle placeholder created with with placeholder moat
+-Forts and castle are placed in the map
+Status: Accepted
+*** 
+
 ### Sprint 1 tasks not currently assigned  
 
 **As Sarah Lucas I want the Leader boards to be controllable with my wheelchair so that I can navigate it.**  

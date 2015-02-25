@@ -106,11 +106,11 @@ Status = Thomas
 
 *** 
 
-**As Edwin Roy I want the map layout to be logical so that it is easy to understand where I need to go next as-well as being easy to navigate **  
+**As Edwin Roy I want the map layout to be logical so that it is easy to understand where I need to go next as-well as being easy to navigate**  
 Estimated Time = 2 Hrs     
 Acceptance Criteria 1 : Basic square map created, that is 250x250 unity units  
-Acceptance Criteria 2 : Two fort place holder prefabs places in the scene, bottom left and bottom right
-Acceptance Criteria 3 : Trees prefabs scattered around the edge of the map
+Acceptance Criteria 2 : Two fort place holder prefabs places in the scene, bottom left and bottom right  
+Acceptance Criteria 3 : Trees prefabs scattered around the edge of the map  
 Acceptance Criteria 4 : Some rocks prefabs scattered around the map  
 Status = Thomas  
 

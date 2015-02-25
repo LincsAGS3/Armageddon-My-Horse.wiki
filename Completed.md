@@ -240,7 +240,20 @@ Acceptance Criteria 5 : Button size is 300x100
 Acceptance Criteria 6 : Button contains only light to dark grey color  
 Acceptance Criteria 7 : Button image has some slight crack looking affects  
 **NOTE - Check 4.2.1 of the design document for example**   
-Status = Will  - Complete     
+Status = Will  - Complete   
+
+***
+
+**As Sarah Lucas I want the menu backgrounds to be consistent so that the art style is concise.**  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Menu background images created  
+Acceptance Criteria 2 : Menu background images added  
+Acceptance Criteria 3 : All menu backgrounds are similar  
+Acceptance Criteria 4 : Menu image size is 1920 x 1080p  
+Acceptance Criteria 5 : Menu image background colour is black     
+Acceptance Criteria 5 : Menu image is animated with white/grey smoke that fades in and out    
+**NOTE - Check 4.2.1 to 4.2.4 of the design document for examples**    
+Status = Will - Complete   
 
 *** 
 
@@ -271,7 +284,7 @@ Status = Will - Complete
 
 ***
 
-**19 / 30 Hours**
+**21 / 30 Hours**
 
 ## Sprint 1 - Week 3  
 

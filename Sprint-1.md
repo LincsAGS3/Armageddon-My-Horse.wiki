@@ -76,7 +76,7 @@ Status = Will -- Declined changed to 1 hour task, some changes needed to image
 ### Week 3 tasks in Progress  
 
 *** 
-**As XXX I want    so that**
+**As XXX I want    so that**  
 Estimated Time = 2 Hrs     
 Acceptance Criteria 1 : 12 Placeholder sprites created  
 Acceptance Criteria 2 : Background sprite created, solid green and 250x250  
@@ -94,7 +94,7 @@ Status = Thomas
 
 *** 
 
-**As XXX I want    so that**
+**As XXX I want    so that**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : 12 Prefabs created using the place holder sprites  
 Acceptance Criteria 2 : 2D box colliders added to : Bridge, Castle, DrawBridge, Gate, Moat, Rock  
@@ -106,7 +106,7 @@ Status = Thomas
 
 *** 
 
-**As Edwin Roy I want the map layout to be logical so that it is easy to understand where I need to go next as-well as being easy to navigate **
+**As Edwin Roy I want the map layout to be logical so that it is easy to understand where I need to go next as-well as being easy to navigate **  
 Estimated Time = 2 Hrs     
 Acceptance Criteria 1 : Basic square map created, that is 250x250 unity units  
 Acceptance Criteria 2 : Two fort place holder prefabs places in the scene, bottom left and bottom right
@@ -190,7 +190,7 @@ Status = ToDo
 
 ***
 
-**As Adrian Wilkinson i want the enemies to re-spawn periodically so that the game is not too easy.**  
+**As Adrian Wilkinson I want the enemies to re-spawn periodically so that the game is not too easy.**  
 Estimated Time = 1Hrs  
 Acceptance Criteria 1 : 16 Infantry start spawn every 10 seconds  
 Acceptance Criteria 2 : Infantry spawn one at a time over 10 seconds  
@@ -198,7 +198,7 @@ Status = ToDo
 
 ***
 
-**As Edwin Roy i want Famine to be placed in the left fort so that know exactly who will be fighting when i enter the left fort**  
+**As Edwin Roy I want Famine to be placed in the left fort so that know exactly who will be fighting when I enter the left fort**  
 Estimated Time = 4Hrs  
 Acceptance Criteria 1 : Famines unique left hand weapon created  
 Acceptance Criteria 2 : When boss health is above half he intercepts the player  
@@ -211,7 +211,7 @@ Status = ToDo
 
 ***
 
-**As Edwin Roy i want Death to be placed in the left fort so that know exactly who will be fighting when i enter the left fort**  
+**As Edwin Roy I want Death to be placed in the left fort so that know exactly who will be fighting when I enter the left fort**  
 Estimated Time = 4Hrs  
 Acceptance Criteria 1 : Deaths unique left hand weapon created  
 Acceptance Criteria 2 : Death attempts to keep player on his left side  
@@ -232,7 +232,7 @@ Status = ToDo
 
 ***
 
-**As Sarah Luaus i want the roof of the forts to disappear so that i can see what i am doing.**  
+**As Sarah Luaus I want the roof of the forts to disappear so that I can see what I am doing.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Roof fades away when the fort is entered by the player  
 Acceptance Criteria 2 : Doors close behind the player  
@@ -242,7 +242,7 @@ Status = ToDo
 
 ***
 
-**As Adrian Wilkinson i want it to be clear that i have progressed in the game when i kill a boss so that i can see that i am progressing in the game.**  
+**As Adrian Wilkinson I want it to be clear that I have progressed in the game when I kill a boss so that I can see that I am progressing in the game.**  
 *NOTE* Drawbridge candles/torches  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : When death is defeated the right torch is extinguished  
@@ -251,7 +251,7 @@ Status = ToDo
 
 ***
 
-**As Adrian Wilkinson i want it to be a greater challenge to gain access to fight the final boss so that it feels like more of a triumph.**  
+**As Adrian Wilkinson I want it to be a greater challenge to gain access to fight the final boss so that it feels like more of a triumph.**  
 Estimated Time = 4 Hrs  
 Acceptance Criteria 1 : 16 group points   
 Acceptance Criteria 2 : Other bosses must be defeated  
@@ -261,7 +261,7 @@ Status = ToDo
 
 ***
 
-**As Adrian Wilkinson I want to have to earn the right to fight the final boss so that i cannot skip parts of the game.**  
+**As Adrian Wilkinson I want to have to earn the right to fight the final boss so that I cannot skip parts of the game.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Both bosses need to be killed  
 Acceptance Criteria 2 : Both torches unlit then the gate opens  

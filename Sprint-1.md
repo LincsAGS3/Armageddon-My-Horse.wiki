@@ -76,6 +76,35 @@ Status = Will -- Declined changed to 1 hour task, some changes needed to image
 ### Week 3 tasks in Progress  
 
 *** 
+**As XXX I want    so that**
+Estimated Time = 2 Hrs     
+Acceptance Criteria 1 : 12 Placeholder sprites created  
+Acceptance Criteria 2 : Background sprite created, solid green and 250x250  
+Acceptance Criteria 3 : Castle sprite created, black half rectangle with a circle on each corner 900x300  
+Acceptance Criteria 4 : Drawbridge sprite created, brown, 50x100  
+Acceptance Criteria 5 : Fort sprite created, black circle, 3000x3000  
+Acceptance Criteria 6 : Gate sprite created, black square  50x3  
+Acceptance Criteria 7 : Moat sprite created, blue rounded edge rectangle with one long side cut off 1000x400  
+Acceptance Criteria 8 : Rock sprite created, dark grey with black outline, rounded edge rectangle 50x50  
+Acceptance Criteria 9 : TorchOn sprite created, yellow circle with black outline 25x25  
+Acceptance Criteria 10 : TorchOff sprite created, red circle with black outline 25x25  
+Acceptance Criteria 11 : Tree sprite created, green circle with black outline 50x50  
+Acceptance Criteria 12 : River sprite created, blue colour 250x250  
+Status = Thomas  
+
+*** 
+
+**As XXX I want    so that**
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : 12 Prefabs created using the place holder sprites  
+Acceptance Criteria 2 : 2D box colliders added to : Bridge, Castle, DrawBridge, Gate, Moat, Rock  
+Acceptance Criteria 3 : 2D circle colliders added to : Fort, TorchOff, TorchOn, Tree  
+Acceptance Criteria 4 : 2D polygon colliders added to the water  
+Acceptance Criteria 5 : "Wall" tag added to Castle, Fort, Gate, Moat, Rock, Tree  
+Acceptance Criteria 6 : All prefabs have a scale on 10 on the x and y axis
+Status = Thomas  
+
+*** 
 
 **As Edwin Roy I want the map layout to be logical so that it is easy to understand where I need to go next as-well as being easy to navigate **
 Estimated Time = 2 Hrs     
@@ -85,20 +114,14 @@ Acceptance Criteria 3 : Trees prefabs scattered around the edge of the map
 Acceptance Criteria 4 : Some rocks prefabs scattered around the map  
 Status = Thomas  
 
--Basic square map created
--Two Circular fort placeholders created with two doors
--One square castle placeholder created with with placeholder moat
--Forts and castle are placed in the map
-Status: Accepted
-
 *** 
 
 **As Edwin Roy I want the arrows and crossbow bolts to be historically correct so that when i am playing the game it looks like the enemies are firing real projectiles at me**  
 Estimated Time = 1 Hrs     
-Acceptance Criteria 1 : Crossbow bolt sprite created
-Acceptance Criteria 2 : Arrow sprite created with a size of 50x10
+Acceptance Criteria 1 : Crossbow bolt sprite created  
+Acceptance Criteria 2 : Arrow sprite created with a size of 50x10  
 Acceptance Criteria 3 : Crossbow bolt head is silver, shaft is wooden and brown, fletching is made of feathers
-Acceptance Criteria 4 : Arrow shaft is brown and wooden, arrow head is silver and metallic (iron), arrow fletching is white and made of feathers
+Acceptance Criteria 4 : Arrow shaft is brown and wooden, arrow head is silver and metallic (iron), arrow fletching is white and made of feathers  
 Status = Will  
 
 *** 
@@ -109,23 +132,23 @@ Acceptance Criteria 1 : Leader board background images created
 Acceptance Criteria 2 : Rectangular shape with rounded edges  
 Acceptance Criteria 3 : Edges around the tablet look worn and old   
 Acceptance Criteria 4 : Contains only light to dark grey colors with some browns  
-Acceptance Criteria 5 : image has some slight crack looking affects  
-Acceptance Criteria 6 : image size is 500x750    
-Acceptance Criteria 7 : Tablet should look like it is made of stone and not metallic  
-**NOTE - Check 4.2.4 of the design document for example**
+Acceptance Criteria 5 : image has some slight crack looking affects   
+Acceptance Criteria 6 : image size is 500x750     
+Acceptance Criteria 7 : Tablet should look like it is made of stone and not metallic   
+**NOTE - Check 4.2.4 of the design document for example**  
 Status = Will   
 
 *** 
 
-**As Adrian Wilkinson I want to clearly see when I have defeated a boss so that I know that I have progressed in the game**  
-Estimated Time = 1Hrs  
-Acceptance Criteria 1 : Two Black bar background created  
-Acceptance Criteria 2 : Rectangular shape with heavily faded edges 
-Acceptance Criteria 3 : Bosses name in the centre of the image "Famine", "Death" 
-Acceptance Criteria 4 : Font used is white and using a Garamond style typeface
-Acceptance Criteria 5 : Around the bosses name is a glow affect, to help make their name stand out  
+**As Adrian Wilkinson I want to clearly see when I have defeated a boss so that I know that I have progressed in the game**   
+Estimated Time = 1Hrs   
+Acceptance Criteria 1 : Two Black bar background created   
+Acceptance Criteria 2 : Rectangular shape with heavily faded edges  
+Acceptance Criteria 3 : Bosses name in the centre of the image "Famine", "Death"  
+Acceptance Criteria 4 : Font used is white and using a Garamond style typeface  
+Acceptance Criteria 5 : Around the bosses name is a glow affect with a white/yellow color, to help make their name stand out  
 Acceptance Criteria 6 : image size is 1920x400   
-**NOTE - Check 4.2.5 of the design document for example**
+**NOTE - Check 4.2.5 of the design document for example**  
 Status = Will   
 
 *** 

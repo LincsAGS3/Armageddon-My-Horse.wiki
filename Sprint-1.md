@@ -43,20 +43,7 @@ Acceptance Criteria 1 : Options Menu can be fully controlled with the wheelchair
 Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the options menu to the left   
 Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the options menu to the right  
 Acceptance Criteria 4 : Moving forwards accesses the sub menu so that the options can be changed  
-Status = James  
-
-***
-
-**As Sarah Lucas I want the menu backgrounds to be consistent so that the art style is concise.**  
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Menu background images created  
-Acceptance Criteria 2 : Menu background images added  
-Acceptance Criteria 3 : All menu backgrounds are similar  
-Acceptance Criteria 4 : Menu image size is 1920 x 1080p  
-Acceptance Criteria 5 : Menu image background colour is black     
-Acceptance Criteria 5 : Menu image is animated with white/grey smoke that fades in and out    
-**NOTE - Check 4.2.1 to 4.2.4 of the design document for examples**    
-Status = Will -- TestMe    
+Status = James   
 
 ***
 

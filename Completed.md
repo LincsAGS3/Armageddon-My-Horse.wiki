@@ -240,7 +240,7 @@ Acceptance Criteria 5 : Button size is 300x100
 Acceptance Criteria 6 : Button contains only light to dark grey color  
 Acceptance Criteria 7 : Button image has some slight crack looking affects  
 **NOTE - Check 4.2.1 of the design document for example**   
-Status = Will  -- TestMe   
+Status = Will  - Complete     
 
 *** 
 
@@ -253,7 +253,7 @@ Acceptance Criteria 4 : Contains only light to dark grey color
 Acceptance Criteria 5 : image has some slight crack looking affects  
 Acceptance Criteria 6 : icon size is 100x100  
 **NOTE - Check 4.2.2 of the design document for example**  
-Status = Will  
+Status = Will - Complete    
 
 ***
 
@@ -267,7 +267,7 @@ Acceptance Criteria 5 : Rectangular box icon size is 650x60
 Acceptance Criteria 6 : both icons contains only light grey colors  
 Acceptance Criteria 7 : image has some slight crack looking affects  
 **NOTE - Check 4.2.2 of the design document for example**  
-Status = Will  
+Status = Will - Complete     
 
 ***
 
@@ -281,6 +281,8 @@ Acceptance Criteria 1 : Cavalry chooses between three behaviors
 Acceptance Criteria 2 : Behavior 1, moves to intercept player as much as possible  
 Acceptance Criteria 3 : Behavior 2, remain behind the player, following them directly  
 Acceptance Criteria 4 : Behavior 3. circle around the player and attack ever 10-15 seconds  
-Status = Adam -- TestMe   
+Status = Adam - Complete   
+
+***
 
 **8 / 30 Hours**

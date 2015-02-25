@@ -56,21 +56,7 @@ Acceptance Criteria 4 : Menu image size is 1920 x 1080p
 Acceptance Criteria 5 : Menu image background colour is black     
 Acceptance Criteria 5 : Menu image is animated with white/grey smoke that fades in and out    
 **NOTE - Check 4.2.1 to 4.2.4 of the design document for examples**    
-Status = Will -- TestMe   
-
-***
-
-**As Adrian Wilkinson I want the menu button styles to be consistent so that the art style is concise.**  
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Menu button images created  
-Acceptance Criteria 2 : Menu button images added  
-Acceptance Criteria 3 : All menu button are similar  
-Acceptance Criteria 4 : Buttons are rectangular with non-rounded corners  
-Acceptance Criteria 5 : Button size is 300x100    
-Acceptance Criteria 6 : Button contains only light to dark grey color  
-Acceptance Criteria 7 : Button image has some slight crack looking affects  
-**NOTE - Check 4.2.1 of the design document for example**   
-Status = Will  -- TestMe   
+Status = Will -- TestMe    
 
 ***
 
@@ -83,55 +69,20 @@ Acceptance Criteria 4 : Contains only light to dark grey color
 Acceptance Criteria 5 : image has some slight crack looking affects  
 Acceptance Criteria 6 : image size is 500x750    
 **NOTE - Check 4.2.4 of the design document for example**  
-Status = Will 
-
-***
-
-**As Sarah Lucas I want the options screen arrows to have the same look at the buttons so that the art style is consistent**  
-Estimated Time = 1Hrs  
-Acceptance Criteria 1 : Left Arrow icon created  
-Acceptance Criteria 2 : Right arrow icon created  
-Acceptance Criteria 3 : Rectangular shape with a tapered triangular arrow  
-Acceptance Criteria 4 : Contains only light to dark grey color  
-Acceptance Criteria 5 : image has some slight crack looking affects  
-Acceptance Criteria 6 : icon size is 100x100  
-**NOTE - Check 4.2.2 of the design document for example**  
-Status = Will  
-
-***
-
-**As Sarah Lucas I want the selection icon to change on the options menu so that I can easily tell which option I am changing**  
-Estimated Time = 1Hrs  
-Acceptance Criteria 1 : Two icons created  
-Acceptance Criteria 2 : Diamond basic selection icon created  
-Acceptance Criteria 3 : Rectangular box icon created   
-Acceptance Criteria 4 : Diamond icon size is 25x25  
-Acceptance Criteria 5 : Rectangular box icon size is 650x60  
-Acceptance Criteria 6 : both icons contains only light grey colors  
-Acceptance Criteria 7 : image has some slight crack looking affects  
-**NOTE - Check 4.2.2 of the design document for example**  
-Status = Will  
+Status = Will -- Declined changed to 1 hour task, some changes needed to image
 
 ***
 
 ### Week 3 tasks in Progress  
 
-**As Sarah Luaus i want the cavalry to have varied behavior so that they are interesting to fight against**  
-Estimated Time = 8Hrs  
-Acceptance Criteria 1 : Cavalry chooses between three behaviors  
-Acceptance Criteria 2 : Behavior 1, moves to intercept player as much as possible  
-Acceptance Criteria 3 : Behavior 2, remain behind the player, following them directly  
-Acceptance Criteria 4 : Behavior 3. circle around the player and attack ever 10-15 seconds  
-Status = Adam -- TestMe   
-
 *** 
 
-**As Edwin Roy I want the map to be to scale so that bla bla**
-Estimated Time = 6 Hrs     
-Acceptance Criteria 1 : Create placeholder sprites for,   
-Acceptance Criteria 2 : Create prefabs using the sprites created.    
-Acceptance Criteria 3 : Basic square map created, that is 250x250 unity units  
-Acceptance Criteria 4 : Fort placeholder has a radius of 15 unity units ( 30 units in total )  
+**As Edwin Roy I want the map layout to be logical so that it is easy to understand where I need to go next as-well as being easy to navigate **
+Estimated Time = 2 Hrs     
+Acceptance Criteria 1 : Basic square map created, that is 250x250 unity units  
+Acceptance Criteria 2 : Two fort place holder prefabs places in the scene, bottom left and bottom right
+Acceptance Criteria 3 : Trees prefabs scattered around the edge of the map
+Acceptance Criteria 4 : Some rocks prefabs scattered around the map  
 Status = Thomas  
 
 -Basic square map created
@@ -139,6 +90,44 @@ Status = Thomas
 -One square castle placeholder created with with placeholder moat
 -Forts and castle are placed in the map
 Status: Accepted
+
+*** 
+
+**As Edwin Roy I want the arrows and crossbow bolts to be historically correct so that when i am playing the game it looks like the enemies are firing real projectiles at me**  
+Estimated Time = 1 Hrs     
+Acceptance Criteria 1 : Crossbow bolt sprite created
+Acceptance Criteria 2 : Arrow sprite created with a size of 50x10
+Acceptance Criteria 3 : Crossbow bolt head is silver, shaft is wooden and brown, fletching is made of feathers
+Acceptance Criteria 4 : Arrow shaft is brown and wooden, arrow head is silver and metallic (iron), arrow fletching is white and made of feathers
+Status = Will  
+
+*** 
+
+**As Adrian Wilkinson I want the Leader board background to look like a old tablet so that my score looks like it written on stone.**  
+Estimated Time = 1Hrs  
+Acceptance Criteria 1 : Leader board background images created  
+Acceptance Criteria 2 : Rectangular shape with rounded edges  
+Acceptance Criteria 3 : Edges around the tablet look worn and old   
+Acceptance Criteria 4 : Contains only light to dark grey colors with some browns  
+Acceptance Criteria 5 : image has some slight crack looking affects  
+Acceptance Criteria 6 : image size is 500x750    
+Acceptance Criteria 7 : Tablet should look like it is made of stone and not metallic  
+**NOTE - Check 4.2.4 of the design document for example**
+Status = Will   
+
+*** 
+
+**As Adrian Wilkinson I want to clearly see when I have defeated a boss so that I know that I have progressed in the game**  
+Estimated Time = 1Hrs  
+Acceptance Criteria 1 : Two Black bar background created  
+Acceptance Criteria 2 : Rectangular shape with heavily faded edges 
+Acceptance Criteria 3 : Bosses name in the centre of the image "Famine", "Death" 
+Acceptance Criteria 4 : Font used is white and using a Garamond style typeface
+Acceptance Criteria 5 : Around the bosses name is a glow affect, to help make their name stand out  
+Acceptance Criteria 6 : image size is 1920x400   
+**NOTE - Check 4.2.5 of the design document for example**
+Status = Will   
+
 *** 
 
 ### Sprint 1 tasks not currently assigned  

@@ -9,11 +9,11 @@ All updates to the wiki relating to the current week's work should be complete b
 Total possible work hours with 4 team members = 90 (8 + 8 + 8 + 6 *3 = 90)
 
 Week 0 - 105 Hours of work created    
-Week 1 - 25 hours of work complete 80 remain  
-Week 2 - 21 hours of work complete 59 remain      
-Week 3 - 26 (predicted) hours of work complete, 29+4 (33 total predicted) remain    
+Week 1 - 25 hours of work complete, 80 remain  
+Week 2 - 21 hours of work complete, 59 remain      
+Week 3 - 22 hours of work complete, 37 remain    
 
-Total work done (End of week 2 46 / 60 ) -- Predicted( 72 / 90 )
+Total work done 68 / 90 
 
 
 ***  

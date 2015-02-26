@@ -334,7 +334,7 @@ Acceptance Criteria 2 : 2D box colliders added to : Bridge, Castle, DrawBridge, 
 Acceptance Criteria 3 : 2D circle colliders added to : Fort, TorchOff, TorchOn, Tree  
 Acceptance Criteria 4 : 2D polygon colliders added to the water  
 Acceptance Criteria 5 : "Wall" tag added to Castle, Fort, Gate, Moat, Rock, Tree  
-Acceptance Criteria 6 : All prefabs have a scale on 10 on the x and y axis apart from the Background; Forts, Castle; Moat and Water    
+Acceptance Criteria 6 : All prefabs have a scale on 10 on the x and y axis apart from the Forts which has a scale of 1, and the trees that have a scale of 5
 Status = Thomas - Complete     
 
 *** 

@@ -73,6 +73,7 @@ Estimated Time = 1Hrs
 Acceptance Criteria 1 : Main Menu created  
 Acceptance Criteria 2 : Contains the following buttons "Quit", "Play", "Options", "Leaderboards"  
 Acceptance Criteria 3 : Contains a title saying the games name  
+Acceptance Criteria 4 : Buttons provide expected results of selection, for example: selecting the option – options will lead to the options menu  
 Status = Complete - Thomas  
 
 ***
@@ -101,14 +102,6 @@ Status = Complete - Thomas
 
 ***
 
-**As Edwin Roy I want the optimal button pre-selection so I can get in to the game quickly.**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Play button is preselected in the main menu  
-Acceptance Criteria 2 : Options menu default is the first in the list  
-Status = Complete - Thomas    
-
-***
-
 **As Edwin Roy I want the menus to loop so that I can more easily navigate the menu.**  
 Estimated Time = 1 Hrs  
 Acceptance Criteria 1 : Main menu button bar selection loops round   
@@ -118,11 +111,13 @@ Status = Complete - Thomas
 ***
 
 **As Adrian Wilkinson I want to be able to save my score so that I can see how well I did the next time I play**  
-Estimated Time = 1 Hrs  
-Acceptance Criteria 1 : Completion Time data sorted with the lowest time first  
-Acceptance Criteria 2 : Enemies Killed data sorted with the highest number first  
-Acceptance Criteria 3 : Least Damage taken data sorted with the lowest number first  
-Acceptance Criteria 4 : The score is saved to the text file  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : Test leader board CSV text file created with 10 sets of data for each leader board type  
+Acceptance Criteria 2 : The score can be read from the CSV text file  
+Acceptance Criteria 3 : Completion Time data sorted with the lowest time first  
+Acceptance Criteria 4 : Enemies Killed data sorted with the highest number first  
+Acceptance Criteria 5 : Least Damage taken data sorted with the lowest number first  
+Acceptance Criteria 6 : The score is saved to the CSV text file  
 Status = Complete - Thomas  
 
 ***
@@ -131,7 +126,7 @@ Status = Complete - Thomas
 Estimated Time =  1Hrs  
 Acceptance Criteria 1 : Rock/Boulders placed around the map   
 Acceptance Criteria 2 : Trees placed around the edge of the map with some dotted around   
-Status = Will    
+Status = Complete - Will    
 
 ***
 
@@ -139,7 +134,7 @@ Status = Will
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Dense forest to represent the edge of the map  
 Acceptance Criteria 2 : hit box collide to prevent the player from exiting the edges of the map  
-Status = Will   
+Status = Complete - Will   
 
 ***
 
@@ -240,7 +235,7 @@ Acceptance Criteria 5 : Button size is 300x100
 Acceptance Criteria 6 : Button contains only light to dark grey color  
 Acceptance Criteria 7 : Button image has some slight crack looking affects  
 **NOTE - Check 4.2.1 of the design document for example**   
-Status = Will  - Complete   
+Status = Complete - Will     
 
 ***
 
@@ -253,7 +248,7 @@ Acceptance Criteria 4 : Menu image size is 1920 x 1080p
 Acceptance Criteria 5 : Menu image background colour is black     
 Acceptance Criteria 5 : Menu image is animated with white/grey smoke that fades in and out    
 **NOTE - Check 4.2.1 to 4.2.4 of the design document for examples**    
-Status = Will - Complete   
+Status = Complete - Will   
 
 *** 
 
@@ -266,7 +261,7 @@ Acceptance Criteria 4 : Contains only light to dark grey color
 Acceptance Criteria 5 : image has some slight crack looking affects  
 Acceptance Criteria 6 : icon size is 100x100  
 **NOTE - Check 4.2.2 of the design document for example**  
-Status = Will - Complete    
+Status = Complete - Will  
 
 ***
 
@@ -280,7 +275,7 @@ Acceptance Criteria 5 : Rectangular box icon size is 650x60
 Acceptance Criteria 6 : both icons contains only light grey colors  
 Acceptance Criteria 7 : image has some slight crack looking affects  
 **NOTE - Check 4.2.2 of the design document for example**  
-Status = Will - Complete     
+Status = Complete - Will      
 
 ***
 
@@ -294,7 +289,7 @@ Acceptance Criteria 1 : Cavalry chooses between three behaviors
 Acceptance Criteria 2 : Behavior 1, moves to intercept player as much as possible  
 Acceptance Criteria 3 : Behavior 2, remain behind the player, following them directly  
 Acceptance Criteria 4 : Behavior 3. circle around the player and attack ever 10-15 seconds  
-Status = Adam - Complete   
+Status = Complete - Adam    
 
 ***
 
@@ -305,7 +300,7 @@ Acceptance Criteria 2 : Enemies killed displayed in the top left
 Acceptance Criteria 3 : Health bar displayed in the bottom left  
 Acceptance Criteria 4 : Health bar is red with a grey outline/background  
 Acceptance Criteria 5 : 3 Place holders created and displayed in the top right shows which bosses are defeated  
-Status = Thomas - Complete      
+Status = Complete - Thomas      
 
 *** 
 
@@ -323,7 +318,7 @@ Acceptance Criteria 9 : TorchOn sprite created, yellow circle with black outline
 Acceptance Criteria 10 : TorchOff sprite created, red circle with black outline 25x25  
 Acceptance Criteria 11 : Tree sprite created, green circle with black outline 50x50  
 Acceptance Criteria 12 : River sprite created, blue colour 2500x2500  
-Status = Thomas - Complete     
+Status = Complete - Thomas        
 
 ***
 
@@ -335,7 +330,7 @@ Acceptance Criteria 3 : 2D circle colliders added to : Fort, TorchOff, TorchOn, 
 Acceptance Criteria 4 : 2D polygon colliders added to the water  
 Acceptance Criteria 5 : "Wall" tag added to Castle, Fort, Gate, Moat, Rock, Tree  
 Acceptance Criteria 6 : All prefabs have a scale on 10 on the x and y axis apart from the Forts which has a scale of 1, and the trees that have a scale of 5
-Status = Thomas - Complete     
+Status = Complete - Thomas         
 
 *** 
 
@@ -351,7 +346,7 @@ Acceptance Criteria 7 : One bridge added linking the island in the center to the
 Acceptance Criteria 8 : Two bridges added linking the island to the bottom half of the map, each bridge faces one of the forts  
 Acceptance Criteria 9 : Gate with a torch on each side placed in the center of the bridge to the castle  
 **NOTE 1 unity unit = 100 pixels**  
-Status = Thomas - Complete   
+Status = Complete - Thomas        
 
 *** 
 
@@ -366,7 +361,7 @@ Acceptance Criteria 6 : image size is 500x750
 Acceptance Criteria 7 : Tablet should look like it is made of stone and not metallic   
 Acceptance Criteria 8 : Background is transparent    
 **NOTE - Check 4.2.4 of the design document for example**  
-Status = Will - Complete   
+Status = Complete - Will    
 
 *** 
 
@@ -380,7 +375,7 @@ Acceptance Criteria 5 : Around the bosses name is a glow affect with a white/yel
 Acceptance Criteria 6 : image size is 1920x400   
 Acceptance Criteria 7 : Background is transparent    
 **NOTE - Check 4.2.5 of the design document for example**  
-Status = Will - Complete   
+Status = Complete - Will   
 
 *** 
 
@@ -394,7 +389,7 @@ Acceptance Criteria 5 : ...My Wheelchair text is yellow with no effects
 Acceptance Criteria 6 : image size is 1400x350    
 Acceptance Criteria 7 : Background is transparent    
 **NOTE - Check 4.2.1 of the design document for example**  
-Status = Will - Complete     
+Status = Complete - Will    
 
 *** 
 
@@ -405,7 +400,7 @@ Acceptance Criteria 2 : Arrow sprite created with a size of 50x10
 Acceptance Criteria 3 : Crossbow bolt head is silver, shaft is wooden and brown, fletching is made of feathers  
 Acceptance Criteria 4 : Arrow shaft is brown and wooden, arrow head is silver and metallic (iron), arrow fletching is white and made of feathers  
 Acceptance Criteria 5 : Background is transparent    
-Status = Will - Complete     
+Status = Complete - Will     
 
 *** 
 
@@ -421,7 +416,7 @@ Acceptance Criteria 7 : Font style used is a Garamond style typeface
 Acceptance Criteria 8 : all image sizes are 1250x250 apart from entire your initials which is 1250x600  
 Acceptance Criteria 9 : Backgrounds of the titles are transparent     
 **NOTE - Check 4.2.1 of the design document for example**   
-Status = Will - Complete      
+Status = Complete - Will       
 
 *** 
 
@@ -429,7 +424,7 @@ Status = Will - Complete
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Turning the wheelchair turns the player  
 Acceptance Criteria 2 : Moving forwards and backwards controls the speed  
-Status = James - Complete   
+Status =  Complete - James   
   
 ***
 

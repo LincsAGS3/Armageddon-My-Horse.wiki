@@ -2,10 +2,14 @@ Welcome to the Armageddon-My-Wheelchair wiki!
 
 ## Blog links
 
+* [Adam Bowes](http://www.adambowes-portfolio.com/advanced-game-studies/ )  
+* [Andrew Deathridge](http://www.deathridgegames.blogspot.co.uk)  
+* [Josh Graves](http://www.joshuagrave.wordpress.com/)  
+* [Will Cotterill](https://cot12356026.wordpress.com/)  
+
+--------------------------------
 * [James Shapcott](http://jshapcott.blogspot.co.uk/ ) 
-* [Adam Bowes](http://www.adambowes-portfolio.com/advanced-game-studies/ ) 
 * [Thomas Fisher](https://fis12266105.wordpress.com/)
-* [Will Cotterill](https://cot12356026.wordpress.com/)
 
 [Example Blog - Brionystudent](https://brionystudent.wordpress.com/)  
 [AGS Github](https://github.com/DrRowland/AGS2015)

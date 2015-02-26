@@ -16,7 +16,7 @@ Status should show either:
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Turning the wheelchair turns the player  
 Acceptance Criteria 2 : Moving forwards and backwards controls the speed  
-Status = James -- TestME  
+Status = James -- Uncompleted continuing in week 3 -- TestME  
   
 ***
 
@@ -25,7 +25,7 @@ Estimated Time = 2 Hrs
 Acceptance Criteria 1 : Main Menu can be fully controlled with the wheelchair  
 Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the main menu to the left  
 Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the main menu to the right  
-Status = James  
+Status = James -- Uncompleted continuing in week 3  
 
 ***
 
@@ -33,7 +33,7 @@ Status = James
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Change change the users initials by moving left and right with the wheelchair  
 Acceptance Criteria 2 : Can click the continue button by moving forwards with the wheelchair  
-Status = James  
+Status = James -- Uncompleted continuing in week 3   
 
 ***
 
@@ -43,7 +43,7 @@ Acceptance Criteria 1 : Options Menu can be fully controlled with the wheelchair
 Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the options menu to the left   
 Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the options menu to the right  
 Acceptance Criteria 4 : Moving forwards accesses the sub menu so that the options can be changed  
-Status = James   
+Status = James -- Uncompleted continuing in week 3   
 
 ***
 
@@ -76,7 +76,7 @@ Status = Thomas
 *** 
 
 **As XXX I want    so that**  
-Estimated Time = 2 Hrs     
+Estimated Time = 1 Hrs     
 Acceptance Criteria 1 : 12 Placeholder sprites created  
 Acceptance Criteria 2 : Background sprite created, solid green and 250x250  
 Acceptance Criteria 3 : Castle sprite created, black half rectangle with a circle on each corner 900x300  
@@ -116,27 +116,29 @@ Status = Thomas
 
 *** 
 
-**As Edwin Roy I want the arrows and crossbow bolts to be historically correct so that when i am playing the game it looks like the enemies are firing real projectiles at me**  
+**As Edwin Roy I want the arrows and crossbow bolts to be historically correct so that when I am playing the game it looks like the enemies are firing real medieval style projectiles at me**  
 Estimated Time = 1 Hrs     
-Acceptance Criteria 1 : Crossbow bolt sprite created  
+Acceptance Criteria 1 : Crossbow bolt sprite created with a size of 50x10  
 Acceptance Criteria 2 : Arrow sprite created with a size of 50x10  
 Acceptance Criteria 3 : Crossbow bolt head is silver, shaft is wooden and brown, fletching is made of feathers  
 Acceptance Criteria 4 : Arrow shaft is brown and wooden, arrow head is silver and metallic (iron), arrow fletching is white and made of feathers  
-Status = Will  
+Acceptance Criteria 5 : Background is transparent    
+Status = Will -- TestMe  
 
 *** 
 
 **As Adrian Wilkinson I want the Leader board background to look like a old tablet so that my score looks like it written on stone.**  
-Estimated Time = 1Hrs  
-Acceptance Criteria 1 : Leader board background images created  
+Estimated Time = 1Hrs -- Following on from the previous week (was 2 hours)  
+Acceptance Criteria 1 : Leader board tablet background images created  
 Acceptance Criteria 2 : Rectangular shape with rounded edges  
 Acceptance Criteria 3 : Edges around the tablet look worn and old   
 Acceptance Criteria 4 : Contains only light to dark grey colors with some browns  
 Acceptance Criteria 5 : image has some slight crack looking affects   
 Acceptance Criteria 6 : image size is 500x750     
 Acceptance Criteria 7 : Tablet should look like it is made of stone and not metallic   
+Acceptance Criteria 8 : Background is transparent    
 **NOTE - Check 4.2.4 of the design document for example**  
-Status = Will   
+Status = Will -- TestMe  
 
 *** 
 
@@ -144,12 +146,57 @@ Status = Will
 Estimated Time = 1Hrs   
 Acceptance Criteria 1 : Two Black bar background created   
 Acceptance Criteria 2 : Rectangular shape with heavily faded edges  
-Acceptance Criteria 3 : Bosses name in the centre of the image "Famine", "Death"  
+Acceptance Criteria 3 : Bosses name in the centre of each image "Famine" or "Death"  
 Acceptance Criteria 4 : Font used is white and using a Garamond style typeface  
 Acceptance Criteria 5 : Around the bosses name is a glow affect with a white/yellow color, to help make their name stand out  
 Acceptance Criteria 6 : image size is 1920x400   
+Acceptance Criteria 7 : Background is transparent    
 **NOTE - Check 4.2.5 of the design document for example**  
-Status = Will   
+Status = Will -- TestMe   
+
+*** 
+
+**As Sarah Lucas I want the Main menu title to look like it is on fire so that it fits in with the apocalyptic theme**   
+Estimated Time = 2Hrs   
+Acceptance Criteria 1 : Main menu Title image created  
+Acceptance Criteria 2 : Rectangular shape two lines of text "Armageddon" and "...My Wheelchair"  
+Acceptance Criteria 3 : Font used is a Garamond style typeface  
+Acceptance Criteria 4 : Fire affect engulfing the Armageddon text    
+Acceptance Criteria 5 : ...My Wheelchair text is yellow with no effects  
+Acceptance Criteria 6 : image size is 1400x350    
+Acceptance Criteria 7 : Background is transparent    
+**NOTE - Check 4.2.1 of the design document for example**  
+Status = Will -- TestMe   
+
+*** 
+
+**As Adrian Wilkinson I want the Game Over and Victory backgrounds to have a fiery effect so that it fits in with the games apocalyptic theme**   
+Estimated Time = 2Hrs   
+Acceptance Criteria 1 : Victory orange / red fire particle effect created   
+Acceptance Criteria 2 : Game Over grey / black fire particle effect created    
+Acceptance Criteria 3 : Both background effects start at the bottom of the screen and emits upwards  
+Acceptance Criteria 4 : Fire affect covers most of the screen   
+Acceptance Criteria 5 : GAME OVER title created with yellow text, Garamond style typeface and size 1250x250  
+Acceptance Criteria 6 : VICTORY title created with yellow text, Garamond style typeface and size 1250x250 
+Acceptance Criteria 7 : Backgrounds of the titles are transparent    
+**NOTE - Check 4.2.7 of the design document for example**  
+Status = Will -- TestMe   
+
+*** 
+
+**As Sarah Lucas I want the menu titles on all the screens apart from the main menu to follow the same style so that the headings are easy to read and the text style is consistent**   
+Estimated Time = 1Hrs   
+Acceptance Criteria 1 : ENTIRE YOUR INITIALS title created  
+Acceptance Criteria 2 : HEIGH SCORES title created  
+Acceptance Criteria 3 : OPTIONS title created  
+Acceptance Criteria 4 : PAUSED title created   
+Acceptance Criteria 5 : All titles are in full capitals   
+Acceptance Criteria 5 : All text is yellow  
+Acceptance Criteria 5 : Font style used is a Garamond style typeface 
+Acceptance Criteria 6 : all image sizes are 1250x250 apart from entire your initials which is 1250x600 
+Acceptance Criteria 7 : Backgrounds of the titles are transparent    
+**NOTE - Check 4.2.1 of the design document for example**  
+Status = Will -- TestMe   
 
 *** 
 

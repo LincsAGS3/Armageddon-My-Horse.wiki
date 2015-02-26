@@ -56,7 +56,7 @@ Acceptance Criteria 4 : Contains only light to dark grey color
 Acceptance Criteria 5 : image has some slight crack looking affects  
 Acceptance Criteria 6 : image size is 500x750    
 **NOTE - Check 4.2.4 of the design document for example**  
-Status = Will -- Declined changed to 1 hour task, some changes needed to image
+Status = Will -- Declined changed to 1 hour task, some changes needed to image New Criteria added, check below  
 
 ***
 

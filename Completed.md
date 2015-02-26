@@ -345,6 +345,11 @@ Acceptance Criteria 1 : Basic square map created, that is 250x250 unity units
 Acceptance Criteria 2 : Two fort place holder prefabs places in the scene, bottom left and bottom right  
 Acceptance Criteria 3 : Trees prefabs scattered around the edge of the map  
 Acceptance Criteria 4 : Some rocks prefabs scattered around the map  
+Acceptance Criteria 5 : Water going through the center of the map with an island  
+Acceptance Criteria 6 : Castle with a moat around it that has a drawbridge placed at the top of the map which is slightly to the right   
+Acceptance Criteria 7 : One bridge added linking the island in the center to the top where the castle is  
+Acceptance Criteria 8 : Two bridges added linking the island to the bottom half of the map, each bridge faces one of the forts  
+Acceptance Criteria 9 : Gate with a torch on each side placed in the center of the bridge to the castle  
 **NOTE 1 unity unit = 100 pixels**  
 Status = Thomas - Complete   
 

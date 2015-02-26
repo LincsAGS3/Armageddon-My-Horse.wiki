@@ -71,7 +71,7 @@ Acceptance Criteria 2 : Enemies killed displayed in the top left
 Acceptance Criteria 3 : Health bar displayed in the bottom left  
 Acceptance Criteria 4 : Health bar is red with a grey outline/background  
 Acceptance Criteria 5 : 3 Place holders created and displayed in the top right shows which bosses are defeated  
-Status = Thomas   
+Status = Thomas -- TestMe     
 
 *** 
 
@@ -89,7 +89,7 @@ Acceptance Criteria 9 : TorchOn sprite created, yellow circle with black outline
 Acceptance Criteria 10 : TorchOff sprite created, red circle with black outline 25x25  
 Acceptance Criteria 11 : Tree sprite created, green circle with black outline 50x50  
 Acceptance Criteria 12 : River sprite created, blue colour 250x250  
-Status = Thomas  
+Status = Thomas -- TestMe    
 
 *** 
 
@@ -101,7 +101,7 @@ Acceptance Criteria 3 : 2D circle colliders added to : Fort, TorchOff, TorchOn, 
 Acceptance Criteria 4 : 2D polygon colliders added to the water  
 Acceptance Criteria 5 : "Wall" tag added to Castle, Fort, Gate, Moat, Rock, Tree  
 Acceptance Criteria 6 : All prefabs have a scale on 10 on the x and y axis  
-Status = Thomas  
+Status = Thomas -- TestMe    
 
 *** 
 
@@ -112,7 +112,7 @@ Acceptance Criteria 2 : Two fort place holder prefabs places in the scene, botto
 Acceptance Criteria 3 : Trees prefabs scattered around the edge of the map  
 Acceptance Criteria 4 : Some rocks prefabs scattered around the map  
 **NOTE 1 unity unit = 100 pixels**  
-Status = Thomas  
+Status = Thomas -- TestMe    
 
 *** 
 

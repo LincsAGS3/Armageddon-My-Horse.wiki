@@ -64,14 +64,14 @@ Status = Will -- Declined changed to 1 hour task, some changes needed to image
 
 ***
 
-**As Adrian Wilkinson I want the GUI to display the game time, amount of enemies I have killed, the bosses I have killed and how much health I have left so that I can easily see how well I am doing**
+**As Adrian Wilkinson I want the GUI to display the game time, amount of enemies I have killed, the bosses I have killed and how much health I have left so that I can easily see how well I am doing**  
 Estimated Time = 1 Hrs     
-Acceptance Criteria 1 : Current play time display in the top left
-Acceptance Criteria 2 : Enemies killed displayed in the top left
-Acceptance Criteria 3 : Health bar displayed in the bottom left
-Acceptance Criteria 4 : Health bar is red with a grey outline/background
-Acceptance Criteria 5 : 3 Place holders created and displayed in the top right shows which bosses are defeated
-Status = Thomas  
+Acceptance Criteria 1 : Current play time display in the top left  
+Acceptance Criteria 2 : Enemies killed displayed in the top left  
+Acceptance Criteria 3 : Health bar displayed in the bottom left  
+Acceptance Criteria 4 : Health bar is red with a grey outline/background  
+Acceptance Criteria 5 : 3 Place holders created and displayed in the top right shows which bosses are defeated  
+Status = Thomas   
 
 *** 
 

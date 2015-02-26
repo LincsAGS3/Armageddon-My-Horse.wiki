@@ -10,15 +10,18 @@ Status should show either:
 
 *Work that have been approved should have its story moved to the Completed page.
 
-### Week 2 tasks Being continued in Week 3  
 
+### Week 3 tasks in Progress  
+## Week 2 tasks Being continued in Week 3  
+
+***
 
 **As Sarah Lucas I  want to be able to control the main menu with my wheelchair so that I can navigate it**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Main Menu can be fully controlled with the wheelchair  
 Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the main menu to the left  
 Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the main menu to the right  
-Status = James -- Uncompleted continuing in week 3  
+Status = James -- Uncompleted continuing in week 3 -- Uncompleted   
 
 ***
 
@@ -26,7 +29,7 @@ Status = James -- Uncompleted continuing in week 3
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Change change the users initials by moving left and right with the wheelchair  
 Acceptance Criteria 2 : Can click the continue button by moving forwards with the wheelchair  
-Status = James -- Uncompleted continuing in week 3   
+Status = James -- Uncompleted continuing in week 3 -- Uncompleted   
 
 ***
 
@@ -36,11 +39,7 @@ Acceptance Criteria 1 : Options Menu can be fully controlled with the wheelchair
 Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on the options menu to the left   
 Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the options menu to the right  
 Acceptance Criteria 4 : Moving forwards accesses the sub menu so that the options can be changed  
-Status = James -- Uncompleted continuing in week 3   
-
-***
-
-### Week 3 tasks in Progress  
+Status = James -- Uncompleted continuing in week 3 -- Uncompleted   
 
 ***
 

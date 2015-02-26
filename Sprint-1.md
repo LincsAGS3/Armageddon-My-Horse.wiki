@@ -12,6 +12,21 @@ Status should show either:
 
 
 ### Week 3 tasks in Progress  
+
+**As Adrian Wilkinson I want the Game Over and Victory backgrounds to have a fiery effect so that it fits in with the games apocalyptic theme**   
+Estimated Time = 2Hrs   
+Acceptance Criteria 1 : Victory orange / red fire particle effect created   
+Acceptance Criteria 2 : Game Over grey / black fire particle effect created    
+Acceptance Criteria 3 : Both background effects start at the bottom of the screen and emits upwards  
+Acceptance Criteria 4 : Fire affect covers most of the screen   
+Acceptance Criteria 5 : GAME OVER title created with yellow text, Garamond style typeface and size 1250x250  
+Acceptance Criteria 6 : VICTORY title created with yellow text, Garamond style typeface and size 1250x250  
+Acceptance Criteria 7 : Backgrounds of the titles are transparent    
+**NOTE - Check 4.2.7 of the design document for example**  
+Status = Will -- TestMe -- not working in master(to small)       
+
+***
+
 ## Week 2 tasks Being continued in Week 3  
 
 ***
@@ -40,20 +55,6 @@ Acceptance Criteria 2 : Moving left in the wheelchair changes the selection on t
 Acceptance Criteria 3 : Moving right in the wheelchair changes the selection on the options menu to the right  
 Acceptance Criteria 4 : Moving forwards accesses the sub menu so that the options can be changed  
 Status = James -- Uncompleted continuing in week 3 -- Uncompleted   
-
-***
-
-**As Adrian Wilkinson I want the Game Over and Victory backgrounds to have a fiery effect so that it fits in with the games apocalyptic theme**   
-Estimated Time = 2Hrs   
-Acceptance Criteria 1 : Victory orange / red fire particle effect created   
-Acceptance Criteria 2 : Game Over grey / black fire particle effect created    
-Acceptance Criteria 3 : Both background effects start at the bottom of the screen and emits upwards  
-Acceptance Criteria 4 : Fire affect covers most of the screen   
-Acceptance Criteria 5 : GAME OVER title created with yellow text, Garamond style typeface and size 1250x250  
-Acceptance Criteria 6 : VICTORY title created with yellow text, Garamond style typeface and size 1250x250  
-Acceptance Criteria 7 : Backgrounds of the titles are transparent    
-**NOTE - Check 4.2.7 of the design document for example**  
-Status = Will -- TestMe -- not working in master(to small)       
 
 ***
 

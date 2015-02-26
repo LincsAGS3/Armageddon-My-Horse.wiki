@@ -9,9 +9,9 @@ All updates to the wiki relating to the current week's work should be complete b
 Week 0 - ?    
 Week 1 - 25 hours of work complete ?? remain  
 Week 2 - 21  hours of work complete ?? remain      
-Week 3 - 24 (predicted) hours of work complete ?? remain    
+Week 3 - 26 (predicted) hours of work complete ?? remain    
 
-Total work done ( 46 / 60 ) -- Predicted( 70 / 90 )
+Total work done ( 46 / 60 ) -- Predicted( 72 / 90 )
 
 ***  
 

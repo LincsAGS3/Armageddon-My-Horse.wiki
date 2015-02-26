@@ -75,7 +75,7 @@ Status = Thomas
 
 *** 
 
-**As XXX I want    so that**  
+**As Adrian Wilkinson I want place holders in the game so that I can get an idea of how the game might play and look like once complete**  
 Estimated Time = 1 Hrs     
 Acceptance Criteria 1 : 12 Placeholder sprites created  
 Acceptance Criteria 2 : Background sprite created, solid green and 250x250  
@@ -93,7 +93,7 @@ Status = Thomas
 
 *** 
 
-**As XXX I want    so that**  
+**As Sarah Lucas I want the obstacles and buildings on the map to be solid so that my avatar doesn't pass through them**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : 12 Prefabs created using the place holder sprites  
 Acceptance Criteria 2 : 2D box colliders added to : Bridge, Castle, DrawBridge, Gate, Moat, Rock  

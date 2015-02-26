@@ -177,7 +177,7 @@ Acceptance Criteria 2 : Game Over grey / black fire particle effect created
 Acceptance Criteria 3 : Both background effects start at the bottom of the screen and emits upwards  
 Acceptance Criteria 4 : Fire affect covers most of the screen   
 Acceptance Criteria 5 : GAME OVER title created with yellow text, Garamond style typeface and size 1250x250  
-Acceptance Criteria 6 : VICTORY title created with yellow text, Garamond style typeface and size 1250x250 
+Acceptance Criteria 6 : VICTORY title created with yellow text, Garamond style typeface and size 1250x250  
 Acceptance Criteria 7 : Backgrounds of the titles are transparent    
 **NOTE - Check 4.2.7 of the design document for example**  
 Status = Will -- TestMe   
@@ -191,11 +191,11 @@ Acceptance Criteria 2 : HEIGH SCORES title created
 Acceptance Criteria 3 : OPTIONS title created  
 Acceptance Criteria 4 : PAUSED title created   
 Acceptance Criteria 5 : All titles are in full capitals   
-Acceptance Criteria 5 : All text is yellow  
-Acceptance Criteria 5 : Font style used is a Garamond style typeface 
-Acceptance Criteria 6 : all image sizes are 1250x250 apart from entire your initials which is 1250x600 
-Acceptance Criteria 7 : Backgrounds of the titles are transparent    
-**NOTE - Check 4.2.1 of the design document for example**  
+Acceptance Criteria 6 : All text is yellow  
+Acceptance Criteria 7 : Font style used is a Garamond style typeface  
+Acceptance Criteria 8 : all image sizes are 1250x250 apart from entire your initials which is 1250x600  
+Acceptance Criteria 9 : Backgrounds of the titles are transparent     
+**NOTE - Check 4.2.1 of the design document for example**   
 Status = Will -- TestMe   
 
 *** 

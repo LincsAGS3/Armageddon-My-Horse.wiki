@@ -29,8 +29,6 @@ Status = Will -- TestMe -- not working in master(to small)
 
 ## Week 2 tasks Being continued in Week 3  
 
-***
-
 **As Sarah Lucas I  want to be able to control the main menu with my wheelchair so that I can navigate it**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Main Menu can be fully controlled with the wheelchair  

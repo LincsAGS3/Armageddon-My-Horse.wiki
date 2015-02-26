@@ -2,10 +2,10 @@ Welcome to the Armageddon-My-Wheelchair wiki!
 
 ## Blog links
 
-* http://jshapcott.blogspot.co.uk/  
-* http://www.adambowes-portfolio.com/advanced-game-studies/  
-* https://fis12266105.wordpress.com/  
-* https://cot12356026.wordpress.com/
+* [James Shapcott](http://jshapcott.blogspot.co.uk/ ) 
+* [Adam Bowes](http://www.adambowes-portfolio.com/advanced-game-studies/ ) 
+* [Thomas Fisher](https://fis12266105.wordpress.com/  )
+* [Will Cotterill](https://cot12356026.wordpress.com/)
 
 ### Example Blog
 https://brionystudent.wordpress.com/

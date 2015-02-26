@@ -111,7 +111,7 @@ Acceptance Criteria 1 : Basic square map created, that is 250x250 unity units
 Acceptance Criteria 2 : Two fort place holder prefabs places in the scene, bottom left and bottom right  
 Acceptance Criteria 3 : Trees prefabs scattered around the edge of the map  
 Acceptance Criteria 4 : Some rocks prefabs scattered around the map  
-**NOTE 1 unity unit = 100 pixels**
+**NOTE 1 unity unit = 100 pixels**  
 Status = Thomas  
 
 *** 
@@ -120,7 +120,7 @@ Status = Thomas
 Estimated Time = 1 Hrs     
 Acceptance Criteria 1 : Crossbow bolt sprite created  
 Acceptance Criteria 2 : Arrow sprite created with a size of 50x10  
-Acceptance Criteria 3 : Crossbow bolt head is silver, shaft is wooden and brown, fletching is made of feathers
+Acceptance Criteria 3 : Crossbow bolt head is silver, shaft is wooden and brown, fletching is made of feathers  
 Acceptance Criteria 4 : Arrow shaft is brown and wooden, arrow head is silver and metallic (iron), arrow fletching is white and made of feathers  
 Status = Will  
 

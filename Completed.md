@@ -312,7 +312,7 @@ Status = Thomas - Complete
 **As a Developer I want place holders in the game so that I can test the game and get an idea of how the game might play and look like once complete**  
 Estimated Time = 1 Hrs     
 Acceptance Criteria 1 : 12 Placeholder sprites created  
-Acceptance Criteria 2 : Background sprite created, solid green and 250x250  
+Acceptance Criteria 2 : Background sprite created, solid green and 2500x2500   
 Acceptance Criteria 3 : Castle sprite created, black half rectangle with a circle on each corner 900x300  
 Acceptance Criteria 4 : Drawbridge sprite created, brown, 50x100  
 Acceptance Criteria 5 : Fort sprite created, black circle, 3000x3000  
@@ -322,7 +322,7 @@ Acceptance Criteria 8 : Rock sprite created, dark grey with black outline, round
 Acceptance Criteria 9 : TorchOn sprite created, yellow circle with black outline 25x25  
 Acceptance Criteria 10 : TorchOff sprite created, red circle with black outline 25x25  
 Acceptance Criteria 11 : Tree sprite created, green circle with black outline 50x50  
-Acceptance Criteria 12 : River sprite created, blue colour 250x250  
+Acceptance Criteria 12 : River sprite created, blue colour 2500x2500  
 Status = Thomas - Complete     
 
 ***
@@ -334,7 +334,7 @@ Acceptance Criteria 2 : 2D box colliders added to : Bridge, Castle, DrawBridge, 
 Acceptance Criteria 3 : 2D circle colliders added to : Fort, TorchOff, TorchOn, Tree  
 Acceptance Criteria 4 : 2D polygon colliders added to the water  
 Acceptance Criteria 5 : "Wall" tag added to Castle, Fort, Gate, Moat, Rock, Tree  
-Acceptance Criteria 6 : All prefabs have a scale on 10 on the x and y axis  
+Acceptance Criteria 6 : All prefabs have a scale on 10 on the x and y axis apart from the Background; Forts, Castle; Moat and Water    
 Status = Thomas - Complete     
 
 *** 

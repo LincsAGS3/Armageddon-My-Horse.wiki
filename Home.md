@@ -4,14 +4,11 @@ Welcome to the Armageddon-My-Wheelchair wiki!
 
 * [James Shapcott](http://jshapcott.blogspot.co.uk/ ) 
 * [Adam Bowes](http://www.adambowes-portfolio.com/advanced-game-studies/ ) 
-* [Thomas Fisher](https://fis12266105.wordpress.com/  )
+* [Thomas Fisher](https://fis12266105.wordpress.com/)
 * [Will Cotterill](https://cot12356026.wordpress.com/)
 
-### Example Blog
-https://brionystudent.wordpress.com/
-
-## AGS Github
-https://github.com/DrRowland/AGS2015
+[Example Blog - Brionystudent](https://brionystudent.wordpress.com/)  
+[AGS Github](https://github.com/DrRowland/AGS2015)
 
 ## Definition_of_Done  
 * The new artifacts* are "Ready to Ship" (with regards to the goal of the current sprint)  

@@ -1,3 +1,5 @@
+Original Persona's created by the game design document creator  
+
 ### Sarah Lucas  
 
 Sarah Lucas is 26 years old and is a very athletic person. At the age of 17 she was disabled due to an accidental sporting injury which fractured some of her spinal vertebrae. Sarah now uses a manual wheelchair to move around.
@@ -27,6 +29,7 @@ His team has won a few e-sports tournaments, which he is proud of. He does play 
 Adrian thinks that current motion enabled games are gimmicky, but thinks properly done motion control would be cool since one of his favourite film is Spy Kids 3-D and he likes the idea of being part of a game.
 He does not enjoy physical exercise and went out of his way to avoid doing much in his physical education classes when he was at school.
 
+The persona created during sprint 1 week 2 lecture  
 ### Adam J W Fisher  
 
 **Details**  

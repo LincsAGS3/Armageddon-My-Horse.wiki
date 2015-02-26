@@ -10,7 +10,7 @@ Welcome to the Armageddon-My-Wheelchair wiki!
 [Example Blog - Brionystudent](https://brionystudent.wordpress.com/)  
 [AGS Github](https://github.com/DrRowland/AGS2015)
 
-## Definition_of_Done  
+## Definition of Done  
 * The new artifacts* are "Ready to Ship" (with regards to the goal of the current sprint)  
 * All acceptance criteria are passed (the work done is appropriate)  
 * All regression tests are passed (nothing has been broken)  

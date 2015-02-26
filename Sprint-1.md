@@ -321,13 +321,4 @@ Estimated Time = 1 Hrs
 Acceptance Criteria 1 : Sliding animation plays when the player changes selected leader board  
 Status = ToDo  
 
-### Total Time Remaining : 52 hours
-
-##User stories  
-
--As a wheelchair user, I want to be able to use my wheelchair to play the game  
--As Sarah Lucas, I want intuitive controls so that I can play easily.  
--As someone who regularly plays games I want easily navigable menus because otherwise it would reduce immersion and frustrate the player  
--As a gamer I want the enemies to be consistent in their behaviour so that I can predict their movements and plan my next actions.  
--As Edwin Roy, I want a variety of enemies so that I can try to discover all of them.  
--As Lucy River I want the ability to pause and/or save the game at any point so that I will be able to return to where I finished off at a later time.  
+### Total Time Remaining : 29 hours  

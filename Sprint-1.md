@@ -12,13 +12,6 @@ Status should show either:
 
 ### Week 2 tasks Being continued in Week 3  
 
-**As Sarah Lucas, I want to control my avatar using my wheelchair so that my wheelchair can be used as a controller in the game.**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : Turning the wheelchair turns the player  
-Acceptance Criteria 2 : Moving forwards and backwards controls the speed  
-Status = James -- Uncompleted continuing in week 3 -- TestME  
-  
-***
 
 **As Sarah Lucas I  want to be able to control the main menu with my wheelchair so that I can navigate it**  
 Estimated Time = 2 Hrs  
@@ -47,128 +40,9 @@ Status = James -- Uncompleted continuing in week 3
 
 ***
 
-**As Adrian Wilkinson I want the Leader board background to look like a old tablet so that my score looks like it written on stone.**  
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Leader board background images created  
-Acceptance Criteria 2 : Leader board background images added  
-Acceptance Criteria 3 : Rectangular shape with rounded edges  
-Acceptance Criteria 4 : Contains only light to dark grey color  
-Acceptance Criteria 5 : image has some slight crack looking affects  
-Acceptance Criteria 6 : image size is 500x750    
-**NOTE - Check 4.2.4 of the design document for example**  
-Status = Will -- Declined changed to 1 hour task, some changes needed to image New Criteria added, check below  
-
-***
-
 ### Week 3 tasks in Progress  
 
 ***
-
-**As Adrian Wilkinson I want the GUI to display the game time, amount of enemies I have killed, the bosses I have killed and how much health I have left so that I can easily see how well I am doing**  
-Estimated Time = 1 Hrs     
-Acceptance Criteria 1 : Current play time display in the top left  
-Acceptance Criteria 2 : Enemies killed displayed in the top left  
-Acceptance Criteria 3 : Health bar displayed in the bottom left  
-Acceptance Criteria 4 : Health bar is red with a grey outline/background  
-Acceptance Criteria 5 : 3 Place holders created and displayed in the top right shows which bosses are defeated  
-Status = Thomas -- TestMe     
-
-*** 
-
-**As Adrian Wilkinson I want place holders in the game so that I can get an idea of how the game might play and look like once complete**  
-Estimated Time = 1 Hrs     
-Acceptance Criteria 1 : 12 Placeholder sprites created  
-Acceptance Criteria 2 : Background sprite created, solid green and 250x250  
-Acceptance Criteria 3 : Castle sprite created, black half rectangle with a circle on each corner 900x300  
-Acceptance Criteria 4 : Drawbridge sprite created, brown, 50x100  
-Acceptance Criteria 5 : Fort sprite created, black circle, 3000x3000  
-Acceptance Criteria 6 : Gate sprite created, black square  50x3  
-Acceptance Criteria 7 : Moat sprite created, blue rounded edge rectangle with one long side cut off 1000x400  
-Acceptance Criteria 8 : Rock sprite created, dark grey with black outline, rounded edge rectangle 50x50  
-Acceptance Criteria 9 : TorchOn sprite created, yellow circle with black outline 25x25  
-Acceptance Criteria 10 : TorchOff sprite created, red circle with black outline 25x25  
-Acceptance Criteria 11 : Tree sprite created, green circle with black outline 50x50  
-Acceptance Criteria 12 : River sprite created, blue colour 250x250  
-Status = Thomas -- TestMe    
-
-*** 
-
-**As Sarah Lucas I want the obstacles and buildings on the map to be solid so that my avatar doesn't pass through them**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : 12 Prefabs created using the place holder sprites  
-Acceptance Criteria 2 : 2D box colliders added to : Bridge, Castle, DrawBridge, Gate, Moat, Rock  
-Acceptance Criteria 3 : 2D circle colliders added to : Fort, TorchOff, TorchOn, Tree  
-Acceptance Criteria 4 : 2D polygon colliders added to the water  
-Acceptance Criteria 5 : "Wall" tag added to Castle, Fort, Gate, Moat, Rock, Tree  
-Acceptance Criteria 6 : All prefabs have a scale on 10 on the x and y axis  
-Status = Thomas -- TestMe    
-
-*** 
-
-**As Edwin Roy I want the map layout to be logical so that it is easy to understand where I need to go next as-well as being easy to navigate**  
-Estimated Time = 2 Hrs     
-Acceptance Criteria 1 : Basic square map created, that is 250x250 unity units  
-Acceptance Criteria 2 : Two fort place holder prefabs places in the scene, bottom left and bottom right  
-Acceptance Criteria 3 : Trees prefabs scattered around the edge of the map  
-Acceptance Criteria 4 : Some rocks prefabs scattered around the map  
-**NOTE 1 unity unit = 100 pixels**  
-Status = Thomas -- TestMe    
-
-*** 
-
-**As Edwin Roy I want the arrows and crossbow bolts to be historically correct so that when I am playing the game it looks like the enemies are firing real medieval style projectiles at me**  
-Estimated Time = 1 Hrs     
-Acceptance Criteria 1 : Crossbow bolt sprite created with a size of 50x10  
-Acceptance Criteria 2 : Arrow sprite created with a size of 50x10  
-Acceptance Criteria 3 : Crossbow bolt head is silver, shaft is wooden and brown, fletching is made of feathers  
-Acceptance Criteria 4 : Arrow shaft is brown and wooden, arrow head is silver and metallic (iron), arrow fletching is white and made of feathers  
-Acceptance Criteria 5 : Background is transparent    
-Status = Will -- TestMe  
-
-*** 
-
-**As Adrian Wilkinson I want the Leader board background to look like a old tablet so that my score looks like it written on stone.**  
-Estimated Time = 1Hrs -- Following on from the previous week (was 2 hours)  
-Acceptance Criteria 1 : Leader board tablet background images created  
-Acceptance Criteria 2 : Rectangular shape with rounded edges  
-Acceptance Criteria 3 : Edges around the tablet look worn and old   
-Acceptance Criteria 4 : Contains only light to dark grey colors with some browns  
-Acceptance Criteria 5 : image has some slight crack looking affects   
-Acceptance Criteria 6 : image size is 500x750     
-Acceptance Criteria 7 : Tablet should look like it is made of stone and not metallic   
-Acceptance Criteria 8 : Background is transparent    
-**NOTE - Check 4.2.4 of the design document for example**  
-Status = Will -- TestMe  
-
-*** 
-
-**As Adrian Wilkinson I want to clearly see when I have defeated a boss so that I know that I have progressed in the game**   
-Estimated Time = 1Hrs   
-Acceptance Criteria 1 : Two Black bar background created   
-Acceptance Criteria 2 : Rectangular shape with heavily faded edges  
-Acceptance Criteria 3 : Bosses name in the centre of each image "Famine" or "Death"  
-Acceptance Criteria 4 : Font used is white and using a Garamond style typeface  
-Acceptance Criteria 5 : Around the bosses name is a glow affect with a white/yellow color, to help make their name stand out  
-Acceptance Criteria 6 : image size is 1920x400   
-Acceptance Criteria 7 : Background is transparent    
-**NOTE - Check 4.2.5 of the design document for example**  
-Status = Will -- TestMe   
-
-*** 
-
-**As Sarah Lucas I want the Main menu title to look like it is on fire so that it fits in with the apocalyptic theme**   
-Estimated Time = 2Hrs   
-Acceptance Criteria 1 : Main menu Title image created  
-Acceptance Criteria 2 : Rectangular shape two lines of text "Armageddon" and "...My Wheelchair"  
-Acceptance Criteria 3 : Font used is a Garamond style typeface  
-Acceptance Criteria 4 : Fire affect engulfing the Armageddon text    
-Acceptance Criteria 5 : ...My Wheelchair text is yellow with no effects  
-Acceptance Criteria 6 : image size is 1400x350    
-Acceptance Criteria 7 : Background is transparent    
-**NOTE - Check 4.2.1 of the design document for example**  
-Status = Will -- TestMe   
-
-*** 
 
 **As Adrian Wilkinson I want the Game Over and Victory backgrounds to have a fiery effect so that it fits in with the games apocalyptic theme**   
 Estimated Time = 2Hrs   
@@ -180,25 +54,9 @@ Acceptance Criteria 5 : GAME OVER title created with yellow text, Garamond style
 Acceptance Criteria 6 : VICTORY title created with yellow text, Garamond style typeface and size 1250x250  
 Acceptance Criteria 7 : Backgrounds of the titles are transparent    
 **NOTE - Check 4.2.7 of the design document for example**  
-Status = Will -- TestMe   
+Status = Will -- TestMe -- not working in master(to small)       
 
-*** 
-
-**As Sarah Lucas I want the menu titles on all the screens apart from the main menu to follow the same style so that the headings are easy to read and the text style is consistent**   
-Estimated Time = 1Hrs   
-Acceptance Criteria 1 : ENTIRE YOUR INITIALS title created  
-Acceptance Criteria 2 : HEIGH SCORES title created  
-Acceptance Criteria 3 : OPTIONS title created  
-Acceptance Criteria 4 : PAUSED title created   
-Acceptance Criteria 5 : All titles are in full capitals   
-Acceptance Criteria 6 : All text is yellow  
-Acceptance Criteria 7 : Font style used is a Garamond style typeface  
-Acceptance Criteria 8 : all image sizes are 1250x250 apart from entire your initials which is 1250x600  
-Acceptance Criteria 9 : Backgrounds of the titles are transparent     
-**NOTE - Check 4.2.1 of the design document for example**   
-Status = Will -- TestMe   
-
-*** 
+***
 
 ### Sprint 1 tasks not currently assigned  
 

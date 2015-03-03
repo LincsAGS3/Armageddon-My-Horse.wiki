@@ -56,7 +56,7 @@ Acceptance Criteria 3 : When the bosses health is below half attack from behind 
 Acceptance Criteria 4 : Famine placed in the left fort  
 Status = ToDo  
 
-**insert user story**  
+**As **  
 
 Estimated time = 4Hrs
 Acceptance Criteria 4 : Boss falls off horse when hit with players lance for 5 seconds  
@@ -106,17 +106,15 @@ Acceptance Criteria 1 : Both bosses need to be killed
 Acceptance Criteria 2 : Both torches unlit then the gate opens  
 Status = ToDo  
 
-### Total Time Remaining : 34 Hours   
-
-
 **user story horse generic animation**  
 Estimated time = 4Hrs  
 Acceptance Criteria 1 - generic horse running animation  
 Acceptance Criteria 2 - generic horse rearing animation  
 Status = Josh  
 
-**user story horsemen**Acceptance Criteria 1 - war horse running  
+**user story horsemen**
 Estimated time = 4Hrs  
+Acceptance Criteria 1 - war horse running  
 Acceptance Criteria 2 - war horse rearing  
 Acceptance Criteria 3 - famine horse running  
 Acceptance Criteria 4 - famine horse rearing  
@@ -170,3 +168,5 @@ estimated time = 4 Hrs
 Acceptance Criteria 1 -lasts for over 3 minutes  
 Acceptance Criteria 2 - Can be looped  
 Acceptance Criteria 3 - "adventurous" sounding  
+
+### Total Time Remaining : 62 Hours   

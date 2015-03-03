@@ -106,13 +106,13 @@ Acceptance Criteria 1 : Both bosses need to be killed
 Acceptance Criteria 2 : Both torches unlit then the gate opens  
 Status = ToDo  
 
-**user story horse generic animation**  
+**As Sarah Lucas I want the knights horses to be animated so that I can tell if they are rearing or running**  
 Estimated time = 4Hrs  
 Acceptance Criteria 1 - generic horse running animation  
 Acceptance Criteria 2 - generic horse rearing animation  
 Status = Josh  
 
-**user story horsemen**
+**As Edwin Roy I want the bosses horses to have a distinct look so that it is clear which boss I'm fighting**
 Estimated time = 4Hrs  
 Acceptance Criteria 1 - war horse running  
 Acceptance Criteria 2 - war horse rearing  
@@ -123,39 +123,39 @@ Acceptance Criteria 6 - death horse rearing
 Acceptance Criteria 7 - conquest horse running  
 Acceptance Criteria 8 - conquest horse rearing  
 
-** us generic knight**  
+**As Edwin Roy I want the knights in the game to be animated so that I can tell what is currently happening to them**  
 Estimated time = 4Hrs  
 Acceptance Criteria 1 - death animation  
 Acceptance Criteria 2 - falling off animation  
 Acceptance Criteria 3 - Remounting animation  
   
-**u.s. war**  
+**As Adrian Wilkinson I want the player character to have a distinct look so that I can tell what's happening even when the action gets hectic**  
 Estimated Time = 2hrs  
 Acceptance Criteria 1 - falling off animation  
 Acceptance Criteria 2 - Remounting  
 Acceptance Criteria 3 - swinging  
 Acceptance Criteria 4 - death  
   
-**u.s. Death**  
+**As Edwin Roy I want death to have a distinct look and feel so that he is an interesting boss**  
 Estimated time  = 2Hrs  
 Acceptance Criteria 1 - falling off  
 Acceptance Criteria 2 - Remounting  
 Acceptance Criteria 3 - swinging  
 Acceptance Criteria 4 - death  
   
-**u.s. famine**  
+**As Edwin Roy I want famine to have a distinct look and feel so that he is an interesting boss**  
 Estimated time = 2Hrs  
 Acceptance Criteria 1 - falling off  
 Acceptance Criteria 2 - Remounting  
 Acceptance Criteria 3 - death  
   
-**u.s. conquest**  
+**As Edwin Roy I want conquest to have a distinct look and feel so that he is an interesting boss**  
 Estimated time = 2Hrs  
 Acceptance Criteria 1 - falling off  
 Acceptance Criteria 2 - Remounting  
 Acceptance Criteria 3 - death  
   
-**u.s. Victory and defeat FanFare**  
+**As Sarah Lucas I want there to be a music cue at the end of the game so that it is clear when I have won or lost the game**  
 estimated time = 4hrs  
 Acceptance Criteria 1 - victory fanfare  
 Acceptance Criteria 2 - victory triumphant  
@@ -163,7 +163,7 @@ Acceptance Criteria 3 - defeat fanfare
 Acceptance Criteria 4 - melancholic  
 Status = Josh  
   
-**u.s. roaming music**  
+**As Adrian Wilkinson I want there to be some suitable music in the non-combat parts of the game so that the mood isn't always so intense**  
 estimated time = 4 Hrs  
 Acceptance Criteria 1 -lasts for over 3 minutes  
 Acceptance Criteria 2 - Can be looped  

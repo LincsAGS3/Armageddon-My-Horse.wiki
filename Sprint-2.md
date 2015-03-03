@@ -109,64 +109,64 @@ Status = ToDo
 ### Total Time Remaining : 34 Hours   
 
 
-**user story horse generic animation**
-Estimated time = 4Hrs
-Acceptance Criteria 1 - generic horse running animation
-Acceptance Criteria 2 - generic horse rearing animation
-Status = Josh
+**user story horse generic animation**  
+Estimated time = 4Hrs  
+Acceptance Criteria 1 - generic horse running animation  
+Acceptance Criteria 2 - generic horse rearing animation  
+Status = Josh  
 
-**user story horsemen**Acceptance Criteria 1 - war horse running
-Estimated time = 4Hrs
-Acceptance Criteria 2 - war horse rearing
-Acceptance Criteria 3 - famine horse running
-Acceptance Criteria 4 - famine horse rearing
-Acceptance Criteria 5 - death horse running
-Acceptance Criteria 6 - death horse rearing
-Acceptance Criteria 7 - conquest horse running
-Acceptance Criteria 8 - conquest horse rearing
+**user story horsemen**Acceptance Criteria 1 - war horse running  
+Estimated time = 4Hrs  
+Acceptance Criteria 2 - war horse rearing  
+Acceptance Criteria 3 - famine horse running  
+Acceptance Criteria 4 - famine horse rearing  
+Acceptance Criteria 5 - death horse running  
+Acceptance Criteria 6 - death horse rearing  
+Acceptance Criteria 7 - conquest horse running  
+Acceptance Criteria 8 - conquest horse rearing  
 
-** us generic knight**
-Estimated time = 4Hrs
-Acceptance Criteria 1 - death animation
-Acceptance Criteria 2 - falling off animation
-Acceptance Criteria 3 - Remounting animation
-
-**u.s. war**
-Estimated Time = 2hrs
-Acceptance Criteria 1 - falling off animation
-Acceptance Criteria 2 - Remounting
-Acceptance Criteria 3 - swinging
-Acceptance Criteria 4 - death
-
-**u.s. Death**
-Estimated time  = 2Hrs
-Acceptance Criteria 1 - falling off 
-Acceptance Criteria 2 - Remounting
-Acceptance Criteria 3 - swinging
-Acceptance Criteria 4 - death
-
-**u.s. famine**
-Estimated time = 2Hrs
-Acceptance Criteria 1 - falling off
-Acceptance Criteria 2 - Remounting
-Acceptance Criteria 3 - death
-
-**u.s. conquest**
-Estimated time = 2Hrs
-Acceptance Criteria 1 - falling off
-Acceptance Criteria 2 - Remounting
-Acceptance Criteria 3 - death
-
-**u.s. Victory and defeat FanFare**
-estimated time = 4hrs
-Acceptance Criteria 1 - victory fanfare
-Acceptance Criteria 2 - victory triumphant
-Acceptance Criteria 3 - defeat fanfare
-Acceptance Criteria 4 - melancholic
-Status = Josh
-
-**u.s. roaming music**
-estimated time = 4 Hrs
-Acceptance Criteria 1 -lasts for over 3 minutes
-Acceptance Criteria 2 - Can be looped
-Acceptance Criteria 3 - "adventurous" sounding
+** us generic knight**  
+Estimated time = 4Hrs  
+Acceptance Criteria 1 - death animation  
+Acceptance Criteria 2 - falling off animation  
+Acceptance Criteria 3 - Remounting animation  
+  
+**u.s. war**  
+Estimated Time = 2hrs  
+Acceptance Criteria 1 - falling off animation  
+Acceptance Criteria 2 - Remounting  
+Acceptance Criteria 3 - swinging  
+Acceptance Criteria 4 - death  
+  
+**u.s. Death**  
+Estimated time  = 2Hrs  
+Acceptance Criteria 1 - falling off  
+Acceptance Criteria 2 - Remounting  
+Acceptance Criteria 3 - swinging  
+Acceptance Criteria 4 - death  
+  
+**u.s. famine**  
+Estimated time = 2Hrs  
+Acceptance Criteria 1 - falling off  
+Acceptance Criteria 2 - Remounting  
+Acceptance Criteria 3 - death  
+  
+**u.s. conquest**  
+Estimated time = 2Hrs  
+Acceptance Criteria 1 - falling off  
+Acceptance Criteria 2 - Remounting  
+Acceptance Criteria 3 - death  
+  
+**u.s. Victory and defeat FanFare**  
+estimated time = 4hrs  
+Acceptance Criteria 1 - victory fanfare  
+Acceptance Criteria 2 - victory triumphant  
+Acceptance Criteria 3 - defeat fanfare  
+Acceptance Criteria 4 - melancholic  
+Status = Josh  
+  
+**u.s. roaming music**  
+estimated time = 4 Hrs  
+Acceptance Criteria 1 -lasts for over 3 minutes  
+Acceptance Criteria 2 - Can be looped  
+Acceptance Criteria 3 - "adventurous" sounding  

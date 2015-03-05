@@ -109,8 +109,7 @@ Status = ToDo
 **As Sarah Lucas I want the knights horses to be animated so that I can tell if they are rearing or running**  
 Estimated time = 4Hrs  
 Acceptance Criteria 1 - generic horse running animation  
-Acceptance Criteria 2 - generic horse rearing animation  
-Status = Josh  
+Acceptance Criteria 2 - generic horse rearing animation   
 
 **As Edwin Roy I want the bosses horses to have a distinct look so that it is clear which boss I'm fighting**
 Estimated time = 4Hrs  
@@ -161,19 +160,27 @@ Acceptance Criteria 1 - victory fanfare
 Acceptance Criteria 2 - victory triumphant  
 Acceptance Criteria 3 - defeat fanfare  
 Acceptance Criteria 4 - melancholic  
-Status = Josh  
+ 
   
 **As Adrian Wilkinson I want there to be some suitable music in the non-combat parts of the game so that the mood isn't always so intense**  
 estimated time = 4 Hrs  
 Acceptance Criteria 1 -lasts for over 3 minutes  
 Acceptance Criteria 2 - Can be looped  
-Acceptance Criteria 3 - "adventurous" sounding  
+Acceptance Criteria 3 - "adventurous" sounding 
+
+**As Adrian Wilkinson I want there to be some suitable music in the combat parts of the game so that the mood can quickly switch to a slightly more intense feeling**  
+estimated time = 4 Hrs  
+Acceptance Criteria 1 -lasts for over 3 minutes  
+Acceptance Criteria 2 - Can be looped  
+Acceptance Criteria 3 - "exciting" sounding
+Status = Josh    
 
 **As Adrian Wilkinson I want there to be some exciting music in the boss battles so that the fight feels more intense**  
 estimated time = 4 Hrs  
 Acceptance Criteria 1 -lasts for over 3 minutes  
 Acceptance Criteria 2 - Can be looped  
-Acceptance Criteria 3 - "intense" sounding  
+Acceptance Criteria 3 - "intense" sounding
+Status = Josh   
 
 
-### Total Time Remaining : 66 Hours   
+### Total Time Remaining : 70 Hours   

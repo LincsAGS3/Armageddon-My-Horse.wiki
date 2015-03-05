@@ -439,7 +439,7 @@ Estimated Time = 2Hrs
 Acceptance Criteria 1 : Players lance always faces forwards  
 Acceptance Criteria 2 : Players lance has hit box  
 Acceptance Criteria 3 : Cavalry take damage when colliding with lance hit box  
-Status = Adam  
+Status = Completed - Adam  
 
 ***
 
@@ -447,7 +447,7 @@ Status = Adam
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 :  Open fort door when 64 of the local Enemies are killed  
 Acceptance Criteria 2 :  Player can access the fort  
-Status = Adam
+Status = completed - Adam
 
 ***
 
@@ -455,7 +455,7 @@ Status = Adam
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : 16 Infantry start spawn every 10 seconds  
 Acceptance Criteria 2 : Infantry spawn one at a time over 10 seconds  
-Status = Adam  
+Status = Completed - Adam  
 
 ***
 
@@ -464,7 +464,7 @@ Estimated Time = 2 Hrs
 Acceptance Criteria 1 : enemies are initially present around the fort  
 Acceptance Criteria 2 : if there are less than 8 then spawn 1 cavalry when the infantry spawn  
 Acceptance Criteria 3 : Cavalry has one of the 3 behaviors  
-Status = Andrew  
+Status = Completed - Andrew  
 
 ***
 
@@ -473,7 +473,7 @@ Status = Andrew
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : When death is defeated the right torch is extinguished  
 Acceptance Criteria 2 : when famine is defeated the left torch is extinguished  
-Status = Andrew  
+Status = Completed - Andrew  
 
 ***
 
@@ -482,7 +482,7 @@ estimated time = 4 Hrs
 Acceptance Criteria 1 -lasts for over 3 minutes  
 Acceptance Criteria 2 - Can be looped  
 Acceptance Criteria 3 - "exciting" sounding
-Status = Josh    
+Status = Completed - Josh    
 
 ***
 
@@ -491,13 +491,13 @@ estimated time = 4 Hrs
 Acceptance Criteria 1 -lasts for over 3 minutes  
 Acceptance Criteria 2 - Can be looped  
 Acceptance Criteria 3 - "intense" sounding
-Status = Josh   
+Status = Completed - Josh   
 
 ***
 
 ***
 
-**00 / 30 Hours**
+**18 / 30 Hours**
 
 ## Sprint 2 - Week 2
 

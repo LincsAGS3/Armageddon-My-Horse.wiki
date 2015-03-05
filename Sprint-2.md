@@ -23,30 +23,12 @@ Acceptance Criteria 7 : Backgrounds of the titles are transparent
 Status = Will -- TestMe -- not working in master(too small)       
 
 
-**As Adrian Wilkinson I want cavalry enemies to be damaged upon colliding with the avatar's lance so that the cavalry can be killed.**  
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : Players lance always faces forwards  
-Acceptance Criteria 2 : Players lance has hit box  
-Acceptance Criteria 3 : Cavalry take damage when colliding with lance hit box  
-Status = Adam
 
 **As Edwin Roy I want the player to gain the power of the bosses he has defeated so that I can enjoy getting stronger.**  
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Player gains death power from killing death  
 Acceptance Criteria 2 : Player gains famines power from killing famine  
 Status = ToDo  
-
-**As Edwin Roy I want the fort doors to open once killing more than half the enemies surrounding the fort so that i get rewarded for doing well at the game.**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 :  Open fort door when 64 of the local Enemies are killed  
-Acceptance Criteria 2 :  Player can access the fort  
-Status = Adam
-
-**As Adrian Wilkinson I want the enemies to re-spawn periodically so that the game is not too easy.**  
-Estimated Time = 2Hrs  
-Acceptance Criteria 1 : 16 Infantry start spawn every 10 seconds  
-Acceptance Criteria 2 : Infantry spawn one at a time over 10 seconds  
-Status = Adam
 
 **As Edwin Roy I want Famine to be placed in the left fort so that know exactly who will be fighting when I enter the left fort**  
 Estimated Time = 4Hrs  
@@ -70,13 +52,6 @@ Acceptance Criteria 1 : Deaths unique left hand weapon created
 Acceptance Criteria 2 : Death attempts to keep player on his left side   
 Status = ToDo   
 
-**As Adrian Wilkinson I want there to be several cavalry enemies around the forts so that there is a variety of enemies.**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : enemies are initially present around the fort  
-Acceptance Criteria 2 : if there are less than 8 then spawn 1 cavalry when the infantry spawn  
-Acceptance Criteria 3 : Cavalry has one of the 3 behaviors  
-Status = Andrew
-
 **As Sarah Luaus I want the roof of the forts to disappear so that I can see what I am doing.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Roof fades away when the fort is entered by the player  
@@ -84,13 +59,6 @@ Acceptance Criteria 2 : Doors close behind the player
 Acceptance Criteria 3 : boss spawns at the opposite door  
 Acceptance Criteria 4 : Enemies stop spawning.  
 Status = ToDo  
-
-**As Adrian Wilkinson I want it to be clear that I have progressed in the game when I kill a boss so that I can see that I am progressing in the game.**  
-*NOTE* Drawbridge candles/torches  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : When death is defeated the right torch is extinguished  
-Acceptance Criteria 2 : when famine is defeated the left torch is extinguished  
-Status = Andrew  
 
 **As Adrian Wilkinson I want it to be a greater challenge to gain access to fight the final boss so that it feels like more of a triumph.**  
 Estimated Time = 4 Hrs  
@@ -168,21 +136,7 @@ Acceptance Criteria 1 -lasts for over 3 minutes
 Acceptance Criteria 2 - Can be looped  
 Acceptance Criteria 3 - "adventurous" sounding 
 
-**As Adrian Wilkinson I want there to be some suitable music in the combat parts of the game so that the mood can quickly switch to a slightly more intense feeling**  
-estimated time = 4 Hrs  
-Acceptance Criteria 1 -lasts for over 3 minutes  
-Acceptance Criteria 2 - Can be looped  
-Acceptance Criteria 3 - "exciting" sounding
-
-Status = Josh    
-
-**As Adrian Wilkinson I want there to be some exciting music in the boss battles so that the fight feels more intense**  
-estimated time = 4 Hrs  
-Acceptance Criteria 1 -lasts for over 3 minutes  
-Acceptance Criteria 2 - Can be looped  
-Acceptance Criteria 3 - "intense" sounding
-
-Status = Josh   
 
 
-### Total Time Remaining : 70 Hours   
+
+### Total Time Remaining : 52 Hours   

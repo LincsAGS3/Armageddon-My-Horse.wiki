@@ -173,6 +173,7 @@ estimated time = 4 Hrs
 Acceptance Criteria 1 -lasts for over 3 minutes  
 Acceptance Criteria 2 - Can be looped  
 Acceptance Criteria 3 - "exciting" sounding
+
 Status = Josh    
 
 **As Adrian Wilkinson I want there to be some exciting music in the boss battles so that the fight feels more intense**  
@@ -180,6 +181,7 @@ estimated time = 4 Hrs
 Acceptance Criteria 1 -lasts for over 3 minutes  
 Acceptance Criteria 2 - Can be looped  
 Acceptance Criteria 3 - "intense" sounding
+
 Status = Josh   
 
 

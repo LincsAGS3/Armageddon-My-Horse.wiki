@@ -432,6 +432,55 @@ Status =  Complete - James
 
 ## Sprint 2 - Week 1
 
+**As Adrian Wilkinson I want cavalry enemies to be damaged upon colliding with the avatar's lance so that the cavalry can be killed.**  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : Players lance always faces forwards  
+Acceptance Criteria 2 : Players lance has hit box  
+Acceptance Criteria 3 : Cavalry take damage when colliding with lance hit box  
+Status = Adam  
+
+**As Edwin Roy I want the fort doors to open once killing more than half the enemies surrounding the fort so that i get rewarded for doing well at the game.**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 :  Open fort door when 64 of the local Enemies are killed  
+Acceptance Criteria 2 :  Player can access the fort  
+Status = Adam
+
+**As Adrian Wilkinson I want the enemies to re-spawn periodically so that the game is not too easy.**  
+Estimated Time = 2Hrs  
+Acceptance Criteria 1 : 16 Infantry start spawn every 10 seconds  
+Acceptance Criteria 2 : Infantry spawn one at a time over 10 seconds  
+Status = Adam  
+
+
+**As Adrian Wilkinson I want there to be several cavalry enemies around the forts so that there is a variety of enemies.**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : enemies are initially present around the fort  
+Acceptance Criteria 2 : if there are less than 8 then spawn 1 cavalry when the infantry spawn  
+Acceptance Criteria 3 : Cavalry has one of the 3 behaviors  
+Status = Andrew  
+
+**As Adrian Wilkinson I want it to be clear that I have progressed in the game when I kill a boss so that I can see that I am progressing in the game.**  
+*NOTE* Drawbridge candles/torches  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : When death is defeated the right torch is extinguished  
+Acceptance Criteria 2 : when famine is defeated the left torch is extinguished  
+Status = Andrew  
+
+**As Adrian Wilkinson I want there to be some suitable music in the combat parts of the game so that the mood can quickly switch to a slightly more intense feeling**  
+estimated time = 4 Hrs  
+Acceptance Criteria 1 -lasts for over 3 minutes  
+Acceptance Criteria 2 - Can be looped  
+Acceptance Criteria 3 - "exciting" sounding
+Status = Josh    
+
+
+**As Adrian Wilkinson I want there to be some exciting music in the boss battles so that the fight feels more intense**  
+estimated time = 4 Hrs  
+Acceptance Criteria 1 -lasts for over 3 minutes  
+Acceptance Criteria 2 - Can be looped  
+Acceptance Criteria 3 - "intense" sounding
+Status = Josh   
+
 ***
 
 ***

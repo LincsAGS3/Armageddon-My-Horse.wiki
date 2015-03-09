@@ -36,29 +36,30 @@ Acceptance Criteria 1 : Famines unique left hand weapon created
 Acceptance Criteria 2 : When boss health is above half he intercepts the player  
 Acceptance Criteria 3 : When the bosses health is below half attack from behind the player  
 Acceptance Criteria 4 : Famine placed in the left fort  
-Status = ToDo  
+Status = Adam
 
 **As **  
 
-Estimated time = 4Hrs
+Estimated time = 2Hrs
 Acceptance Criteria 4 : Boss falls off horse when hit with players lance for 5 seconds  
 Acceptance Criteria 5 : when boss is un-mounted he is vulnerable to trample  
 Acceptance Criteria 6 : boss stops attacking when not mounted  
-Status = Andrew
+Status = Adam
 
 **As Edwin Roy I want Death to be placed in the left fort so that know exactly who will be fighting when I enter the left fort**  
 Estimated Time = 4Hrs  
 Acceptance Criteria 1 : Deaths unique left hand weapon created  
 Acceptance Criteria 2 : Death attempts to keep player on his left side   
-Status = ToDo   
+Status = Andrew
 
 **As Sarah Luaus I want the roof of the forts to disappear so that I can see what I am doing.**  
-Estimated Time = 2 Hrs  
+Estimated Time = 4 Hrs  
 Acceptance Criteria 1 : Roof fades away when the fort is entered by the player  
 Acceptance Criteria 2 : Doors close behind the player  
 Acceptance Criteria 3 : boss spawns at the opposite door  
-Acceptance Criteria 4 : Enemies stop spawning.  
-Status = ToDo  
+Acceptance Criteria 4 : Enemies stop spawning.
+Acceptance criteria 5 - create fort interior  
+Status = Andrew
 
 **As Adrian Wilkinson I want it to be a greater challenge to gain access to fight the final boss so that it feels like more of a triumph.**  
 Estimated Time = 4 Hrs  
@@ -128,6 +129,7 @@ Acceptance Criteria 1 - victory fanfare
 Acceptance Criteria 2 - victory triumphant  
 Acceptance Criteria 3 - defeat fanfare  
 Acceptance Criteria 4 - melancholic  
+Status = Will
  
   
 **As Adrian Wilkinson I want there to be some suitable music in the non-combat parts of the game so that the mood isn't always so intense**  
@@ -135,8 +137,41 @@ estimated time = 4 Hrs
 Acceptance Criteria 1 -lasts for over 3 minutes  
 Acceptance Criteria 2 - Can be looped  
 Acceptance Criteria 3 - "adventurous" sounding 
+Status = Josh
+
+**As Sarah lucas i want the horse to make noises so that i feel more immersed with the game**
+Estimated time = 2hrs
+Acceptance criteria 1 - source trotting sound effect
+Acceptance criteria 2 - source horse galloping sound effect
+Acceptance criteria 3 - source neighing sound effect
+Status = Will
+
+**As Edwin Roy i and the weapons to make different sounds so that I know that my weapon is doing something**  
+Estimated time = 4Hrs
+Acceptance criteria 1 - source 5 weapon connecting sounds
+Acceptance criteria 2 - source 5 weapon swinging sounds
+Acceptance criteria 3 - source 5 bow and crossbow sounds
+
+**As Adrian Wilkinson i want the npc to make noises when hit so that we know the enemy has taken damage**
+Estimated time = 4Hrs
+Acceptance criteria 1 - record 20 human pain sounds
+Acceptance criteria 2 - create 4 sounds for every mounted npc type
+Status = Josh
+
+
+**As Edwin Roy I want the bosses to explode when they die so that i feel like i accomplished something**
+Esimated time = 2Hrs
+Acceptance criteria 1 - create a build up sound
+Acceptance criteria 2 - create the explosions sound
+Status = Will
+
+**As Adrian Wilkinson I want the world to have a variety of sounds so that the environment seems dynamic**
+Estimated time = 4Hrs
+Acceptance criteria 1 - create a heavy door opening/closing sound
+Acceptance criteria 2 - create a drawbridge opening/ closing sound
+Acceptance criteria 3 - create a gate opening sound
+Acceptance criteria 4 - create a "torch going out" sound
 
 
 
-
-### Total Time Remaining : 52 Hours   
+### Total Time Remaining : 68 Hours   

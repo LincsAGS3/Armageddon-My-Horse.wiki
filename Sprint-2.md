@@ -136,41 +136,41 @@ Status = Will
 estimated time = 4 Hrs  
 Acceptance Criteria 1 -lasts for over 3 minutes  
 Acceptance Criteria 2 - Can be looped  
-Acceptance Criteria 3 - "adventurous" sounding 
-Status = Josh
+Acceptance Criteria 3 - "adventurous" sounding   
+Status = Josh  
 
-**As Sarah lucas i want the horse to make noises so that i feel more immersed with the game**
-Estimated time = 2hrs
-Acceptance criteria 1 - source trotting sound effect
-Acceptance criteria 2 - source horse galloping sound effect
-Acceptance criteria 3 - source neighing sound effect
-Status = Will
+**As Sarah Lucas I want the horse to make noises so that I feel more immersed with the game**  
+Estimated time = 2hrs  
+Acceptance criteria 1 - source trotting sound effect  
+Acceptance criteria 2 - source horse galloping sound effect  
+Acceptance criteria 3 - source neighing sound effect  
+Status = Will  
 
-**As Edwin Roy i and the weapons to make different sounds so that I know that my weapon is doing something**  
-Estimated time = 4Hrs
-Acceptance criteria 1 - source 5 weapon connecting sounds
-Acceptance criteria 2 - source 5 weapon swinging sounds
-Acceptance criteria 3 - source 5 bow and crossbow sounds
+**As Edwin Roy I and the weapons to make different sounds so that I know that my weapon is doing something**  
+Estimated time = 4Hrs  
+Acceptance criteria 1 - source 5 weapon connecting sounds  
+Acceptance criteria 2 - source 5 weapon swinging sounds  
+Acceptance criteria 3 - source 5 bow and crossbow sounds  
 
-**As Adrian Wilkinson i want the npc to make noises when hit so that we know the enemy has taken damage**
-Estimated time = 4Hrs
-Acceptance criteria 1 - record 20 human pain sounds
-Acceptance criteria 2 - create 4 sounds for every mounted npc type
-Status = Josh
+**As Adrian Wilkinson I want the npc to make noises when hit so that we know the enemy has taken damage**  
+Estimated time = 4Hrs  
+Acceptance criteria 1 - record 20 human pain sounds  
+Acceptance criteria 2 - create 4 sounds for every mounted npc type  
+Status = Josh  
 
 
-**As Edwin Roy I want the bosses to explode when they die so that i feel like i accomplished something**
-Esimated time = 2Hrs
-Acceptance criteria 1 - create a build up sound
-Acceptance criteria 2 - create the explosions sound
-Status = Will
+**As Edwin Roy I want the bosses to explode when they die so that i feel like i accomplished something**  
+Estimated time = 2Hrs  
+Acceptance criteria 1 - create a build up sound  
+Acceptance criteria 2 - create the explosions sound  
+Status = Will  
 
-**As Adrian Wilkinson I want the world to have a variety of sounds so that the environment seems dynamic**
-Estimated time = 4Hrs
-Acceptance criteria 1 - create a heavy door opening/closing sound
-Acceptance criteria 2 - create a drawbridge opening/ closing sound
-Acceptance criteria 3 - create a gate opening sound
-Acceptance criteria 4 - create a "torch going out" sound
+**As Adrian Wilkinson I want the world to have a variety of sounds so that the environment seems dynamic**  
+Estimated time = 4Hrs  
+Acceptance criteria 1 - create a heavy door opening/closing sound  
+Acceptance criteria 2 - create a drawbridge opening/ closing sound  
+Acceptance criteria 3 - create a gate opening sound  
+Acceptance criteria 4 - create a "torch going out" sound  
 
 
 

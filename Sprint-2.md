@@ -39,7 +39,6 @@ Acceptance Criteria 4 : Famine placed in the left fort
 Status = Adam
 
 **As Adrian Wilkinson I want horsemen to be able to be knocked off of their horse so that fighting them requires more skill**  
-
 Estimated time = 2Hrs
 Acceptance Criteria 4 : Boss falls off horse when hit with players lance for 5 seconds  
 Acceptance Criteria 5 : when boss is un-mounted he is vulnerable to trample  

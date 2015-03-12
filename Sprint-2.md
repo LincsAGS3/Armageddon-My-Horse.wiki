@@ -98,11 +98,6 @@ Acceptance criteria 1 - source 5 weapon connecting sounds
 Acceptance criteria 2 - source 5 weapon swinging sounds  
 Acceptance criteria 3 - source 5 bow and crossbow sounds  
 
-**As Adrian Wilkinson I want the npc to make noises when hit so that we know the enemy has taken damage**  
-Estimated time = 4Hrs  
-Acceptance criteria 1 - record 20 human pain sounds  
-Acceptance criteria 2 - create 4 sounds for every mounted npc type  
-Status = Josh  
 
 **As Adrian Wilkinson I want the world to have a variety of sounds so that the environment seems dynamic**  
 Estimated time = 4Hrs  

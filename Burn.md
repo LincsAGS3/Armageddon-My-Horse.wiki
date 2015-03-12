@@ -21,7 +21,7 @@ Total work done 68 / 90
 ### Sprint 2
 
 Week 0 - 70 hours of work created  
-Week 1 - 18 hours of work complete, 52 remaining 
+Week 1 - 18 hours of work complete, 52 remaining  
 Week 2 - 30 hours of work completed, 44 remaining  
 Week 3 - 0 <-- i.e. out of the initial 120 hours, nothing is left to do for this sprint   
 (if there is work left at the end of the sprint, this will need to be discussed at the retrospective)

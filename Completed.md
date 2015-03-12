@@ -575,7 +575,14 @@ Status = Andrew
 
 ***
 
-**26 / 30 Hours**
+**As Adrian Wilkinson I want the npc to make noises when hit so that we know the enemy has taken damage**  
+Estimated time = 4Hrs  
+Acceptance criteria 1 - record 20 human pain sounds  
+Acceptance criteria 2 - create 4 sounds for every mounted npc type  
+Status = Josh  
+
+***
+**30 / 30 Hours**
 
 ## Sprint 2 - Week 3
 

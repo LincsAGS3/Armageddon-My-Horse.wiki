@@ -113,4 +113,4 @@ Acceptance criteria 4 - create a "torch going out" sound
 
 
 
-### Total Time Remaining : 68 Hours   
+### Total Time Remaining : 44 Hours   

@@ -19,16 +19,24 @@ Acceptance Criteria 4 : Fire affect covers most of the screen
 Acceptance Criteria 5 : GAME OVER title created with yellow text, Garamond style typeface and size 1250x250  
 Acceptance Criteria 6 : VICTORY title created with yellow text, Garamond style typeface and size 1250x250  
 Acceptance Criteria 7 : Backgrounds of the titles are transparent    
+Acceptance Criteria 8 : Assets are arranged correctly in new game over/victory scenes.
+Acceptance Criteria 9 : Change title sprite to Armageddon ...My Horse.
 **NOTE - Check 4.2.7 of the design document for example**  
-Status = Will -- TestMe -- not working in master(too small)       
+Status = Will   
 
-
+**As Sarah Lucas I want the menus to be very simple so that I don't overexert myself trying to navigate them.**
+Estimated Time = 2hrs
+Acceptance Criteria 1: Timed title splash screen at the beginning.
+Acceptance Criteria 2: Timed high-score screen shown after the victory screen which uses the date that the score was achieved instead of initials.
+Acceptance Criteria 3: Game over screen when player dies.
+Acceptance Criteria 4: Victory screen when player wins.
+Status - Adam
 
 **As Edwin Roy I want the player to gain the power of the bosses he has defeated so that I can enjoy getting stronger.**  
 Estimated Time = 2Hrs  
 Acceptance Criteria 1 : Player gains death power from killing death  
 Acceptance Criteria 2 : Player gains famines power from killing famine  
-Status = ToDo  
+Status = Adam  
 
 **As Adrian Wilkinson I want it to be a greater challenge to gain access to fight the final boss so that it feels like more of a triumph.**  
 Estimated Time = 4 Hrs  
@@ -36,18 +44,27 @@ Acceptance Criteria 1 : 16 group points
 Acceptance Criteria 2 : Other bosses must be defeated  
 Acceptance Criteria 3 : enemies spawn on group points  
 Acceptance Criteria 4 : 50% of enemies killed to summon boss   
-Status = ToDo    
+Acceptance Criteria 5 : Conquest created with correct AI/behavior and spawns after enough enemies are defeated outside the castle.
+Status = Adam    
 
 **As Adrian Wilkinson I want to have to earn the right to fight the final boss so that I cannot skip parts of the game.**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : Both bosses need to be killed  
 Acceptance Criteria 2 : Both torches unlit then the gate opens  
-Status = ToDo  
+Status = Andrew  
 
 **As Sarah Lucas I want the knights horses to be animated so that I can tell if they are rearing or running**  
 Estimated time = 4Hrs  
 Acceptance Criteria 1 - generic horse running animation  
-Acceptance Criteria 2 - generic horse rearing animation   
+Acceptance Criteria 2 - generic horse rearing animation  
+//Sprint3 
+
+**As Adrian Wilkinson I want there to be some archers so that the game play is more varied and interesting.**
+Estimated time = 4hrs
+Acceptance Criteria 1 - Archers/crossbowmen created
+Acceptance Criteria 2 - Archers/crossbowmen fire projectiles at the player which causes damage according to the design document.
+Acceptance Criteria 3 - Archers/crossbowmen try to keep their distance from the player and run away when he gets close.
+Status - Andrew
 
 **As Edwin Roy I want the bosses horses to have a distinct look so that it is clear which boss I'm fighting**
 Estimated time = 4Hrs  
@@ -97,6 +114,7 @@ Estimated time = 4Hrs
 Acceptance criteria 1 - source 5 weapon connecting sounds  
 Acceptance criteria 2 - source 5 weapon swinging sounds  
 Acceptance criteria 3 - source 5 bow and crossbow sounds  
+Status - Will
 
 
 **As Adrian Wilkinson I want the world to have a variety of sounds so that the environment seems dynamic**  
@@ -106,6 +124,18 @@ Acceptance criteria 2 - create a drawbridge opening/ closing sound
 Acceptance criteria 3 - create a gate opening sound  
 Acceptance criteria 4 - create a "torch going out" sound  
 
+**As Adrian Wilkinson I want the sounds in the game to be played at the right time so that I don't lose my immersion while playing**
+Estimated time - 2hr
+Acceptance Criteria 1: In game music plays at appropriate times
+Acceptance Criteria 2: Victory/defeat fanfares play when the player wins/dies, with the music carrying over into a loop on the game over/victory screens.
+Acceptance Criteria 3: Sound effects played at appropriate times.
+Status - Andrew
 
+**As Adrian Wilkinson I want there to be a crowd screaming sound so that I can feel more immersed when surrounded by troops.**
+Estimated time - 4hrs
+Acceptance Criteria 1: 3 crowd screaming sounds created
+Acceptance Criteria 2: one has the effect of 10 voices
+Acceptance Criteria 3: one has the effect of 30 voices
+Acceptance Criteria 3: one has the effect of 50 voices
 
 ### Total Time Remaining : 44 Hours   

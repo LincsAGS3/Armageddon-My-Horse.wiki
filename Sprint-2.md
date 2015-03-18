@@ -123,6 +123,7 @@ Acceptance criteria 1 - create a heavy door opening/closing sound
 Acceptance criteria 2 - create a drawbridge opening/ closing sound  
 Acceptance criteria 3 - create a gate opening sound  
 Acceptance criteria 4 - create a "torch going out" sound  
+Status - Josh
 
 **As Adrian Wilkinson I want the sounds in the game to be played at the right time so that I don't lose my immersion while playing**
 Estimated time - 2hr

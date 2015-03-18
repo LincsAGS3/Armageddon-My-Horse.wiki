@@ -138,4 +138,4 @@ Acceptance Criteria 2: one has the effect of 10 voices
 Acceptance Criteria 3: one has the effect of 30 voices
 Acceptance Criteria 3: one has the effect of 50 voices
 
-### Total Time Remaining : 44 Hours   
+### Total Time Remaining : 50 Hours   

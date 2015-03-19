@@ -665,7 +665,7 @@ Acceptance criteria 3 - source 5 bow and crossbow sounds
 Status - Will
 
 ***
-**00 / 30 Hours**
+**22 / 30 Hours**
 
 ## Sprint 3 - Week 1
 

@@ -92,4 +92,4 @@ Acceptance Criteria 3: one has the effect of 30 voices
 Acceptance Criteria 3: one has the effect of 50 voices  
 Status - Josh - ???
 
-### Total Time Remaining : 50 Hours   
+### Total Time Remaining : 28 Hours   

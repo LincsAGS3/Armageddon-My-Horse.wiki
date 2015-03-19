@@ -586,6 +586,13 @@ Status = Josh
 
 ## Sprint 2 - Week 3
 
+**As Adrian Wilkinson I want the sounds in the game to be played at the right time so that I don't lose my immersion while playing**  
+Estimated time - 2hr  
+Acceptance Criteria 1: In game music plays at appropriate times  
+Acceptance Criteria 2: Victory/defeat fanfares play when the player wins/dies, with the music carrying over into a loop on the game over/victory screens.  
+Acceptance Criteria 3: Sound effects played at appropriate times.  
+Status - Andrew  
+
 ***
 
 ***

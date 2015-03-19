@@ -24,13 +24,13 @@ Acceptance Criteria 9 : Change title sprite to Armageddon ...My Horse.
 **NOTE - Check 4.2.7 of the design document for example**  
 Status = Will   
 
-**As Sarah Lucas I want the menus to be very simple so that I don't overexert myself trying to navigate them.**
-Estimated Time = 2hrs
-Acceptance Criteria 1: Timed title splash screen at the beginning.
-Acceptance Criteria 2: Timed high-score screen shown after the victory screen which uses the date that the score was achieved instead of initials.
-Acceptance Criteria 3: Game over screen when player dies.
-Acceptance Criteria 4: Victory screen when player wins.
-Status - Adam
+**As Sarah Lucas I want the menus to be very simple so that I don't overexert myself trying to navigate them.**  
+Estimated Time = 2hrs  
+Acceptance Criteria 1: Timed title splash screen at the beginning.  
+Acceptance Criteria 2: Timed high-score screen shown after the victory screen which uses the date that the score was achieved instead of initials.  
+Acceptance Criteria 3: Game over screen when player dies.  
+Acceptance Criteria 4: Victory screen when player wins.  
+Status - Adam  
 
 **As Edwin Roy I want the player to gain the power of the bosses he has defeated so that I can enjoy getting stronger.**  
 Estimated Time = 2Hrs  
@@ -59,12 +59,12 @@ Acceptance Criteria 1 - generic horse running animation
 Acceptance Criteria 2 - generic horse rearing animation  
 //Sprint3 
 
-**As Adrian Wilkinson I want there to be some archers so that the game play is more varied and interesting.**
-Estimated time = 4hrs
-Acceptance Criteria 1 - Archers/crossbowmen created
-Acceptance Criteria 2 - Archers/crossbowmen fire projectiles at the player which causes damage according to the design document.
-Acceptance Criteria 3 - Archers/crossbowmen try to keep their distance from the player and run away when he gets close.
-Status - Andrew
+**As Adrian Wilkinson I want there to be some archers so that the game play is more varied and interesting.**  
+Estimated time = 4hrs  
+Acceptance Criteria 1 - Archers/crossbowmen created  
+Acceptance Criteria 2 - Archers/crossbowmen fire projectiles at the player which causes damage according to the design document.  
+Acceptance Criteria 3 - Archers/crossbowmen try to keep their distance from the player and run away when he gets close.  
+Status - Andrew  
 
 **As Edwin Roy I want the bosses horses to have a distinct look so that it is clear which boss I'm fighting**
 Estimated time = 4Hrs  

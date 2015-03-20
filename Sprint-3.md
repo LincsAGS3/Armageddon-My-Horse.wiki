@@ -119,8 +119,7 @@ Josh
 Boss Tracks (1 for each boss) 2 Hours  
 Horse Sounds 2 Hours  
 Ambient Tracks 2 Hours  
-Boss Castle Door Open/Close Sounds 2 hours  ( Possible Drawbridge Sound Effects aswell if  
-door takes less time to get finished)  
+Boss Castle Door Open/Close Sounds 2 hours  ( Possible Drawbridge Sound Effects aswell if door takes less time to get finished)  
 
 Matt  
 2D Sprites ( List in Game Design Doc )  4 Hours  

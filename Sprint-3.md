@@ -20,7 +20,7 @@ Status = Matt
 
 -----  
 
-**As Edwin Roy I want the bosses horses to have a distinct look so that it is clear which boss I'm fighting**
+**As Edwin Roy I want the bosses horses to have a distinct look so that it is clear which boss I'm fighting**  
 Estimated time = 4Hrs  
 Acceptance Criteria 1 - war horse running  
 Acceptance Criteria 2 - war horse rearing  
@@ -103,21 +103,25 @@ Status = Josh - Awaiting Acceptance
 
 Tasks With User Stories To Be Made ( Matt Will Do Over Weekend )   
 Week 7 Tasks  
-Andrew = Fix Kinnect Controls 2 Hours  
-         Boss Room Ceiling Code Transition 2 Hours  
-         Balance ( With David in Workshop ) 2 Hours  
-         Play Testing 2 Hours  
+Andrew  
+Fix Kinnect Controls 2 Hours  
+Boss Room Ceiling Code Transition 2 Hours  
+Balance ( With David in Workshop ) 2 Hours  
+Play Testing 2 Hours  
 
-David = Program Sound Responses 2 Hours  
-        Balance ( With Andrew in Workshop ) 2 Hours  
-        Sword Swinging Code 2 Hours  
-        Play Testing 2 Hours  
+David  
+Program Sound Responses 2 Hours  
+Balance ( With Andrew in Workshop ) 2 Hours  
+Sword Swinging Code 2 Hours  
+Play Testing 2 Hours  
 
-Josh = Boss Tracks (1 for each boss) 2 Hours  
-       Horse Sounds 2 Hours  
-       Ambient Tracks 2 Hours  
-       Boss Castle Door Open/Close Sounds 2 hours  ( Possible Drawbridge Sound Effects aswell if  
-       door takes less time to get finished)  
+Josh  
+Boss Tracks (1 for each boss) 2 Hours  
+Horse Sounds 2 Hours  
+Ambient Tracks 2 Hours  
+Boss Castle Door Open/Close Sounds 2 hours  ( Possible Drawbridge Sound Effects aswell if  
+door takes less time to get finished)  
 
-Matt = 2D Sprites ( List in Game Design Doc )  4 Hours
-       2D Animations of sprites 4 Hours  
+Matt  
+2D Sprites ( List in Game Design Doc )  4 Hours  
+2D Animations of sprites 4 Hours  

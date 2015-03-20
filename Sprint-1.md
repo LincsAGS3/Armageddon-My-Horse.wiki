@@ -10,3 +10,4 @@ Status should show either:
 
 *Work that have been approved should have its story moved to the Completed page.
  
+Sprint 1 has ended.

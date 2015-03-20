@@ -8,12 +8,14 @@ Welcome to the Armageddon-My-Wheelchair wiki!
 * [David Illidge](https://davidillidge.wordpress.com/)  
 * [Matt Connolly](https://mattgconnolly.wordpress.com/)  
 
---------------------------------
+
+***
+
 
 * [Will Cotterill](https://cot12356026.wordpress.com/)
 * [Adam Bowes](http://www.adambowes-portfolio.com/advanced-game-studies/ )
 
---------------------------------
+***
 
 * [James Shapcott](http://jshapcott.blogspot.co.uk/ ) 
 * [Thomas Fisher](https://fis12266105.wordpress.com/)

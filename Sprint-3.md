@@ -12,6 +12,31 @@ Status should show either:
 
 -----  
 
+**As Edwin Roy I want all of the artwork for the game to have the same style so nothing looks out of place**  
+Estimated time = 8Hrs  
+Acceptance Criteria 1 -  Create 2D sprites for : 
+                         Regular Horses  
+                         Boss Horses  
+                         Player Horse  
+                         Horse Riders  
+                         Boss Riders  
+                         Knight  
+                         Archer  
+                         Projectiles (Arrow)  
+                         Trees (4 Leaf Colours)  
+                         Rocks (8 variants)  
+                         Henge Stones (6 Types)  
+                         Bridges  
+                         Forts (Roof, Floor)  
+                         Double Doors  
+                         Castle  
+                         Drawbridge (Up / Down)  
+                         Torches (Off / Famine / Death)  
+                         Gate  
+Status = Matt  
+
+-----  
+
 **As Sarah Lucas I want the knights horses to be animated so that I can tell if they are rearing or running**  
 Estimated time = 2Hrs  
 Acceptance Criteria 1 - generic horse running animation  

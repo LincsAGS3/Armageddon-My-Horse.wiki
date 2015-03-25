@@ -101,26 +101,74 @@ Status = Josh - Awaiting Acceptance
 
 -----  
 
-Tasks With User Stories To Be Made ( Matt Will Do Over Weekend )   
-Week 7 Tasks  
-Andrew  
-Fix Kinnect Controls 2 Hours  
-Boss Room Ceiling Code Transition 2 Hours  
-Balance ( With David in Workshop ) 2 Hours  
-Play Testing 2 Hours  
+**As Sarah Lucas, I want to control my avatar using my wheelchair so that my wheelchair can be used as a controller in the game**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : Fixing and re enabling the Kinect controls  
+Status : Andrew  
 
-David  
-Program Sound Responses 2 Hours  
-Balance ( With Andrew in Workshop ) 2 Hours  
-Sword Swinging Code 2 Hours  
-Play Testing 2 Hours  
+-----  
 
-Josh  
-Boss Tracks (1 for each boss) 2 Hours  
-Horse Sounds 2 Hours  
-Ambient Tracks 2 Hours  
-Boss Castle Door Open/Close Sounds 2 hours  ( Possible Drawbridge Sound Effects aswell if door takes less time to get finished)  
+**As Edwin Roy, I want the forts ceilings to be visible and when entering a fort they become clear to see the boss battle inside**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : When in the world the fort ceilings will be visible  
+Acceptance Criteria 2 : When in the fort the ceiling will vanish  
+Status : Andrew  
 
-Matt  
-2D Sprites ( List in Game Design Doc )  4 Hours  
-2D Animations of sprites 4 Hours  
+-----  
+
+**Developer Story : I need to balance the game out, considering things like damage, health and movement speed**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : Archers need their damage reducing  
+Acceptance Criteria 2 : Adding a feature to allow players to regain a little health  
+Status : Andrew + David  
+
+-----  
+
+**Developer Story : The game will need ongoing test to see what could be changed**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : Play the game and see what could need changing  
+Acceptance Criteria 2 : Report changes back so they can be made into the game  
+Status : Andrew + David  
+
+-----  
+
+**As Sarah Lucas, I want the game to have corresponding sound effects when going near certain objects**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : Add sound effects to the game via certain collisions  
+Acceptance Criteria 2 : The sound effects play and aren't disruptive to the game play  
+Status : David  
+
+-----  
+
+**As Edwin Roy, I want the players sword to swing only when he is near enemies, so the sword isnt constantly swinging**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : The sword will remain stationary when moving  
+Acceptance Criteria 2 : The sword will automatically swing when near enemies  
+Status : David  
+
+-----    
+
+**As Adrian Wilkinson, i want each boss to have his own theme, so when facing them there is a sense of threat as they have independent music from the game world**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : 3 Tracks made, 1 for each boss  
+Acceptance Criteria 2 : Each track is different  
+Acceptance Criteria 3 : Each track transitions into the boss theme smoothly  
+Status : Josh  
+
+-----  
+
+**As Adrian Wilkinson, i want the horses to have a variety of sounds**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : The horse makes noise when running  
+Acceptance Criteria 2 : The horse makes noise when rearing  
+Status : Josh  
+ 
+-----  
+
+**As Edwin Roy, i want the world to have ambient sound when passing by trees and rivers for a better feel of immersion**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : A track for the rivers  
+Acceptance Criteria 2 : A track for when passing by trees  
+Status : Josh  
+
+-----  

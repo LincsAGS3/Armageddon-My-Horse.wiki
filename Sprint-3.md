@@ -14,7 +14,7 @@ Status should show either:
 
 **As Edwin Roy I want all of the artwork for the game to have the same style so nothing looks out of place**  
 Estimated time = 8Hrs  
-Acceptance Criteria 1 -  Create 2D sprites for : 
+Acceptance Criteria 1 -  Create 2D sprites for :  
                          Regular Horses  
                          Boss Horses  
                          Player Horse  

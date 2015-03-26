@@ -669,11 +669,89 @@ Status - Will
 
 ## Sprint 3 - Week 1
 
-***
+**As Edwin Roy I want all of the artwork for the game to have the same style so nothing looks out of place**  
+Estimated time = 8Hrs  
+Acceptance Criteria 1 -  Create 2D sprites for :  
+                         Regular Horses  
+                         Boss Horses  
+                         Player Horse  
+                         Horse Riders  
+                         Boss Riders  
+                         Knight  
+                         Archer  
+                         Projectiles (Arrow)  
+                         Trees (4 Leaf Colours)  
+                         Rocks (8 variants)  
+                         Henge Stones (6 Types)  
+                         Bridges  
+                         Forts (Roof, Floor)  
+                         Double Doors  
+                         Castle  
+                         Drawbridge (Up / Down)  
+                         Torches (Off / Famine / Death)  
+                         Gate  
+Status = Matt  
 
-***
+-----  
 
-**00 / 30 Hours**
+**As Sarah Lucas, I want to control my avatar using my wheelchair so that my wheelchair can be used as a controller in the game**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : Fixing and re enabling the Kinect controls  
+Status : Andrew  
+
+-----  
+
+**As Edwin Roy, I want the forts ceilings to be visible and when entering a fort they become clear to see the boss battle inside**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : When in the world the fort ceilings will be visible  
+Acceptance Criteria 2 : When in the fort the ceiling will vanish  
+Status : Andrew  
+
+-----  
+
+**Developer Story : The game will need ongoing test to see what could be changed**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : Play the game and see what could need changing  
+Acceptance Criteria 2 : Report changes back so they can be made into the game  
+Status : Andrew + David  
+
+-----  
+
+**As Edwin Roy, I want the players sword to swing only when he is near enemies, so the sword isnt constantly swinging**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : The sword will remain stationary when moving  
+Acceptance Criteria 2 : The sword will automatically swing when near enemies  
+Status : David  
+
+-----    
+
+**As Adrian Wilkinson, i want each boss to have his own theme, so when facing them there is a sense of threat as they have independent music from the game world**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : 3 Tracks made, 1 for each boss  
+Acceptance Criteria 2 : Each track is different  
+Acceptance Criteria 3 : Each track transitions into the boss theme smoothly  
+Status : Josh  
+
+-----  
+
+**As Edwin Roy, i want the world to have ambient sound when passing by trees and rivers for a better feel of immersion**  
+Estimated Time : 2 Hrs  
+Acceptance Criteria 1 : A track for the rivers  
+Acceptance Criteria 2 : A track for when passing by trees  
+Status : Josh  
+
+-----  
+
+
+**As Adrian Wilkinson, i want the horses to have a variety of sounds**  
+Estimated Time = 2 Hrs  
+Acceptance Criteria 1 : The horse makes noise when running  
+Acceptance Criteria 2 : The horse makes noise when rearing  
+Status : Josh  
+ 
+-----  
+
+** 24 / 30 Hours**
 
 ## Sprint 3 - Week 2
 

@@ -31,7 +31,7 @@ Note: Do not be tempted to move any stories into the next sprint before they hav
 
 ### Sprint 3
 
-Week 0 - <-- initial estimate of work  
-Week 1 - <-- work remaining at end of 1st week  
+Week 0 - 56 hours of work created
+Week 1 - 24 hours of work completed, 32 remaining  
 Week 2 - and so on...  
 Week 3 - 0    

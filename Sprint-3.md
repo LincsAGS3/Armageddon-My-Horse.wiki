@@ -97,3 +97,9 @@ Acceptance Criteria 2 : The horse makes noise when rearing
 Status : Josh  
  
 -----  
+
+TASKS  
+
+Horn Sound  
+Crossbow Sound  
+Bug Fixes

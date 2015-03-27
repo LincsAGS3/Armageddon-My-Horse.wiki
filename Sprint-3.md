@@ -90,16 +90,9 @@ Status : Andrew + David
 
 -----  
 
-**As Adrian Wilkinson, i want the horses to have a variety of sounds**  
-Estimated Time = 2 Hrs  
-Acceptance Criteria 1 : The horse makes noise when running  
-Acceptance Criteria 2 : The horse makes noise when rearing  
-Status : Josh  
- 
------  
-
 TASKS  
 
 Horn Sound  
 Crossbow Sound  
+Horse Explosion Blood and Guts OH MY GOD TEH HUMANITIES .... MAKE IT STOP MAKE IT STAHHHHHHHPPPPPP Sounds
 Bug Fixes

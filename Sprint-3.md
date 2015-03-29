@@ -31,6 +31,7 @@ Acceptance Criteria 5 - death horse running
 Acceptance Criteria 6 - death horse rearing  
 Acceptance Criteria 7 - conquest horse running  
 Acceptance Criteria 8 - conquest horse rearing  
+
 Status = Matt  
 
 -----  
@@ -40,6 +41,7 @@ Estimated time = 2Hrs
 Acceptance Criteria 1 - death animation  
 Acceptance Criteria 2 - falling off animation  
 Acceptance Criteria 3 - Remounting animation  
+
 Status = Matt  
 
 -----  
@@ -50,6 +52,7 @@ Acceptance Criteria 1 - falling off animation
 Acceptance Criteria 2 - Remounting  
 Acceptance Criteria 3 - swinging  
 Acceptance Criteria 4 - death  
+
 Status = Matt  
 
 -----  
@@ -60,6 +63,7 @@ Acceptance Criteria 1 - falling off
 Acceptance Criteria 2 - Remounting  
 Acceptance Criteria 3 - swinging  
 Acceptance Criteria 4 - death  
+
 Status = Matt  
 
 -----  
@@ -69,6 +73,7 @@ Estimated time = 2Hrs
 Acceptance Criteria 1 - falling off  
 Acceptance Criteria 2 - Remounting  
 Acceptance Criteria 3 - death  
+
 Status = Matt  
 
 -----  
@@ -78,6 +83,7 @@ Estimated time = 2Hrs
 Acceptance Criteria 1 - falling off  
 Acceptance Criteria 2 - Remounting  
 Acceptance Criteria 3 - death  
+
 Status = Matt  
 
 -----  
@@ -87,6 +93,7 @@ Estimated Time = 2hrs
 Acceptance Criteria 1 - explosion noise complete  
 Acceptance Criteria 2 - shouting sounds complete
 Acceptance Criteria 3 - horn blowing sound complete  
+
 Status = Josh  
 
 -----  
@@ -103,6 +110,7 @@ Status = Josh
 **As Edwin Roy I want know when I've rammed an enemy, so I can tell I've done minor damage**  
 Estimated time = 2Hrs  
 Acceptance Criteria 1 - collision sounds complete    
+
 Status = Josh  
 
 -----
@@ -112,6 +120,7 @@ Estimated Time = 4hrs
 Acceptance Criteria 1 - archers balanced  
 Acceptance Criteria 2 - units balanced
 Acceptance Criteria 3 - gameplay balanced
+
 Status = Andrew 
 
 -----
@@ -119,6 +128,7 @@ Status = Andrew
 **Developer Story: I want to check for bugs and gameplay issues**  
 Estimated Time = 2hrs  
 Acceptance Criteria 1 - play testing report written  
+
 Status = Andrew
 
 -----
@@ -126,6 +136,7 @@ Status = Andrew
 **Developer Story: I want the kinect controls to be more refined and user friendly**  
 Estimated Time = 2hrs  
 Acceptance Criteria 1 - kinect controls finalised 
+
 Status = Andrew 
 
 -----
@@ -146,6 +157,7 @@ Estimated Time = 4hrs
 Acceptance Criteria 1 - sounds implemented
 Acceptance Criteria 2 - music implemented
 Acceptance Criteria 3 - sprites implemented
+
 Status = David
 
 -----
@@ -154,4 +166,5 @@ Status = David
 Estimated Time = 2hrs  
 Acceptance Criteria 1 - collection of blood splatter sprites  
 Acceptance Criteria 2 - sprites implemented  
+
 Status = Matt  

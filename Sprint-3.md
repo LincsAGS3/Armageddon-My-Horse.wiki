@@ -82,16 +82,74 @@ Status = Matt
 
 -----  
 
-**Developer Story : I need to balance the game out, considering things like damage, health and movement speed**  
-Estimated Time : 2 Hrs  
-Acceptance Criteria 1 : Archers need their damage reducing  
-Acceptance Criteria 2 : Adding a feature to allow players to regain a little health  
-Status : Andrew + David  
+**Developer Story: I want to perfect any sounds used so immersion is not broken during gameplay**  
+Estimated Time = 2hrs  
+Acceptance Criteria 1 - explosion noise complete  
+Acceptance Criteria 2 - shouting sounds complete
+Acceptance Criteria 3 - horn blowing sound complete  
+Status = Josh  
 
 -----  
 
-TASKS  
+**Developer Story: I want the game to transition between normal gameplay and boss fights without removing immersion or tension**  
+Estimated Time = 2hrs  
+Acceptance Criteria 1 - intermission drums complete  
+Acceptance Criteria 2 - drums fit all tracks
+Status = Josh  
 
-Horn Sound  
-Horse Explosion Blood and Guts OH MY GOD TEH HUMANITIES .... MAKE IT STOP MAKE IT STAHHHHHHHPPPPPP Sounds  
-Bug Fixes
+-----
+
+**As Edwin Roy I want know when I've rammed an enemy, so I can tell I've done minor damage**  
+Estimated time = 2Hrs  
+Acceptance Criteria 1 - collision sounds complete    
+Status = Josh  
+
+-----
+
+**Developer Story: I want the archers, units and overall gameplay to be balanced ingame**  
+Estimated Time = 4hrs  
+Acceptance Criteria 1 - archers balanced  
+Acceptance Criteria 2 - units balanced
+Acceptance Criteria 3 - gameplay balanced
+Status = Andrew 
+
+-----
+
+**Developer Story: I want to check for bugs and gameplay issues**  
+Estimated Time = 2hrs  
+Acceptance Criteria 1 - play testing report written  
+Status = Andrew
+
+-----
+
+**Developer Story: I want the kinect controls to be more refined and user friendly**  
+Estimated Time = 2hrs  
+Acceptance Criteria 1 - kinect controls finalised 
+Status = Andrew 
+
+-----
+
+**Developer Story: I want the horseman bosses and cavalry to be balanced ingame**  
+Estimated Time = 4hrs  
+Acceptance Criteria 1 - conquest balanced  
+Acceptance Criteria 2 - famine balanced
+Acceptance Criteria 3 - death balanced
+Acceptance Criteria 4 - cavalry balanced
+Status = David
+
+-----
+
+**As Edwin Roy, I want the world to have sound and sprites implemented for a better feel of immersion**
+Estimated Time = 4hrs
+Acceptance Criteria 1 - sounds implemented
+Acceptance Criteria 2 - music implemented
+Acceptance Criteria 3 - sprites implemented
+Status = David
+
+-----
+
+**As Adrian Wilkinson I want to be able to see damage I've dealt to enemies on the battlefield**  
+Estimated Time = 2hrs  
+Acceptance Criteria 1 - collection of blood splatter sprites  
+Acceptance Criteria 2 - sprites implemented  
+Status = Matt  

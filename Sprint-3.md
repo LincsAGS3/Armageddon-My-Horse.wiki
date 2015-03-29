@@ -136,6 +136,7 @@ Acceptance Criteria 1 - conquest balanced
 Acceptance Criteria 2 - famine balanced
 Acceptance Criteria 3 - death balanced
 Acceptance Criteria 4 - cavalry balanced
+
 Status = David
 
 -----

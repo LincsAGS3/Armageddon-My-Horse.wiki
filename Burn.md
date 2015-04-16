@@ -32,6 +32,7 @@ Note: Do not be tempted to move any stories into the next sprint before they hav
 ### Sprint 3
 
 Week 0 - 61 hours of work created
+
 Week 1 - 24 hours of work completed, 37 remaining  
 Week 2 - 30 hours of work completed, 7 remaining
 Week 3 - 0    

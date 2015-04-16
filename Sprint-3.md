@@ -12,45 +12,6 @@ Status should show either:
 
 -----  
 
-**Developer Story: I want the archers, units and overall gameplay to be balanced ingame**  
-Estimated Time = 4hrs  
-Acceptance Criteria 1 - archers balanced  
-Acceptance Criteria 2 - units balanced
-Acceptance Criteria 3 - gameplay balanced
-
-Status = Andrew 
-
------
-
-**Developer Story: I want to check for bugs and gameplay issues**  
-Estimated Time = 2hrs  
-Acceptance Criteria 1 - play testing report written  
-
-Status = Andrew
-
------
-
-**Developer Story: I want the horseman bosses and cavalry to be balanced ingame**  
-Estimated Time = 4hrs  
-Acceptance Criteria 1 - conquest balanced  
-Acceptance Criteria 2 - famine balanced
-Acceptance Criteria 3 - death balanced
-Acceptance Criteria 4 - cavalry balanced
-
-Status = David
-
------
-
-**As Edwin Roy, I want the world to have sound and sprites implemented for a better feel of immersion**
-Estimated Time = 4hrs
-Acceptance Criteria 1 - sounds implemented
-Acceptance Criteria 2 - music implemented
-Acceptance Criteria 3 - sprites implemented
-
-Status = David
-
------
-
 **As Sarah Lucas I want the knights horses to be animated so that I can tell if they are rearing or running**  
 Estimated time = 2Hrs  
 Acceptance Criteria 1 - generic horse running animation  

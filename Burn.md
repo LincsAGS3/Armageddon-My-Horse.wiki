@@ -31,6 +31,7 @@ Week 2 - 30 hours of work completed, 44 remaining
 
 Week 3 - 22 hours of work completed, 28 remaining   
 
+Total work done 70 / 90
 ***  
 
 ### Sprint 3

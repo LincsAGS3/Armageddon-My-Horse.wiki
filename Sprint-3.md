@@ -13,6 +13,7 @@ Status should show either:
 -----  
 
 **As Adrian Wilkinson I want all the horsemen ( including player ) to be animated so that I can tell what they are doing:** 
+Estimated Time = 4 hours
 Acceptance Criteria 1 - generic horse running animation  
 Acceptance Criteria 2 - generic horse rearing animation
 Acceptance Criteria 3 - war horse running  
@@ -30,7 +31,8 @@ Acceptance Criteria 14 - player death
 Acceptance Criteria 15 - bosses falling off  
 Acceptance Criteria 16 - bosses Remounting  
 Acceptance Criteria 17 - bosses death       
-Estimated Time = 4 hours
+
+Status:
 
 -----
 

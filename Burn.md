@@ -9,8 +9,11 @@ All updates to the wiki relating to the current week's work should be complete b
 ### Sprint 1 
 
 Week 0 - 105 Hours of work created    
+
 Week 1 - 25 hours of work complete, 80 remain  
+
 Week 2 - 21 hours of work complete, 59 remain      
+
 Week 3 - 22 hours of work complete, 37 remain    
 
 Total work done 68 / 90 
@@ -21,11 +24,12 @@ Total work done 68 / 90
 ### Sprint 2
 
 Week 0 - 70 hours of work created  
+
 Week 1 - 18 hours of work completed, 52 remaining  
+
 Week 2 - 30 hours of work completed, 44 remaining  
+
 Week 3 - 22 hours of work completed, 28 remaining   
-(if there is work left at the end of the sprint, this will need to be discussed at the retrospective)
-Note: Do not be tempted to move any stories into the next sprint before they have been discussed at the retrospective.   
 
 ***  
 
@@ -34,5 +38,7 @@ Note: Do not be tempted to move any stories into the next sprint before they hav
 Week 0 - 61 hours of work created
 
 Week 1 - 24 hours of work completed, 37 remaining  
+
 Week 2 - 30 hours of work completed, 7 remaining
+
 Week 3 - 0    

@@ -12,7 +12,7 @@ Status should show either:
 
 -----  
 
-As Adrian Wilkinson I want all the horsemen ( including player ) to be animated so that I can tell what they are doing. 
+**As Adrian Wilkinson I want all the horsemen ( including player ) to be animated so that I can tell what they are doing:** 
 Acceptance Criteria 1 - generic horse running animation  
 Acceptance Criteria 2 - generic horse rearing animation
 Acceptance Criteria 3 - war horse running  

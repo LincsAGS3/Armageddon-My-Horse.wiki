@@ -855,8 +855,29 @@ Acceptance Criteria 1 - play testing report written
 Status = Andrew
 
 -----
+
+**Developer Story: I want the horseman bosses and cavalry to be balanced ingame**  
+Estimated Time = 4hrs  
+Acceptance Criteria 1 - conquest balanced  
+Acceptance Criteria 2 - famine balanced
+Acceptance Criteria 3 - death balanced
+Acceptance Criteria 4 - cavalry balanced
+
+Status = David
+
+-----
+
+**As Edwin Roy, I want the world to have sound and sprites implemented for a better feel of immersion**
+Estimated Time = 4hrs
+Acceptance Criteria 1 - sounds implemented
+Acceptance Criteria 2 - music implemented
+Acceptance Criteria 3 - sprites implemented
+
+Status = David
+
+-----
           
-**00 / 30 Hours**
+**30 / 30 Hours**
 
 ## Sprint 3 - Week 3
 

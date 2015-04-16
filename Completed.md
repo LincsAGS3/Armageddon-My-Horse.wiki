@@ -824,7 +824,7 @@ Status = Matt
 -----
 
 **As Edwin Roy I want the bosses horses to have a distinct look so that it is clear which boss I'm fighting**  
-Estimated time = 2Hrs  
+Estimated time = 1Hrs  
 Acceptance Criteria 1 - war horse running  
 Acceptance Criteria 2 - war horse rearing  
 Acceptance Criteria 3 - famine horse running  
@@ -847,7 +847,7 @@ Status = Matt
 -----   
 
 **As Edwin Roy I want the knights in the game to be animated so that I can tell what is currently happening to them**  
-Estimated time = 2Hrs  
+Estimated time = 1Hrs  
 Acceptance Criteria 1 - death animation  
 Acceptance Criteria 2 - falling off animation  
 Acceptance Criteria 3 - Remounting animation  

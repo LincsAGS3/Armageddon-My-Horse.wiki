@@ -57,11 +57,4 @@ Acceptance Criteria 3 - sprites implemented
 
 Status = David
 
------
 
-**As Adrian Wilkinson I want to be able to see damage I've dealt to enemies on the battlefield**  
-Estimated Time = 2hrs  
-Acceptance Criteria 1 - collection of blood splatter sprites  
-Acceptance Criteria 2 - sprites implemented  
-
-Status = Matt  

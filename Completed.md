@@ -725,7 +725,7 @@ Status : David
 
 -----    
 
-**As Adrian Wilkinson, i want each boss to have his own theme, so when facing them there is a sense of threat as they have independent music from the game world**  
+**As Adrian Wilkinson, I want each boss to have his own theme, so when facing them there is a sense of threat as they have independent music from the game world**  
 Estimated Time : 2 Hrs  
 Acceptance Criteria 1 : 3 Tracks made, 1 for each boss  
 Acceptance Criteria 2 : Each track is different  
@@ -734,7 +734,7 @@ Status : Josh
 
 -----  
 
-**As Edwin Roy, i want the world to have ambient sound when passing by trees and rivers for a better feel of immersion**  
+**As Edwin Roy, I want the world to have ambient sound when passing by trees and rivers for a better feel of immersion**  
 Estimated Time : 2 Hrs  
 Acceptance Criteria 1 : A track for the rivers  
 Acceptance Criteria 2 : A track for when passing by trees  
@@ -743,7 +743,7 @@ Status : Josh
 -----  
 
 
-**As Adrian Wilkinson, i want the horses to have a variety of sounds**  
+**As Adrian Wilkinson, I want the horses to have a variety of sounds**  
 Estimated Time = 2 Hrs  
 Acceptance Criteria 1 : The horse makes noise when running  
 Acceptance Criteria 2 : The horse makes noise when rearing  

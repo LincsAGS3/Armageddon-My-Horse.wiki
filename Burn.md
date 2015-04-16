@@ -35,10 +35,10 @@ Week 3 - 22 hours of work completed, 28 remaining
 
 ### Sprint 3
 
-Week 0 - 61 hours of work created
+Week 0 - 58 hours of work created
 
-Week 1 - 24 hours of work completed, 37 remaining  
+Week 1 - 24 hours of work completed, 34 remaining  
 
-Week 2 - 30 hours of work completed, 7 remaining
+Week 2 - 30 hours of work completed, 4 remaining
 
 Week 3 - 0    

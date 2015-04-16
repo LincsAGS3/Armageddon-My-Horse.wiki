@@ -12,66 +12,25 @@ Status should show either:
 
 -----  
 
-**As Sarah Lucas I want the knights horses to be animated so that I can tell if they are rearing or running**  
-Estimated time = 2Hrs  
+As Adrian Wilkinson I want all the horsemen ( including player ) to be animated so that I can tell what they are doing. 
 Acceptance Criteria 1 - generic horse running animation  
-Acceptance Criteria 2 - generic horse rearing animation  
-Status = Matt  
+Acceptance Criteria 2 - generic horse rearing animation
+Acceptance Criteria 3 - war horse running  
+Acceptance Criteria 4 - war horse rearing  
+Acceptance Criteria 5 - famine horse running  
+Acceptance Criteria 6 - famine horse rearing  
+Acceptance Criteria 7 - death horse running  
+Acceptance Criteria 8 - death horse rearing  
+Acceptance Criteria 9 - conquest horse running  
+Acceptance Criteria 10 - conquest horse rearing
+Acceptance Criteria 11 - player falling off animation  
+Acceptance Criteria 12 - player Remounting  
+Acceptance Criteria 13 - player swinging  
+Acceptance Criteria 14 - player death
+Acceptance Criteria 15 - bosses falling off  
+Acceptance Criteria 16 - bosses Remounting  
+Acceptance Criteria 17 - bosses death       
+Estimated Time = 4 hours
 
 -----
-
-**As Edwin Roy I want the bosses horses to have a distinct look so that it is clear which boss I'm fighting**  
-Estimated time = 1Hrs  
-Acceptance Criteria 1 - war horse running  
-Acceptance Criteria 2 - war horse rearing  
-Acceptance Criteria 3 - famine horse running  
-Acceptance Criteria 4 - famine horse rearing  
-Acceptance Criteria 5 - death horse running  
-Acceptance Criteria 6 - death horse rearing  
-Acceptance Criteria 7 - conquest horse running  
-Acceptance Criteria 8 - conquest horse rearing  
-
-Status = Matt  
-
------
-
-**As Adrian Wilkinson I want the player character to have a distinct look so that I can tell what's happening even when the action gets hectic**  
-Estimated Time = 1hrs  
-Acceptance Criteria 1 - falling off animation  
-Acceptance Criteria 2 - Remounting  
-Acceptance Criteria 3 - swinging  
-Acceptance Criteria 4 - death  
-
-Status = Matt  
-
------
-
-**As Edwin Roy I want conquest to have a distinct look and feel so that he is an interesting boss**  
-Estimated time = 1Hrs  
-Acceptance Criteria 1 - falling off  
-Acceptance Criteria 2 - Remounting  
-Acceptance Criteria 3 - death  
-
-Status = Matt  
-
------
-
-**As Edwin Roy I want famine to have a distinct look and feel so that he is an interesting boss**  
-Estimated time = 1Hrs  
-Acceptance Criteria 1 - falling off  
-Acceptance Criteria 2 - Remounting  
-Acceptance Criteria 3 - death  
-
-Status = Matt  
-
------
-
-**As Edwin Roy I want death to have a distinct look and feel so that he is an interesting boss**  
-Estimated time  = 1Hrs  
-Acceptance Criteria 1 - falling off  
-Acceptance Criteria 2 - Remounting  
-Acceptance Criteria 3 - swinging  
-Acceptance Criteria 4 - death  
-
-Status = Matt  
 

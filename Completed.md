@@ -836,6 +836,17 @@ Acceptance Criteria 1 - kinect controls finalised
 Status = Andrew 
 
 -----
+
+AGS Balance Archers, Units and Gameplay Task
+Developer Story: I want the archers, units and overall gameplay to be balanced ingame
+Estimated Time = 4hrs
+Acceptance Criteria 1 - archers balanced
+Acceptance Criteria 2 - units balanced
+Acceptance Criteria 3 - gameplay balanced
+
+Status = Andrew
+
+-----
           
 **00 / 30 Hours**
 

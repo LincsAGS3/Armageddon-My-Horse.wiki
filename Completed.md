@@ -839,7 +839,7 @@ Status = Matt
 -----
 
 **As Sarah Lucas I want the knights horses to be animated so that I can tell if they are rearing or running**  
-Estimated time = 2Hrs  
+Estimated time = 1Hrs  
 Acceptance Criteria 1 - generic horse running animation  
 Acceptance Criteria 2 - generic horse rearing animation  
 Status = Matt  
@@ -851,6 +851,15 @@ Estimated time = 2Hrs
 Acceptance Criteria 1 - death animation  
 Acceptance Criteria 2 - falling off animation  
 Acceptance Criteria 3 - Remounting animation  
+
+Status = Matt  
+
+-----
+
+**As Adrian Wilkinson I want to be able to see damage I've dealt to enemies on the battlefield**  
+Estimated Time = 1hrs  
+Acceptance Criteria 1 - collection of blood splatter sprites  
+Acceptance Criteria 2 - sprites implemented  
 
 Status = Matt  
 

@@ -781,89 +781,62 @@ Status = Josh
 
 -----
 
-**As Edwin Roy I want conquest to have a distinct look and feel so that he is an interesting boss**  
-Estimated time = 1Hrs  
-Acceptance Criteria 1 - falling off  
-Acceptance Criteria 2 - Remounting  
-Acceptance Criteria 3 - death  
+User Story = As Edwin Roy I want all of the artwork for the game to have the same style so nothing looks out of place
+Estimated Time = 2 Hours
+Acceptance Criteria:
+Update:
+• War Horse needs to have the rider on as well. (No lance and sword though)
+• Needs to be 2 torch sprites, 1 on and 1 off
+• Currently no death sprite for enemies
+• Archer
+• Cavalry Lance
+• Death Lance
+• Famine Lance
+• Knight
+• Knight Sword
+• Tree
+• War Lance
+• War Sword
 
-Status = Matt  
-
------
-
-**As Edwin Roy I want famine to have a distinct look and feel so that he is an interesting boss**  
-Estimated time = 1Hrs  
-Acceptance Criteria 1 - falling off  
-Acceptance Criteria 2 - Remounting  
-Acceptance Criteria 3 - death  
-
-Status = Matt  
-
------
-
-**As Edwin Roy I want death to have a distinct look and feel so that he is an interesting boss**  
-Estimated time  = 1Hrs  
-Acceptance Criteria 1 - falling off  
-Acceptance Criteria 2 - Remounting  
-Acceptance Criteria 3 - swinging  
-Acceptance Criteria 4 - death  
-
-Status = Matt  
+Status = Matt
 
 -----
 
-**As Adrian Wilkinson I want the player character to have a distinct look so that I can tell what's happening even when the action gets hectic**  
-Estimated Time = 1hrs  
-Acceptance Criteria 1 - falling off animation  
-Acceptance Criteria 2 - Remounting  
-Acceptance Criteria 3 - swinging  
-Acceptance Criteria 4 - death  
+As Sarah Lucas I want the knights and archers when killed to leave blood splatter all around their bodies, littering the terrain in blood as more and more die.
+Estimated Time = 2 Hours
+Acceptance Criteria 1 - collection of blood splatter sprites  
+Acceptance Criteria 2 - sprites implemented  
 
-Status = Matt  
+Status = Matt
 
 -----
 
-**As Edwin Roy I want the bosses horses to have a distinct look so that it is clear which boss I'm fighting**  
-Estimated time = 1Hrs  
-Acceptance Criteria 1 - war horse running  
-Acceptance Criteria 2 - war horse rearing  
-Acceptance Criteria 3 - famine horse running  
-Acceptance Criteria 4 - famine horse rearing  
-Acceptance Criteria 5 - death horse running  
-Acceptance Criteria 6 - death horse rearing  
-Acceptance Criteria 7 - conquest horse running  
-Acceptance Criteria 8 - conquest horse rearing  
-
-Status = Matt  
-
------
-
-**As Sarah Lucas I want the knights horses to be animated so that I can tell if they are rearing or running**  
-Estimated time = 1Hrs  
-Acceptance Criteria 1 - generic horse running animation  
-Acceptance Criteria 2 - generic horse rearing animation  
-Status = Matt  
-
------   
-
-**As Edwin Roy I want the knights in the game to be animated so that I can tell what is currently happening to them**  
-Estimated time = 1Hrs  
+As Adrian Wilkinson I want all the knights to be animated so that I can tell what they are doing.
+Estimated Time = 2 hours
 Acceptance Criteria 1 - death animation  
 Acceptance Criteria 2 - falling off animation  
 Acceptance Criteria 3 - Remounting animation  
 
-Status = Matt  
+Status = Matt
+
+-----    
+
+As Adrian Wilkinson I want all the archers to be animated so that I can tell what they are doing..
+Estimated Time = 2 hours
+Acceptance Criteria 1 - death animation
+
+Status = Matt
 
 -----
 
-**As Adrian Wilkinson I want to be able to see damage I've dealt to enemies on the battlefield**  
-Estimated Time = 1hrs  
-Acceptance Criteria 1 - collection of blood splatter sprites  
-Acceptance Criteria 2 - sprites implemented  
+**Developer Story: I want the kinect controls to be more refined and user friendly**  
+Estimated Time = 2hrs  
+Acceptance Criteria 1 - kinect controls finalised 
 
-Status = Matt  
+Status = Andrew 
 
------      
+-----
+          
 **00 / 30 Hours**
 
 ## Sprint 3 - Week 3

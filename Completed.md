@@ -847,6 +847,14 @@ Acceptance Criteria 3 - gameplay balanced
 Status = Andrew
 
 -----
+
+**Developer Story: I want to check for bugs and gameplay issues**  
+Estimated Time = 2hrs  
+Acceptance Criteria 1 - play testing report written  
+
+Status = Andrew
+
+-----
           
 **00 / 30 Hours**
 

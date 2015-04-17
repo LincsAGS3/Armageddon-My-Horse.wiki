@@ -33,7 +33,21 @@ Acceptance Criteria 15 - bosses falling off
 Acceptance Criteria 16 - bosses Remounting  
 Acceptance Criteria 17 - bosses death       
 
-Status:
+Status: Matt
 
 -----
 
+Refine sprites
+
+Status: Matt
+-----  
+Test game
+
+Status: Everyone
+-----  
+Refine Sounds
+
+Status: Josh
+-----  
+find 2 hours for Graves
+-----  

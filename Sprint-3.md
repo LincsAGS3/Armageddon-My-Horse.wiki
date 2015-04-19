@@ -16,7 +16,7 @@ Status should show either:
 
 Estimated Time = 4 hours
 Acceptance Criteria 1 - generic horse running animation  
-Acceptance Criteria 2 - generic horse rearing animation
+Acceptance Criteria 2 - generic horse rearing animation 
 Acceptance Criteria 3 - war horse running  
 Acceptance Criteria 4 - war horse rearing  
 Acceptance Criteria 5 - famine horse running  
@@ -24,11 +24,11 @@ Acceptance Criteria 6 - famine horse rearing
 Acceptance Criteria 7 - death horse running  
 Acceptance Criteria 8 - death horse rearing  
 Acceptance Criteria 9 - conquest horse running  
-Acceptance Criteria 10 - conquest horse rearing
+Acceptance Criteria 10 - conquest horse rearing 
 Acceptance Criteria 11 - player falling off animation  
 Acceptance Criteria 12 - player Remounting  
 Acceptance Criteria 13 - player swinging  
-Acceptance Criteria 14 - player death
+Acceptance Criteria 14 - player death 
 Acceptance Criteria 15 - bosses falling off  
 Acceptance Criteria 16 - bosses Remounting  
 Acceptance Criteria 17 - bosses death       

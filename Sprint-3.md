@@ -89,7 +89,7 @@ Status: Josh
 **As Edwin Roy, I want the game to welcome me with an a piece of music that invites me into the game**   
 
 Estimated Time = 2 hours   
-Acceptance Criteria 1 - Make 3 second piece of music to entice people to play game   
+Acceptance Criteria 1 - Make 7 second piece of music to entice people to play game   
 Acceptance Criteria 2 - Make sure it fits with other themes in the game    
 
 Status: Josh    

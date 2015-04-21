@@ -25,14 +25,11 @@ Acceptance Criteria 7 - Death horse running
 Acceptance Criteria 8 - Death horse rearing    
 Acceptance Criteria 9 - Conquest horse running    
 Acceptance Criteria 10 - Conquest horse rearing      
-Acceptance Criteria 11 - Player falling off animation     
-Acceptance Criteria 12 - Player Remounting     
-Acceptance Criteria 13 - Player swinging      
-Acceptance Criteria 14 - Player death     
-Acceptance Criteria 15 - Bosses falling off    
-Acceptance Criteria 16 - Bosses Remounting    
-Acceptance Criteria 17 - Bosses death           
-
+Acceptance Criteria 11 - Player Remounting           
+Acceptance Criteria 12 - Player death  
+Acceptance Criteria 13 - Bosses Remounting  
+Acceptance Criteria 14 - Bosses death  
+Acceptance Criteria 15 - Cavalry Remounting  
 Status: Matt     
 
 -----

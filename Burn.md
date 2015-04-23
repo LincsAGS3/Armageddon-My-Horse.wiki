@@ -42,4 +42,7 @@ Week 1 - 24 hours of work completed, 34 remaining
 
 Week 2 - 30 hours of work completed, 4 remaining
 
-Week 3 - 0    
+Week 3 - 26 hours of work created. 30 hours of work completed, 0 remaining
+
+Total work done  80 / 84 
+*** 

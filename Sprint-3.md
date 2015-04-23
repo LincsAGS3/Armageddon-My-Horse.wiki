@@ -8,7 +8,8 @@ Status should show either:
     * <Who> - The name of the person the story is assigned to
     * TestMe - The story has been completed and needs approval* from the group
 
-*Work that have been approved should have its story moved to the Completed page.   
+*Work that have been approved should have its story moved to the Completed page. 
+     
 Sprint 3 Has Ended
 
 -----  

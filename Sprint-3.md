@@ -116,6 +116,7 @@ Estimated Time = 2 hours
 Acceptance Criteria 1 - Change values on all game actors health, weapons and movement to find best stats for game   
 Acceptance Criteria 2 - Note/comment on the changes made to balance game   
 Acceptance Criteria 3 - Replace sounds and sprites with fine tuned versions   
+Acceptance Criteria 4 – Implemented well timed animations   
 
 Status: Andrew & David   
 
